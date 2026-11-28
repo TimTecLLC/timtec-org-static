@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T15:22:50Z",
+  "updated": "2026-11-28T23:33:33Z",
   "max_items": 40,
   "feeds": [
     {
@@ -87,6 +87,14 @@
       "excerpt": "A newly approved once-daily pill can slash \"bad\" cholesterol by up to 65%, delivering the benefits of powerful injectable cholesterol-lowering drugs without the needles. With relatively few side…"
     },
     {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "G Protein βγ subunits interaction with the serotonin transporter and regulation of serotonin efflux",
+      "url": "https://www.nature.com/articles/s41380-026-03980-y",
+      "published": "2026-11-28T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
       "title": "Carbon nucleophile-mediated pyridine ring-opening enables Polymethine-functionalized Cyanine 9",
@@ -147,6 +155,14 @@
       "source": "Nature (Biochemistry)",
       "title": "GC–MS and UPLC-MS of marine Vibrio sp. metabolites for synthesis of biofunctional ZnO/CuO nanocomposites with enhanced antioxidant and apoptotic effects on MCF-7 cells",
       "url": "https://www.nature.com/articles/s41598-026-80836-z",
+      "published": "2026-11-28T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Quantifying diosgenin in self nanoemulsifying drug delivery system (SNEDDS) by a novel RP-HPLC method",
+      "url": "https://www.nature.com/articles/s41598-026-81181-x",
       "published": "2026-11-28T00:00:00Z",
       "excerpt": ""
     },
@@ -363,22 +379,6 @@
       "source": "Nature (Chemistry)",
       "title": "First demonstration of solid isotope harvesting and purification of 47Ca for 47Sc production at the Facility for Rare Isotope Beams",
       "url": "https://www.nature.com/articles/s41598-026-80645-4",
-      "published": "2026-11-27T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Phytochemical screening-guided in vitro antioxidant and antibacterial activities of Ocimum basilicum (Besobila) leaf extracts",
-      "url": "https://www.nature.com/articles/s41598-026-81590-y",
-      "published": "2026-11-27T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Silver decorated CuCo2S4 nanosheets as an ultra-sensitive electrochemical sensor for trace level Hg2+ detection in real-time water samples",
-      "url": "https://www.nature.com/articles/s41598-026-81689-2",
       "published": "2026-11-27T00:00:00Z",
       "excerpt": ""
     }
