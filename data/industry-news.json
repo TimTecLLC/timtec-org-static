@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:33:33Z",
+  "updated": "2026-11-29T06:58:41Z",
   "max_items": 40,
   "feeds": [
     {
@@ -62,6 +62,30 @@
     }
   ],
   "items": [
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Machine learning-based prediction and uncertainty analysis of Temozolomide solubility in supercritical CO2",
+      "url": "https://www.nature.com/articles/s41598-026-69974-6",
+      "published": "2026-11-29T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Metabolomics-inspired LC-HRMS strategy reveals the diversity of nucleobase-diketopiperazine adducts synthesised by a highly promiscuous cytochrome P450, SfxB",
+      "url": "https://www.nature.com/articles/s41598-026-80531-z",
+      "published": "2026-11-29T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Directed evolution reorganizes the protein scaffold to enable efficient catalysis in an engineered cytochrome P450",
+      "url": "https://www.nature.com/articles/s41598-026-81386-0",
+      "published": "2026-11-29T00:00:00Z",
+      "excerpt": ""
+    },
     {
       "feed_id": "sciencedaily-pharmacology",
       "source": "ScienceDaily",
@@ -305,14 +329,6 @@
     {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
-      "title": "Visualizing activation of the muscle acetylcholine receptor",
-      "url": "https://www.nature.com/articles/s41594-026-01929-x",
-      "published": "2026-11-27T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
       "title": "First cytogenotoxic assessment of a larvicide against Ae. Aegypti N-tosylindole",
       "url": "https://www.nature.com/articles/s41598-026-60685-6",
       "published": "2026-11-27T00:00:00Z",
@@ -363,22 +379,6 @@
       "source": "Nature (Chemistry)",
       "title": "Coumarin-in-cyclodextrin-in-liposome: physicochemical characterization and in vitro pH-dependent release of coumarin",
       "url": "https://www.nature.com/articles/s41598-026-77672-6",
-      "published": "2026-11-27T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Evaluation of therapeutic potential of Nardostachys jatamansi in Alzheimer’s disease through network pharmacology, molecular docking and molecular dynamics",
-      "url": "https://www.nature.com/articles/s41598-026-80109-9",
-      "published": "2026-11-27T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "First demonstration of solid isotope harvesting and purification of 47Ca for 47Sc production at the Facility for Rare Isotope Beams",
-      "url": "https://www.nature.com/articles/s41598-026-80645-4",
       "published": "2026-11-27T00:00:00Z",
       "excerpt": ""
     }
