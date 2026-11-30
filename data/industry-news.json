@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T20:20:03Z",
+  "updated": "2026-11-30T07:47:28Z",
   "max_items": 40,
   "feeds": [
     {
@@ -62,6 +62,46 @@
     }
   ],
   "items": [
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "A persistent tetraradical via charge-assisted π-bond activation",
+      "url": "https://www.nature.com/articles/s41467-026-79015-5",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Speciated VOC emission factors and diurnal dynamics from sanitary landfill and refuse-derived fuel facilities",
+      "url": "https://www.nature.com/articles/s41598-026-67732-2",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Harnessing solid lipid nanoparticles to amplify the antioxidant and In vitro cytotoxic activity of green coffee bean extract",
+      "url": "https://www.nature.com/articles/s41598-026-75818-0",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Insecticidal activity of three wild plant extracts against Spodoptera littoralis and characterization of bioactive alkaloids from Artemisia herba-alba",
+      "url": "https://www.nature.com/articles/s41598-026-76050-6",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Antibacterial and antibiofilm polycaprolactone/polyethylene glycol/gelatin nanofibers loaded with Malva sylvestris extract for potential application in infected chronic wounds",
+      "url": "https://www.nature.com/articles/s41598-026-82794-y",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
     {
       "feed_id": "sciencedaily-pharmacology",
       "source": "ScienceDaily",
@@ -340,46 +380,6 @@
       "title": "Quantifying diosgenin in self nanoemulsifying drug delivery system (SNEDDS) by a novel RP-HPLC method",
       "url": "https://www.nature.com/articles/s41598-026-81181-x",
       "published": "2026-11-28T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "AI-driven design of plastic-binding peptides toward analytical recognition of multiple microplastic types",
-      "url": "https://www.nature.com/articles/s41598-026-81809-y",
-      "published": "2026-11-28T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "A minimal two-state allosteric dimer model for SARM1 regulation and paradoxical activation by orthosteric inhibitors",
-      "url": "https://www.nature.com/articles/s44386-026-00094-x",
-      "published": "2026-11-28T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "Audio long read: The world’s most precious brain samples — and what they teach us about being human",
-      "url": "https://www.nature.com/articles/d41586-026-03900-8",
-      "published": "2026-11-27T00:00:00Z",
-      "excerpt": "Rare neurons taken from living humans are helping researchers test how brain cells behave in their natural environment."
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Scattering function of the wormlike chain with excluded volume: an empirical equation and procedure for analysis of experimental data",
-      "url": "https://www.nature.com/articles/s41428-026-01253-7",
-      "published": "2026-11-27T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Evolution tunes functional sub-state interconversion to boost enzyme function",
-      "url": "https://www.nature.com/articles/s41467-026-78841-x",
-      "published": "2026-11-27T00:00:00Z",
       "excerpt": ""
     }
   ]
