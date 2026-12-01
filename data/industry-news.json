@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T07:47:28Z",
+  "updated": "2026-12-01T01:43:18Z",
   "max_items": 40,
   "feeds": [
     {
@@ -63,10 +63,298 @@
   ],
   "items": [
     {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
+      "title": "One of the most widely used food additives may trigger gut inflammation",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261128014312.htm",
+      "published": "2026-11-30T23:22:26Z",
+      "excerpt": "A common food additive found in countless everyday products may have a troubling effect on gut health. Scientists discovered that prolonged xanthan gum consumption in rats triggered colon…"
+    },
+    {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
+      "title": "New pill lowers stubborn high blood pressure and may protect the kidneys",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
+      "published": "2026-11-30T10:59:10Z",
+      "excerpt": "An experimental medication called baxdrostat may offer a powerful new way to tackle both stubborn high blood pressure and chronic kidney disease. In a 26-week trial, the drug significantly lowered…"
+    },
+    {
+      "feed_id": "fierce-biotech",
+      "source": "Fierce Biotech",
+      "title": "Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings",
+      "url": "https://www.fiercebiotech.com/medtech/labcorp-snaps-select-assets-mako-medical-boost-lab-diagnostic-offerings",
+      "published": "2026-11-30T10:33:00Z",
+      "excerpt": "Labcorp is ending the year on a buying high as it pens a deal to acquire certain parts of MAKO Medical’s business."
+    },
+    {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
+      "title": "A single injection could help stop osteoarthritis in its tracks",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
+      "published": "2026-11-30T10:26:24Z",
+      "excerpt": "Researchers have identified a powerful natural defender of cartilage that could open the door to new treatments for osteoarthritis. The protein, called SHP, prevents the activity of enzymes…"
+    },
+    {
+      "feed_id": "fierce-biotech",
+      "source": "Fierce Biotech",
+      "title": "GSK subs in AZ vet to replace cancer chief heading to BioNTech",
+      "url": "https://www.fiercebiotech.com/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech",
+      "published": "2026-11-30T10:24:00Z",
+      "excerpt": "GSK’s oncology chief is heading to BioNTech, but the Big Pharma has already sourced a suitable replacement from fellow U.K.-based drugmaker AstraZeneca."
+    },
+    {
+      "feed_id": "fierce-biotech",
+      "source": "Fierce Biotech",
+      "title": "J&J’s IL-13 and TSLP bispecific clears mid-stage atopic dermatitis trial",
+      "url": "https://www.fiercebiotech.com/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial",
+      "published": "2026-11-30T09:44:00Z",
+      "excerpt": "A bispecific antibody Johnson & Johnson picked up in the $850 million acquisition of Proteologix has passed a mid-stage test in atopic dermatitis."
+    },
+    {
+      "feed_id": "fierce-biotech",
+      "source": "Fierce Biotech",
+      "title": "Summit’s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit",
+      "url": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
+      "published": "2026-11-30T09:42:00Z",
+      "excerpt": "Summit’s ivonescimab has posted the first global phase 3 win against Keytruda in certain patients with first-line non-small cell lung cancer, bolstering the case for the PD-1xVEGF antibody—and the…"
+    },
+    {
+      "feed_id": "fierce-biotech",
+      "source": "Fierce Biotech",
+      "title": "FDA dims Candel’s hopes of prostate cancer drug approval, sinking stock",
+      "url": "https://www.fiercebiotech.com/biotech/fda-dims-candels-hopes-prostate-cancer-drug-approval-sinking-stock",
+      "published": "2026-11-30T08:45:00Z",
+      "excerpt": "The FDA has dealt a blow to Candel Therapeutics’ hopes of getting its prostate cancer drug approved, with the agency raising doubts about the biotech’s disease-free survival data."
+    },
+    {
+      "feed_id": "fierce-biotech",
+      "source": "Fierce Biotech",
+      "title": "Zenas’ BMS-partnered autoimmune antibody fails phase 2 lupus trial",
+      "url": "https://www.fiercebiotech.com/biotech/zenas-bms-partnered-autoimmune-antibody-fails-phase-2-lupus-trial",
+      "published": "2026-11-30T08:18:00Z",
+      "excerpt": "A phase 2 study of Zenas BioPharma’s obexelimab in systemic lupus erythematosus has missed its primary endpoint, denting efforts to broaden the use of the Bristol Myers Squibb-partnered antibody."
+    },
+    {
+      "feed_id": "fierce-biotech",
+      "source": "Fierce Biotech",
+      "title": "Phase 1 trial starts dip as China attains ‘dominant position’ for clinical studies: report",
+      "url": "https://www.fiercebiotech.com/biotech/phase-1-trial-starts-fall-amid-vc-shift-and-fda-dosing-reforms",
+      "published": "2026-11-30T05:02:00Z",
+      "excerpt": "Starts of industry-sponsored phase 1 studies have fallen amid near-record levels of overall clinical trial activity, according to a report by EFPIA and IQVIA."
+    },
+    {
+      "feed_id": "fierce-biotech",
+      "source": "Fierce Biotech",
+      "title": "FDA delays Vertex kidney disease drug decision by 3 months, but analysts remain bullish",
+      "url": "https://www.fiercebiotech.com/biotech/fda-delays-vertex-kidney-disease-drug-decision-3-months-analysts-remain-bullish",
+      "published": "2026-11-30T04:44:00Z",
+      "excerpt": "The FDA has delayed its approval decision for Vertex Pharmaceuticals’ kidney disease treatment povetacicept by three months, although analysts remain bullish about the drug’s prospects."
+    },
+    {
+      "feed_id": "fierce-biotech",
+      "source": "Fierce Biotech",
+      "title": "Xzōm showcases Xeed platform and new EV characterization data at ISEVxTech 2026",
+      "url": "https://www.fiercebiotech.com/medtech/xzom-showcases-xeed-platform-and-new-ev-characterization-data-isevxtech-2026",
+      "published": "2026-11-30T02:58:00Z",
+      "excerpt": "Extracellular vesicle diagnostic company Xzōm has presented early data from its Xeed platform at the extracellular vesicle (EV) Technology and Translation Summit hosted by the International Society…"
+    },
+    {
+      "feed_id": "fierce-biotech",
+      "source": "Fierce Biotech",
+      "title": "Lab-grown human organs to support treatment research in new £20M Cambridge hub",
+      "url": "https://www.fiercebiotech.com/medtech/lab-grown-human-organs-support-treatment-research-new-ps20m-cambridge-hub",
+      "published": "2026-11-30T02:34:00Z",
+      "excerpt": "A new £20 million ($26.1 million) Cambridge, England, hub has opened where miniature lab-grown human organs will help scientists test next-gen medicines."
+    },
+    {
+      "feed_id": "nature-news",
+      "source": "Nature",
+      "title": "Science spies: researchers have long been at the centre of espionage",
+      "url": "https://www.nature.com/articles/d41586-026-03771-z",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": "Doubt has been cast on accusations regarding Nvidia, but theft of scientific knowledge has shaped wars, industries and global rivalries for centuries."
+    },
+    {
+      "feed_id": "nature-news",
+      "source": "Nature",
+      "title": "The Moon needs its own official time: scientists can’t agree on what it should be",
+      "url": "https://www.nature.com/articles/d41586-026-03889-0",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": "Space agencies and metrologists want a standardized lunar time but can't agree on how best to define it."
+    },
+    {
+      "feed_id": "nature-news",
+      "source": "Nature",
+      "title": "What 580,000 ChatGPT messages reveal about how scientists use AI",
+      "url": "https://www.nature.com/articles/d41586-026-03898-z",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": "Study from OpenAI finds that scientists are using AI models to aid understanding, write papers, analyse results and develop software."
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Author Correction: Cultured meat with enriched organoleptic properties by regulating cell differentiation",
+      "url": "https://www.nature.com/articles/s41467-026-78183-8",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
       "title": "A persistent tetraradical via charge-assisted π-bond activation",
       "url": "https://www.nature.com/articles/s41467-026-79015-5",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Structural organization and regulatory mechanisms of HELLS-type chromatin remodelers",
+      "url": "https://www.nature.com/articles/s41467-026-79410-y",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Mapping the human cardiac histone proteoform landscape",
+      "url": "https://www.nature.com/articles/s41467-026-79511-8",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Discovery of amyloid-like short peptide assembly codes via an experimentally validated predictive computational platform",
+      "url": "https://www.nature.com/articles/s41467-026-79591-6",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Author Correction: A covalent peptide-based lysosome-targeting protein degradation platform for cancer immunotherapy",
+      "url": "https://www.nature.com/articles/s41467-026-79734-9",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "A fusion-attachment-crosslinking method for cryo-EM structure determination of inactive GPCRs",
+      "url": "https://www.nature.com/articles/s41467-026-79784-z",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Author Correction: Persistent semiquinone radicals enable efficient near-infrared-driven H2O2 photosynthesis",
+      "url": "https://www.nature.com/articles/s41467-026-80003-y",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Author Correction: Visualization of oxophilic regulation for alkaline hydrogen evolution on Ni-based electrocatalyst via multimodal operando approaches",
+      "url": "https://www.nature.com/articles/s41467-026-80151-1",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Author Correction: Structural basis for 3C and 3CD recruitment by enteroviral genomes during negative-strand RNA synthesis",
+      "url": "https://www.nature.com/articles/s41467-026-80152-0",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Author Correction: Structural basis of amyloid Fibril assembly by plant seed storage proteins",
+      "url": "https://www.nature.com/articles/s41467-026-80184-6",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Evolution of origin sequence and recognition for licensing of eukaryotic DNA replication",
+      "url": "https://www.nature.com/articles/s41467-026-80203-6",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Author Correction: Controlled living ring expansion polymerization for the precision synthesis of cyclic poly(aryl isocyanides)",
+      "url": "https://www.nature.com/articles/s41467-026-80394-y",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Carbazole the hydrocarbon impostor",
+      "url": "https://www.nature.com/articles/s41557-026-02294-4",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Sustainable organofluorine challenges require teamwork",
+      "url": "https://www.nature.com/articles/s41557-026-02319-y",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Structural plasticity of a dissipative neuromorphic material enables temporal information processing",
+      "url": "https://www.nature.com/articles/s41565-026-02333-8",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemical-biology",
+      "source": "Nature Chemical Biology",
+      "title": "High-throughput affinity measurements of activation domain–coactivator interactions",
+      "url": "https://www.nature.com/articles/s41589-026-02354-3",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": "Nature Chemical Biology, Published online: 30 November 2026; doi:10.1038/s41589-026-02354-3 The study developed a high-throughput microfluidic-based platform to measure protein–protein affinities…"
+    },
+    {
+      "feed_id": "nature-chemical-biology",
+      "source": "Nature Chemical Biology",
+      "title": "Sequence-encoded interactions program internal condensate architecture",
+      "url": "https://www.nature.com/articles/s41589-026-02382-z",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": "Nature Chemical Biology, Published online: 30 November 2026; doi:10.1038/s41589-026-02382-z Using a programmable DNA system, the authors studied the organizing principle of multiphase architecture…"
+    },
+    {
+      "feed_id": "nature-chemical-biology",
+      "source": "Nature Chemical Biology",
+      "title": "Interdomain competition generates conserved pulsatory activity in BcLOV4",
+      "url": "https://www.nature.com/articles/s41589-026-02388-7",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": "Nature Chemical Biology, Published online: 30 November 2026; doi:10.1038/s41589-026-02388-7 Proteins integrate information into steady-state computations. Here Huang et al. find that a class of…"
+    },
+    {
+      "feed_id": "nature-chemical-biology",
+      "source": "Nature Chemical Biology",
+      "title": "Single-cell full-length nascent RNA-seq reveals allele, isoform and strand dynamics",
+      "url": "https://www.nature.com/articles/s41589-026-02407-7",
+      "published": "2026-11-30T00:00:00Z",
+      "excerpt": "Nature Chemical Biology, Published online: 30 November 2026; doi:10.1038/s41589-026-02407-7 Current nascent RNA analysis methods have limited resolution for revealing RNA dynamics. Here the authors…"
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Interpreting MS-based imaging analyses of lipids",
+      "url": "https://www.nature.com/articles/s41592-026-03315-3",
       "published": "2026-11-30T00:00:00Z",
       "excerpt": ""
     },
@@ -79,307 +367,19 @@
       "excerpt": ""
     },
     {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Harnessing solid lipid nanoparticles to amplify the antioxidant and In vitro cytotoxic activity of green coffee bean extract",
-      "url": "https://www.nature.com/articles/s41598-026-75818-0",
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Iterative AlphaFold2 workflow of G protein-coupled receptors using full length and trimmed sequences: a comparison with AlphaFold3",
+      "url": "https://www.nature.com/articles/s41598-026-72053-5",
       "published": "2026-11-30T00:00:00Z",
       "excerpt": ""
     },
     {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
-      "title": "Insecticidal activity of three wild plant extracts against Spodoptera littoralis and characterization of bioactive alkaloids from Artemisia herba-alba",
-      "url": "https://www.nature.com/articles/s41598-026-76050-6",
+      "title": "Design and in vitro-ex vivo performance evaluation of nanoformulations of Urtica dioica L. extracts in the treatment of androgenic alopecia",
+      "url": "https://www.nature.com/articles/s41598-026-72850-y",
       "published": "2026-11-30T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Antibacterial and antibiofilm polycaprolactone/polyethylene glycol/gelatin nanofibers loaded with Malva sylvestris extract for potential application in infected chronic wounds",
-      "url": "https://www.nature.com/articles/s41598-026-82794-y",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "sciencedaily-pharmacology",
-      "source": "ScienceDaily",
-      "title": "A single injection could lubricate joints and fight osteoarthritis for weeks",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128010154.htm",
-      "published": "2026-11-29T13:26:57Z",
-      "excerpt": "Researchers at the University at Buffalo have developed an innovative injectable hydrogel that could transform the treatment of osteoarthritis by simultaneously lubricating damaged joints and…"
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Machine learning-based prediction and uncertainty analysis of Temozolomide solubility in supercritical CO2",
-      "url": "https://www.nature.com/articles/s41598-026-69974-6",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Amino acid metabolic plasticity shapes nutrient dependence in haloarchaea via core carbon metabolism thresholds",
-      "url": "https://www.nature.com/articles/s41598-026-75342-1",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Metabolomics-inspired LC-HRMS strategy reveals the diversity of nucleobase-diketopiperazine adducts synthesised by a highly promiscuous cytochrome P450, SfxB",
-      "url": "https://www.nature.com/articles/s41598-026-80531-z",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Designing of hexamethylenetetramine-functionalized magnetic mesoporous silica catalyst and their application in the synthesis of 5-substituted 1H-tetrazoles",
-      "url": "https://www.nature.com/articles/s41598-026-80783-9",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Leaching chemistry controls lithium selectivity in nanofiltration of spent-battery black-mass leachates",
-      "url": "https://www.nature.com/articles/s41598-026-81328-w",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Directed evolution reorganizes the protein scaffold to enable efficient catalysis in an engineered cytochrome P450",
-      "url": "https://www.nature.com/articles/s41598-026-81386-0",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "A study of catalytic determination of hydrocarbon transhydrogenation over Pt/Al2O3",
-      "url": "https://www.nature.com/articles/s41598-026-81447-4",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "10-Hydroxy-2-decenoic acid ameliorates the lipopolysaccharide-reduced quality and developmental competence of bovine oocytes",
-      "url": "https://www.nature.com/articles/s41598-026-81480-3",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Glycyrrhizic acid self-assembled nanomicelles alleviate ulcerative colitis via inhibiting oxidative stress and inflammation through the PI3K/Akt/mTOR signaling pathway",
-      "url": "https://www.nature.com/articles/s41598-026-82003-w",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Electronic determination of high-temperature thermal inactivation kinetics of human coronavirus 229E on sub-100 millisecond timescales",
-      "url": "https://www.nature.com/articles/s41598-026-82015-6",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Silver substitution and surface deposition in La₁₋ₓAgₓCo₀.₅Mn₀.₅O₃₋δ perovskites nanoparticles with antimicrobial, antioxidant, and anticancer activities: experimental characterization",
-      "url": "https://www.nature.com/articles/s41598-026-82158-6",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Targeted dried blood spot acylcarnitine and amino acid profiling reveals a candidate metabolic signature in pediatric heart failure: a cross-sectional case–control study",
-      "url": "https://www.nature.com/articles/s41598-026-82363-3",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Catalytic performance and kinetic modeling of hydrogen generation via sodium borohydride methanolysis over strontium oxide supported on gamma alumina",
-      "url": "https://www.nature.com/articles/s41598-026-82515-5",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Developmental toxicity and oxidative stress in chick embryos exposed to cadmium and nickel: integrated morphometric, biochemical and multivariate analyses",
-      "url": "https://www.nature.com/articles/s41598-026-82568-6",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Neuronal TurboID-mediated purification selectively recovers synaptic proteins from synaptosomal fractions while depleting glial proteins",
-      "url": "https://www.nature.com/articles/s41598-026-82581-9",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Estimating the age of the donor from the bloodstain samples: an exploratory study using mass spectrometry-based proteomics",
-      "url": "https://www.nature.com/articles/s41598-026-82822-x",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Synergistic Ni-MOF/MWCNTs/Cu complex-based electrochemical biosensor for the sensitive detection of uric acid via histidine-tagged urate oxidase immobilization",
-      "url": "https://www.nature.com/articles/s41598-026-82847-2",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Dual-modified polysulfone membranes by in-situ TEOS sol-gel and PFDTMS grafting for stable direct contact membrane distillation of oily produced water",
-      "url": "https://www.nature.com/articles/s41598-026-83066-5",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Energy-efficient removal of volatile organic compounds using a directly heated catalytic bed via Joule heating",
-      "url": "https://www.nature.com/articles/s41598-026-83080-7",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Modification of activated carbon filter by deposition of TiO2 nanoparticles for photocatalytic CO2 reduction",
-      "url": "https://www.nature.com/articles/s41598-026-83107-z",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Phenylene diacetonitrile isomerism influences ligand loading, pore accessibility and tandem catalysis in HKUST-1",
-      "url": "https://www.nature.com/articles/s41598-026-83214-x",
-      "published": "2026-11-29T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "sciencedaily-pharmacology",
-      "source": "ScienceDaily",
-      "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
-      "published": "2026-11-28T13:44:12Z",
-      "excerpt": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein…"
-    },
-    {
-      "feed_id": "sciencedaily-pharmacology",
-      "source": "ScienceDaily",
-      "title": "New cancer drug tears down tumors’ walls and unleashes the immune system",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261126063318.htm",
-      "published": "2026-11-28T12:54:23Z",
-      "excerpt": "A promising experimental drug breaks down the protective barriers that many deadly cancers use to hide from the immune system. In mice, it eliminated aggressive pancreatic tumors, prevented breast…"
-    },
-    {
-      "feed_id": "sciencedaily-pharmacology",
-      "source": "ScienceDaily",
-      "title": "New once-daily pill slashes “bad” cholesterol by up to 65%",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
-      "published": "2026-11-28T09:37:58Z",
-      "excerpt": "A newly approved once-daily pill can slash \"bad\" cholesterol by up to 65%, delivering the benefits of powerful injectable cholesterol-lowering drugs without the needles. With relatively few side…"
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "G Protein βγ subunits interaction with the serotonin transporter and regulation of serotonin efflux",
-      "url": "https://www.nature.com/articles/s41380-026-03980-y",
-      "published": "2026-11-28T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Carbon nucleophile-mediated pyridine ring-opening enables Polymethine-functionalized Cyanine 9",
-      "url": "https://www.nature.com/articles/s41467-026-79739-4",
-      "published": "2026-11-28T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "TransRBP unravels m6A-RBP interaction and reveals its disease implications",
-      "url": "https://www.nature.com/articles/s41467-026-79776-z",
-      "published": "2026-11-28T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Engineering electrolyte ion solvation structures for next-generation batteries",
-      "url": "https://www.nature.com/articles/s41467-026-79910-x",
-      "published": "2026-11-28T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "LeMat-GenBench: a unified evaluation framework for crystal generative models",
-      "url": "https://www.nature.com/articles/s41524-026-02342-0",
-      "published": "2026-11-28T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Spectral energy descriptors for QSPR modelling of cervical cancer drugs: a comparative study with degree- and distance-based topological indices",
-      "url": "https://www.nature.com/articles/s41598-026-75201-z",
-      "published": "2026-11-28T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Protective role of EGCG loaded selenium nanoparticles against lead-acetate induced testicular damage",
-      "url": "https://www.nature.com/articles/s41598-026-76161-0",
-      "published": "2026-11-28T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Antiglycation, anti-inflammatory and antioxidant activities of EPA and/or DHA in diabetic rats: insights based on in vivo and in silico study",
-      "url": "https://www.nature.com/articles/s41598-026-78479-1",
-      "published": "2026-11-28T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "GC–MS and UPLC-MS of marine Vibrio sp. metabolites for synthesis of biofunctional ZnO/CuO nanocomposites with enhanced antioxidant and apoptotic effects on MCF-7 cells",
-      "url": "https://www.nature.com/articles/s41598-026-80836-z",
-      "published": "2026-11-28T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Quantifying diosgenin in self nanoemulsifying drug delivery system (SNEDDS) by a novel RP-HPLC method",
-      "url": "https://www.nature.com/articles/s41598-026-81181-x",
-      "published": "2026-11-28T00:00:00Z",
       "excerpt": ""
     }
   ]
