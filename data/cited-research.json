@@ -7198,6 +7198,44 @@
       "source": "Europe PMC",
       "discovered_at": "2026-11-24",
       "review_suggestion": "B"
+    },
+    {
+      "id": "pmcid:PMC2347223",
+      "status": "draft",
+      "title": "England and Wales",
+      "author_display": "",
+      "journal": "British medical journal",
+      "year": 1916,
+      "doi": "",
+      "doi_url": "",
+      "pmid": "",
+      "pmcid": "PMC2347223",
+      "snippet": "Europe PMC indexed a TimTec mention for this record. The title, abstract, and open full text did not include a quotable passage. Read the paper before publishing.",
+      "match_in": "index",
+      "summary": "",
+      "summary_placeholder": "Write a short neutral summary at review time.",
+      "collections": [],
+      "source": "Europe PMC",
+      "discovered_at": "2026-12-01"
+    },
+    {
+      "id": "pmcid:PMC7167612",
+      "status": "draft",
+      "title": "Poster Session Abstracts",
+      "author_display": "",
+      "journal": "Pediatric pulmonology",
+      "year": 2009,
+      "doi": "",
+      "doi_url": "",
+      "pmid": "",
+      "pmcid": "PMC7167612",
+      "snippet": "Europe PMC indexed a TimTec mention for this record. The title, abstract, and open full text did not include a quotable passage. Read the paper before publishing.",
+      "match_in": "index",
+      "summary": "",
+      "summary_placeholder": "Write a short neutral summary at review time.",
+      "collections": [],
+      "source": "Europe PMC",
+      "discovered_at": "2026-12-01"
     }
   ]
 }
