@@ -73,6 +73,23 @@
   font-size: 1.28rem;
 }
 
+[data-theme="clean-air"] .tool-grid-wrap:has(.home-tools) {
+  width: min(100% - 0.5rem, 70rem);
+}
+
+[data-theme="clean-air"] .tool-grid.home-tools .tool-btn.structure {
+  min-height: 4.4rem;
+  font-size: 1rem;
+}
+
+@media (min-width: 1100px) {
+  [data-theme="clean-air"] .tool-grid.home-tools .tool-btn,
+  [data-theme="clean-air"] .tool-grid.home-tools .tool-btn.structure {
+    min-height: 4.6rem;
+    font-size: 0.92rem;
+  }
+}
+
 [data-theme="clean-air"] .hero {
   background-size: cover, auto, cover;
 }

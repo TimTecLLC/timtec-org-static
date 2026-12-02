@@ -58,11 +58,13 @@
   --tool-coa: #cbb6ea;
   --tool-ttbot: #f3c2b4;
   --tool-sds: #c8e6b0;
+  --tool-compound: #f6d58a;
   --tool-structure-ink: #1e3a8a;
   --tool-idsearch-ink: #115e59;
   --tool-coa-ink: #4c1d95;
   --tool-ttbot-ink: #9a3412;
   --tool-sds-ink: #3f6212;
+  --tool-compound-ink: #6b4a0e;
   --tool-ttbot-accent: #ea580c;
   --tool-radius: 14px;
   --tool-shadow: 0 8px 18px rgba(3, 105, 161, 0.1);

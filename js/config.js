@@ -24,7 +24,6 @@ window.SITE_CONFIG = {
   ID_SMILES_URL: "https://structure.timtec.org/search",
   SDS_URL: "https://structure.timtec.org/msds",
   COA_URL: "https://structure.timtec.org/coa",
-  LEGACY_URL: "http://35.143.96.5:8081/cws/LoginUser.asp",
   CATALOG_URL:
     "https://www.timtec.org/assets/TimTec-Product-and-Services-catalog-2026.pdf",
   EIN: "92-1623387",
