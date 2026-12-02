@@ -64,9 +64,8 @@ Edit the same fields in `js/config.js` if they change. Header has **no** social 
 | ID / SMILES | https://structure.timtec.org/search |
 | SDS | https://structure.timtec.org/msds |
 | CoA | https://structure.timtec.org/coa |
-| Legacy catalog | http://35.143.96.5:8081/cws/LoginUser.asp |
 
-Homepage: Structure Search as a full-width primary tool button, then ID/SMILES, CoA, TT-BOT, and SDS as secondary buttons (2×2 on small screens, 4-across from 800px; max-width 720px).
+Homepage: Structure Search, Compound Management, ID/SMILES, CoA, TT-BOT, and SDS as one compact row of uniquely colored tool buttons on desktop (six-across from 1100px), wrapping two-across on smaller screens. Compound Management opens the homepage inquiry form with that topic preselected (`?topic=compound-management#inquiry`). Other catalog-tool pages keep Structure Search as the full-width primary button, then ID/SMILES, CoA, TT-BOT, and SDS (2×2 on small screens, 4-across from 800px; max-width 720px).
 
 ## Site map (public)
 

@@ -148,12 +148,6 @@ def footer(depth: int) -> str:
           </p>
         </div>
         <div>
-          <h2>Catalog tools</h2>
-          <ul>
-            <li><a href="http://35.143.96.5:8081/cws/LoginUser.asp" target="_blank" rel="noopener noreferrer">Legacy catalog login</a></li>
-          </ul>
-        </div>
-        <div>
           <h2>Site</h2>
           <ul>
             <li><a href="{pre}r-and-d-chemicals/">R&amp;D Chemicals</a></li>

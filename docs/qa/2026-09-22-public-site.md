@@ -10,7 +10,7 @@ Related hosts checked the same day (HTTP 200): `structure.timtec.org` structure 
 | --- | --- | --- |
 | Home hero image cropped as a square cover, with no text alternative | Home | Molecule image is now a real `<img>` with alt text, shown at a fixed square instead of a full-bleed crop. Background keeps the light teal wash. |
 | Catalog tool row missing on FAQ, Terms, and TimTec Network | FAQ, Terms, Network | Same Structure Search / ID-SMILES / CoA / TT-BOT / SDS row as the home page. Also added on Contact, R&D Chemicals, and the screening-collections hub. |
-| R&D tool row omitted CoA, SDS, and TT-BOT | R&D Chemicals | Full catalog row. Legacy catalog login remains a text link. |
+| R&D tool row omitted CoA, SDS, and TT-BOT | R&D Chemicals | Full catalog row. The leftover legacy catalog login text link was later removed on 2026-12-02. |
 | Inventory wording did not name A01/A02/A03, and lead times disagreed | Home, R&D Chemicals, FAQ, screening hub | A01 and A02 are Orlando in-stock (overnight–2 days; 180,000 ActiMol U.S. compounds). A03 is extended overseas stock (3–4 weeks, confirm on the quote; 1.5 million compounds on the R&D page). The old FAQ row that split “extended” (1–2 weeks) from “overseas” (3–4 weeks) is one A03 row. |
 | Contact block omitted the website | Every public footer, Contact card, Services quote | Visible block is TimTec, LLC; 1950 East Irlo Bronson Memorial Highway, Suite 301, Kissimmee, FL 34744; phone 302-292-8500; fax 302-292-8520; timtec@timtec.org; www.timtec.org. |
 | Footer Site column skipped Network | Public footers | Network sits with FAQ. |
@@ -49,7 +49,7 @@ The public site does not link to `ledger.timtec.org`. Billing on the contact pag
 | `https://ledger.timtec.org/` 307 body | Separate Caddy app, not this static repo. `GET /` returns 307. The `Location` header is `https://ledger.timtec.org/login?next=%2F`. The response body is the text `https://localhost:8443/login?next=%2F`. `/login` itself is HTTP 200 with title “TimTec Ledger”. Documented only; no change in this repository. |
 | `timtec.net` → www 301s | Still a host-level Apache change (`docs/htaccess-timtec.net.txt`). GitHub Pages cannot emit those redirects. |
 | Some customer logos are very small source files | They load. Replacing them needs official artwork; this pass does not redraw third-party marks. |
-| Legacy catalog is plain HTTP (`35.143.96.5:8081`) | Left as the existing bookmark. It is no longer a primary button. |
+| Legacy catalog login (plain HTTP bookmark) | Removed from the public footer, Privacy third-party list, and R&D Chemicals page on 2026-12-02. |
 | Theme comparison pages under `/themes/` | Internal, `noindex`. Not part of the public nav. |
 
 ## Not claimed

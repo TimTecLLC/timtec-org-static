@@ -142,6 +142,65 @@
     status.appendChild(document.createTextNode(" instead."));
   }
 
+  function normalizeTopic(value) {
+    return String(value || "")
+      .trim()
+      .toLowerCase()
+      .replace(/[-_]+/g, " ")
+      .replace(/\s+/g, " ");
+  }
+
+  function topicFromLocation() {
+    var params = new URLSearchParams(window.location.search || "");
+    var topic = params.get("topic") || "";
+    var hash = window.location.hash || "";
+    if (!topic && hash.indexOf("?") !== -1) {
+      var hashParams = new URLSearchParams(hash.slice(hash.indexOf("?") + 1));
+      topic = hashParams.get("topic") || "";
+    }
+    return topic;
+  }
+
+  function preselectInquiryTopic() {
+    var topicParam = topicFromLocation();
+    if (!topicParam) {
+      return;
+    }
+    var wanted = normalizeTopic(topicParam);
+    var forms = document.querySelectorAll("[data-mailto-form]");
+    var selected = false;
+    forms.forEach(function (form) {
+      var select = form.querySelector("select[name='topic']");
+      if (!select) return;
+      var match = null;
+      Array.prototype.forEach.call(select.options, function (opt) {
+        var label = normalizeTopic(opt.text);
+        var value = normalizeTopic(opt.value);
+        if (label === wanted || value === wanted) {
+          match = opt;
+        }
+      });
+      if (!match) {
+        Array.prototype.forEach.call(select.options, function (opt) {
+          var label = normalizeTopic(opt.text);
+          if (!match && (label.indexOf(wanted) !== -1 || wanted.indexOf(label) !== -1)) {
+            match = opt;
+          }
+        });
+      }
+      if (match) {
+        select.value = match.value;
+        selected = true;
+      }
+    });
+    var target = document.getElementById("inquiry") || (forms[0] || null);
+    if (target && (selected || /inquiry/i.test(window.location.hash || ""))) {
+      if (typeof target.scrollIntoView === "function") {
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+  }
+
   function setupForms() {
     document.querySelectorAll("[data-mailto-form]").forEach(function (form) {
       form.addEventListener("submit", function (event) {
@@ -491,6 +550,7 @@
   setupThemeChrome();
   setupNav();
   setupForms();
+  preselectInquiryTopic();
   setupCustomerStrip();
   loadHeroParticles();
   loadSiteStatus();
