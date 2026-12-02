@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:43:18Z",
+  "updated": "2026-12-02T01:58:03Z",
   "max_items": 40,
   "feeds": [
     {
@@ -63,323 +63,323 @@
   ],
   "items": [
     {
-      "feed_id": "sciencedaily-pharmacology",
-      "source": "ScienceDaily",
-      "title": "One of the most widely used food additives may trigger gut inflammation",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261128014312.htm",
-      "published": "2026-11-30T23:22:26Z",
-      "excerpt": "A common food additive found in countless everyday products may have a troubling effect on gut health. Scientists discovered that prolonged xanthan gum consumption in rats triggered colon…"
-    },
-    {
-      "feed_id": "sciencedaily-pharmacology",
-      "source": "ScienceDaily",
-      "title": "New pill lowers stubborn high blood pressure and may protect the kidneys",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
-      "published": "2026-11-30T10:59:10Z",
-      "excerpt": "An experimental medication called baxdrostat may offer a powerful new way to tackle both stubborn high blood pressure and chronic kidney disease. In a 26-week trial, the drug significantly lowered…"
-    },
-    {
-      "feed_id": "fierce-biotech",
-      "source": "Fierce Biotech",
-      "title": "Labcorp snaps up ‘select assets’ of MAKO Medical to boost lab, diagnostic offerings",
-      "url": "https://www.fiercebiotech.com/medtech/labcorp-snaps-select-assets-mako-medical-boost-lab-diagnostic-offerings",
-      "published": "2026-11-30T10:33:00Z",
-      "excerpt": "Labcorp is ending the year on a buying high as it pens a deal to acquire certain parts of MAKO Medical’s business."
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Identification of inhibitors of the Pseudomonas aeruginosa NADH:ubiquinone oxidoreductase (NQR) that hinder virulence factors",
+      "url": "https://www.nature.com/articles/s41467-026-79820-y",
+      "published": "2026-12-02T00:00:00Z",
+      "excerpt": ""
     },
     {
       "feed_id": "sciencedaily-pharmacology",
       "source": "ScienceDaily",
-      "title": "A single injection could help stop osteoarthritis in its tracks",
-      "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
-      "published": "2026-11-30T10:26:24Z",
-      "excerpt": "Researchers have identified a powerful natural defender of cartilage that could open the door to new treatments for osteoarthritis. The protein, called SHP, prevents the activity of enzymes…"
+      "title": "New drug burns fat even on a diet packed with fat and sugar",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+      "published": "2026-12-01T12:56:20Z",
+      "excerpt": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria…"
+    },
+    {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
+      "title": "Turmeric supplements may not relieve arthritis pain after all",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014715.htm",
+      "published": "2026-12-01T12:01:33Z",
+      "excerpt": "Turmeric supplements may offer far less relief from knee osteoarthritis pain than previously believed, according to a new Cochrane review. Researchers also uncovered concerns about the…"
+    },
+    {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
+      "title": "Scientists discover how Viagra may help stop cancer from spreading",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
+      "published": "2026-12-01T10:21:03Z",
+      "excerpt": "Viagra may help prevent cancer from spreading by cutting off cancer cells’ access to cholesterol, a resource essential for forming new tumors in distant organs. Researchers also discovered that…"
     },
     {
       "feed_id": "fierce-biotech",
       "source": "Fierce Biotech",
-      "title": "GSK subs in AZ vet to replace cancer chief heading to BioNTech",
-      "url": "https://www.fiercebiotech.com/biotech/gsk-subs-az-vet-replace-cancer-chief-heading-biontech",
-      "published": "2026-11-30T10:24:00Z",
-      "excerpt": "GSK’s oncology chief is heading to BioNTech, but the Big Pharma has already sourced a suitable replacement from fellow U.K.-based drugmaker AstraZeneca."
+      "title": "Novartis reshuffles top cancer team",
+      "url": "https://www.fiercebiotech.com/biotech/novartis-reshuffles-top-cancer-team",
+      "published": "2026-12-01T09:25:00Z",
+      "excerpt": "Novartis is swapping around some of the roles at the forefront of its cancer R&D work, Fierce has learned."
     },
     {
       "feed_id": "fierce-biotech",
       "source": "Fierce Biotech",
-      "title": "J&J’s IL-13 and TSLP bispecific clears mid-stage atopic dermatitis trial",
-      "url": "https://www.fiercebiotech.com/biotech/jjs-bispecific-atopic-dermatitis-clears-mid-stage-trial",
-      "published": "2026-11-30T09:44:00Z",
-      "excerpt": "A bispecific antibody Johnson & Johnson picked up in the $850 million acquisition of Proteologix has passed a mid-stage test in atopic dermatitis."
+      "title": "MAHA-backed Sara Brenner tapped to replace Kyle Diamantas as acting FDA commissioner",
+      "url": "https://www.fiercebiotech.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner",
+      "published": "2026-12-01T09:24:00Z",
+      "excerpt": "Sara Brenner, M.D., a MAHA-backed physician who previously served as acting commissioner at the FDA, has been tapped to return to that role as a replacement for Kyle Diamantas."
     },
     {
       "feed_id": "fierce-biotech",
       "source": "Fierce Biotech",
-      "title": "Summit’s ivonescimab beats Keytruda combo in global lung cancer trial with 30% progression or death benefit",
-      "url": "https://www.fiercebiotech.com/pharma/summit-ivonescimab-beats-keytruda-combo-global-lung-cancer-trial-30-progression-or-death",
-      "published": "2026-11-30T09:42:00Z",
-      "excerpt": "Summit’s ivonescimab has posted the first global phase 3 win against Keytruda in certain patients with first-line non-small cell lung cancer, bolstering the case for the PD-1xVEGF antibody—and the…"
+      "title": "Lilly arms itself with multibodies via $1B pact with existing partner Biolojic Design",
+      "url": "https://www.fiercebiotech.com/biotech/eli-lilly-arms-itself-biolojic-designs-multibodies-1b-pact",
+      "published": "2026-12-01T09:10:00Z",
+      "excerpt": "Eli Lilly has struck a multispecific antibody discovery and development deal with Biolojic Design, betting more than $1 billion in biobucks to rekindle its relationship with the biotech."
     },
     {
       "feed_id": "fierce-biotech",
       "source": "Fierce Biotech",
-      "title": "FDA dims Candel’s hopes of prostate cancer drug approval, sinking stock",
-      "url": "https://www.fiercebiotech.com/biotech/fda-dims-candels-hopes-prostate-cancer-drug-approval-sinking-stock",
-      "published": "2026-11-30T08:45:00Z",
-      "excerpt": "The FDA has dealt a blow to Candel Therapeutics’ hopes of getting its prostate cancer drug approved, with the agency raising doubts about the biotech’s disease-free survival data."
+      "title": "Epilepsy med from Lundbeck’s $2.5B buyout of Longboard reduces seizures in phase 3",
+      "url": "https://www.fiercebiotech.com/biotech/epilepsy-med-center-lundbecks-225b-buyout-londboard-reduces-seizures-phase-3",
+      "published": "2026-12-01T08:34:00Z",
+      "excerpt": "Lundbeck’s epilepsy med has reduced seizures in a phase 3 study, validating the company’s $2.5 billion buyout of Longboard Pharmaceuticals."
     },
     {
       "feed_id": "fierce-biotech",
       "source": "Fierce Biotech",
-      "title": "Zenas’ BMS-partnered autoimmune antibody fails phase 2 lupus trial",
-      "url": "https://www.fiercebiotech.com/biotech/zenas-bms-partnered-autoimmune-antibody-fails-phase-2-lupus-trial",
-      "published": "2026-11-30T08:18:00Z",
-      "excerpt": "A phase 2 study of Zenas BioPharma’s obexelimab in systemic lupus erythematosus has missed its primary endpoint, denting efforts to broaden the use of the Bristol Myers Squibb-partnered antibody."
+      "title": "NeoGenomics secures Medicare coverage for RaDaR ST in colorectal cancer",
+      "url": "https://www.fiercebiotech.com/medtech/neogenomics-secures-medicare-coverage-radar-st-colorectal-cancer",
+      "published": "2026-12-01T08:03:00Z",
+      "excerpt": "NeoGenomics has obtained Centers for Medicare & Medicaid Services coverage for its RaDaR ST molecular residual disease (MRD) assay in colorectal cancer (CRC)."
     },
     {
       "feed_id": "fierce-biotech",
       "source": "Fierce Biotech",
-      "title": "Phase 1 trial starts dip as China attains ‘dominant position’ for clinical studies: report",
-      "url": "https://www.fiercebiotech.com/biotech/phase-1-trial-starts-fall-amid-vc-shift-and-fda-dosing-reforms",
-      "published": "2026-11-30T05:02:00Z",
-      "excerpt": "Starts of industry-sponsored phase 1 studies have fallen amid near-record levels of overall clinical trial activity, according to a report by EFPIA and IQVIA."
+      "title": "Johnson & Johnson gets FDA green light for atrial fibrillation treatment platform",
+      "url": "https://www.fiercebiotech.com/medtech/johnson-johnson-gets-fda-green-light-atrial-fibrillation-treatment-platform",
+      "published": "2026-12-01T06:36:00Z",
+      "excerpt": "Johnson & Johnson has picked up FDA approval for its VARIPULSE Pro Platform."
     },
     {
       "feed_id": "fierce-biotech",
       "source": "Fierce Biotech",
-      "title": "FDA delays Vertex kidney disease drug decision by 3 months, but analysts remain bullish",
-      "url": "https://www.fiercebiotech.com/biotech/fda-delays-vertex-kidney-disease-drug-decision-3-months-analysts-remain-bullish",
-      "published": "2026-11-30T04:44:00Z",
-      "excerpt": "The FDA has delayed its approval decision for Vertex Pharmaceuticals’ kidney disease treatment povetacicept by three months, although analysts remain bullish about the drug’s prospects."
+      "title": "Shionogi to buy F2G for $800M upfront, doubling down on late-stage antifungal candidate",
+      "url": "https://www.fiercebiotech.com/biotech/shionogi-buy-f2g-800m-doubling-down-late-stage-antifungal-candidate",
+      "published": "2026-12-01T03:20:00Z",
+      "excerpt": "Shionogi has struck a deal to buy its partner F2G for $800 million upfront, securing global rights to an antifungal drug candidate that is approaching filings for approval."
     },
     {
       "feed_id": "fierce-biotech",
       "source": "Fierce Biotech",
-      "title": "Xzōm showcases Xeed platform and new EV characterization data at ISEVxTech 2026",
-      "url": "https://www.fiercebiotech.com/medtech/xzom-showcases-xeed-platform-and-new-ev-characterization-data-isevxtech-2026",
-      "published": "2026-11-30T02:58:00Z",
-      "excerpt": "Extracellular vesicle diagnostic company Xzōm has presented early data from its Xeed platform at the extracellular vesicle (EV) Technology and Translation Summit hosted by the International Society…"
+      "title": "Biogen follows Lilly’s lead by penning $515M LNP deal with China’s Metis TechBio",
+      "url": "https://www.fiercebiotech.com/biotech/biogen-follows-lillys-lead-penning-515m-lnp-deal-chinas-metis-techbio",
+      "published": "2026-12-01T03:00:00Z",
+      "excerpt": "Biogen has followed in the footsteps of Eli Lilly by seeking to access Metis TechBio’s AI drug delivery platform to develop muscle-targeted lipid nanoparticle therapies."
+    },
+    {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
+      "title": "A hormone that warns of heart failure may also fuel life-threatening blood clots",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261127203620.htm",
+      "published": "2026-12-01T02:52:10Z",
+      "excerpt": "A hormone routinely used to detect heart disease may be more than just a warning sign. Scientists discovered that elevated levels of BNP actively promote the formation of dangerous blood clots…"
     },
     {
       "feed_id": "fierce-biotech",
       "source": "Fierce Biotech",
-      "title": "Lab-grown human organs to support treatment research in new £20M Cambridge hub",
-      "url": "https://www.fiercebiotech.com/medtech/lab-grown-human-organs-support-treatment-research-new-ps20m-cambridge-hub",
-      "published": "2026-11-30T02:34:00Z",
-      "excerpt": "A new £20 million ($26.1 million) Cambridge, England, hub has opened where miniature lab-grown human organs will help scientists test next-gen medicines."
+      "title": "IQVIA launches AI model to ‘identify and mitigate risk’ for speedier clinical trial outcomes",
+      "url": "https://www.fiercebiotech.com/cro/iqvia-launches-ai-model-identify-and-mitigate-risk-speedier-clinical-trial-outcomes",
+      "published": "2026-12-01T01:38:00Z",
+      "excerpt": "IQVIA recently launched a new platform to help predict clinical trial outcomes."
     },
     {
       "feed_id": "nature-news",
       "source": "Nature",
-      "title": "Science spies: researchers have long been at the centre of espionage",
-      "url": "https://www.nature.com/articles/d41586-026-03771-z",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": "Doubt has been cast on accusations regarding Nvidia, but theft of scientific knowledge has shaped wars, industries and global rivalries for centuries."
+      "title": "Brain cells for hire: scientists are using computers that run on human neurons",
+      "url": "https://www.nature.com/articles/d41586-026-03514-0",
+      "published": "2026-12-01T00:00:00Z",
+      "excerpt": "Commercial hardware are making it easier for scientists to work on biocomputers."
     },
     {
       "feed_id": "nature-news",
       "source": "Nature",
-      "title": "The Moon needs its own official time: scientists can’t agree on what it should be",
-      "url": "https://www.nature.com/articles/d41586-026-03889-0",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": "Space agencies and metrologists want a standardized lunar time but can't agree on how best to define it."
+      "title": "Chinese scientists are flocking home: the transition isn’t always easy",
+      "url": "https://www.nature.com/articles/d41586-026-03880-9",
+      "published": "2026-12-01T00:00:00Z",
+      "excerpt": "Academics are returning to China at a higher rate than in the past. Although many find opportunities, some are struggling with the change."
     },
     {
       "feed_id": "nature-news",
       "source": "Nature",
-      "title": "What 580,000 ChatGPT messages reveal about how scientists use AI",
-      "url": "https://www.nature.com/articles/d41586-026-03898-z",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": "Study from OpenAI finds that scientists are using AI models to aid understanding, write papers, analyse results and develop software."
+      "title": "Anthropic releases quantum code-breaking algorithm — but the Internet is safe for now",
+      "url": "https://www.nature.com/articles/d41586-026-03913-3",
+      "published": "2026-12-01T00:00:00Z",
+      "excerpt": "The breakthrough uncovers weaknesses in quantum cryptography, but requires computers far beyond today’s capabilities."
     },
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
-      "title": "Author Correction: Cultured meat with enriched organoleptic properties by regulating cell differentiation",
-      "url": "https://www.nature.com/articles/s41467-026-78183-8",
-      "published": "2026-11-30T00:00:00Z",
+      "title": "Machine learning models identify compounds that mimic alcoholic flavor perception in alcohol-free beverages",
+      "url": "https://www.nature.com/articles/s41467-026-79234-w",
+      "published": "2026-12-01T00:00:00Z",
       "excerpt": ""
     },
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
-      "title": "A persistent tetraradical via charge-assisted π-bond activation",
-      "url": "https://www.nature.com/articles/s41467-026-79015-5",
-      "published": "2026-11-30T00:00:00Z",
+      "title": "Sugar-ring conformational control guides catalysis in GDP-β-l-fucose synthase",
+      "url": "https://www.nature.com/articles/s41467-026-79551-0",
+      "published": "2026-12-01T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Solvent-directed redox selectivity at laser-excited oxide nanoparticle interfaces",
+      "url": "https://www.nature.com/articles/s41467-026-79589-0",
+      "published": "2026-12-01T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Active surface phases of Ni-based water splitting electrodes and their kinetic behavior during OER",
+      "url": "https://www.nature.com/articles/s41467-026-79619-x",
+      "published": "2026-12-01T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Janus effect in heteronuclear Fe-Co dual-atom sites regulates catalytic ozonation pathway",
+      "url": "https://www.nature.com/articles/s41467-026-79688-y",
+      "published": "2026-12-01T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Deciphering the substituent effect on charge transport in solid-state framework lattice",
+      "url": "https://www.nature.com/articles/s41467-026-79729-6",
+      "published": "2026-12-01T00:00:00Z",
       "excerpt": ""
     },
     {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
-      "title": "Structural organization and regulatory mechanisms of HELLS-type chromatin remodelers",
-      "url": "https://www.nature.com/articles/s41467-026-79410-y",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Mapping the human cardiac histone proteoform landscape",
-      "url": "https://www.nature.com/articles/s41467-026-79511-8",
-      "published": "2026-11-30T00:00:00Z",
+      "title": "Membrane lipid as cofactor of cargo uptake and release by box-like lipid transfer proteins",
+      "url": "https://www.nature.com/articles/s41467-026-79837-3",
+      "published": "2026-12-01T00:00:00Z",
       "excerpt": ""
     },
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
-      "title": "Discovery of amyloid-like short peptide assembly codes via an experimentally validated predictive computational platform",
-      "url": "https://www.nature.com/articles/s41467-026-79591-6",
-      "published": "2026-11-30T00:00:00Z",
+      "title": "Coupled minima hopping and Monte Carlo active learning for catalytic potential energy surfaces",
+      "url": "https://www.nature.com/articles/s41524-026-02393-3",
+      "published": "2026-12-01T00:00:00Z",
       "excerpt": ""
     },
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
-      "title": "Author Correction: A covalent peptide-based lysosome-targeting protein degradation platform for cancer immunotherapy",
-      "url": "https://www.nature.com/articles/s41467-026-79734-9",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "A fusion-attachment-crosslinking method for cryo-EM structure determination of inactive GPCRs",
-      "url": "https://www.nature.com/articles/s41467-026-79784-z",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Author Correction: Persistent semiquinone radicals enable efficient near-infrared-driven H2O2 photosynthesis",
-      "url": "https://www.nature.com/articles/s41467-026-80003-y",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Author Correction: Visualization of oxophilic regulation for alkaline hydrogen evolution on Ni-based electrocatalyst via multimodal operando approaches",
-      "url": "https://www.nature.com/articles/s41467-026-80151-1",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Author Correction: Structural basis for 3C and 3CD recruitment by enteroviral genomes during negative-strand RNA synthesis",
-      "url": "https://www.nature.com/articles/s41467-026-80152-0",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Author Correction: Structural basis of amyloid Fibril assembly by plant seed storage proteins",
-      "url": "https://www.nature.com/articles/s41467-026-80184-6",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Evolution of origin sequence and recognition for licensing of eukaryotic DNA replication",
-      "url": "https://www.nature.com/articles/s41467-026-80203-6",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Author Correction: Controlled living ring expansion polymerization for the precision synthesis of cyclic poly(aryl isocyanides)",
-      "url": "https://www.nature.com/articles/s41467-026-80394-y",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Carbazole the hydrocarbon impostor",
-      "url": "https://www.nature.com/articles/s41557-026-02294-4",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Sustainable organofluorine challenges require teamwork",
-      "url": "https://www.nature.com/articles/s41557-026-02319-y",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Structural plasticity of a dissipative neuromorphic material enables temporal information processing",
-      "url": "https://www.nature.com/articles/s41565-026-02333-8",
-      "published": "2026-11-30T00:00:00Z",
+      "title": "Development of a machine vision framework for accelerated assessment of corrosion protection performance in barrier coatings using permeability images",
+      "url": "https://www.nature.com/articles/s41529-026-00923-4",
+      "published": "2026-12-01T00:00:00Z",
       "excerpt": ""
     },
     {
       "feed_id": "nature-chemical-biology",
       "source": "Nature Chemical Biology",
-      "title": "High-throughput affinity measurements of activation domain–coactivator interactions",
-      "url": "https://www.nature.com/articles/s41589-026-02354-3",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": "Nature Chemical Biology, Published online: 30 November 2026; doi:10.1038/s41589-026-02354-3 The study developed a high-throughput microfluidic-based platform to measure protein–protein affinities…"
-    },
-    {
-      "feed_id": "nature-chemical-biology",
-      "source": "Nature Chemical Biology",
-      "title": "Sequence-encoded interactions program internal condensate architecture",
-      "url": "https://www.nature.com/articles/s41589-026-02382-z",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": "Nature Chemical Biology, Published online: 30 November 2026; doi:10.1038/s41589-026-02382-z Using a programmable DNA system, the authors studied the organizing principle of multiphase architecture…"
-    },
-    {
-      "feed_id": "nature-chemical-biology",
-      "source": "Nature Chemical Biology",
-      "title": "Interdomain competition generates conserved pulsatory activity in BcLOV4",
-      "url": "https://www.nature.com/articles/s41589-026-02388-7",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": "Nature Chemical Biology, Published online: 30 November 2026; doi:10.1038/s41589-026-02388-7 Proteins integrate information into steady-state computations. Here Huang et al. find that a class of…"
-    },
-    {
-      "feed_id": "nature-chemical-biology",
-      "source": "Nature Chemical Biology",
-      "title": "Single-cell full-length nascent RNA-seq reveals allele, isoform and strand dynamics",
-      "url": "https://www.nature.com/articles/s41589-026-02407-7",
-      "published": "2026-11-30T00:00:00Z",
-      "excerpt": "Nature Chemical Biology, Published online: 30 November 2026; doi:10.1038/s41589-026-02407-7 Current nascent RNA analysis methods have limited resolution for revealing RNA dynamics. Here the authors…"
+      "title": "Modified oxazolidinone antibiotics exhibit altered context-specific ribosome stalling",
+      "url": "https://www.nature.com/articles/s41589-026-02399-4",
+      "published": "2026-12-01T00:00:00Z",
+      "excerpt": "Nature Chemical Biology, Published online: 01 December 2026; doi:10.1038/s41589-026-02399-4 The clinically used oxazolidinone antibiotic linezolid inhibits translation when alanine occupies the…"
     },
     {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
-      "title": "Interpreting MS-based imaging analyses of lipids",
-      "url": "https://www.nature.com/articles/s41592-026-03315-3",
-      "published": "2026-11-30T00:00:00Z",
+      "title": "Crossing the border",
+      "url": "https://www.nature.com/articles/s41593-026-02552-1",
+      "published": "2026-12-01T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Structural basis for Faf2/Ubx2-mediated hyperactivation of the p97/CDC48 segregase",
+      "url": "https://www.nature.com/articles/s41594-026-01949-7",
+      "published": "2026-12-01T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Effects of purslane seed oil on growth, lipids, fatty acids, and lipid metabolism genes in broilers",
+      "url": "https://www.nature.com/articles/s41598-026-76560-3",
+      "published": "2026-12-01T00:00:00Z",
       "excerpt": ""
     },
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
-      "title": "Speciated VOC emission factors and diurnal dynamics from sanitary landfill and refuse-derived fuel facilities",
-      "url": "https://www.nature.com/articles/s41598-026-67732-2",
-      "published": "2026-11-30T00:00:00Z",
+      "title": "Predictive modeling for optimizing natural antioxidant dosage to enhance biodiesel oxidative stability",
+      "url": "https://www.nature.com/articles/s41598-026-81116-6",
+      "published": "2026-12-01T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Design, synthesis, characterization, and anticancer evaluation of rationally designed exorphin C-derived peptides against breast cancer cells",
+      "url": "https://www.nature.com/articles/s41598-026-81352-w",
+      "published": "2026-12-01T00:00:00Z",
       "excerpt": ""
     },
     {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
-      "title": "Iterative AlphaFold2 workflow of G protein-coupled receptors using full length and trimmed sequences: a comparison with AlphaFold3",
-      "url": "https://www.nature.com/articles/s41598-026-72053-5",
-      "published": "2026-11-30T00:00:00Z",
+      "title": "Vitamin B12 modulates Porphyromonas gingivalis physiology under host environmental conditions relevant to periodontitis",
+      "url": "https://www.nature.com/articles/s41598-026-81674-9",
+      "published": "2026-12-01T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Sustainable corrosion inhibition of Cu90–Ni10 alloy thermal desalination tubing using a synergistic expired pharmaceutical/iodide system",
+      "url": "https://www.nature.com/articles/s41598-026-81962-4",
+      "published": "2026-12-01T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Combustion-derived Al-containing CeO2 nano-additive in Jatropha B20: short-term dispersion, physicochemical properties, engine performance and emissions",
+      "url": "https://www.nature.com/articles/s41598-026-82590-8",
+      "published": "2026-12-01T00:00:00Z",
       "excerpt": ""
     },
     {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
-      "title": "Design and in vitro-ex vivo performance evaluation of nanoformulations of Urtica dioica L. extracts in the treatment of androgenic alopecia",
-      "url": "https://www.nature.com/articles/s41598-026-72850-y",
-      "published": "2026-11-30T00:00:00Z",
+      "title": "Quercetin ameliorates experimental colitis with reduced ferroptosis associated injury and improved Nrf2 signaling and iron homeostasis",
+      "url": "https://www.nature.com/articles/s41598-026-82933-5",
+      "published": "2026-12-01T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Low-temperature solid-state thermolysis synthesis of zinc ferrite nanostructures for high-performance supercapacitor applications",
+      "url": "https://www.nature.com/articles/s41598-026-83042-z",
+      "published": "2026-12-01T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "MXenes functionalised with iron and cobalt single atoms as catalysts for cinnamaldehyde hydrogenation",
+      "url": "https://www.nature.com/articles/s41699-026-00754-6",
+      "published": "2026-12-01T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Author Correction: Dielectric-assisted transfer using single-crystal antimony oxide for two-dimensional material devices",
+      "url": "https://www.nature.com/articles/s41928-026-01764-4",
+      "published": "2026-12-01T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Temperature programming for one-pot upcycling of carbon-based waste into single-atom CO2 electroreduction catalysts",
+      "url": "https://www.nature.com/articles/s42004-026-02291-1",
+      "published": "2026-12-01T00:00:00Z",
       "excerpt": ""
     }
   ]
