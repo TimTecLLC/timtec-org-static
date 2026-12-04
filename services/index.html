@@ -306,6 +306,28 @@
           <p>When a screen needs compounds from several suppliers, TimTec can place the orders, receive and inspect shipments, spot-check identity and quantity by NMR, repackage into one vial or plate format, apply customer or sequential barcodes, and deliver a single database file (SD or a customer-specified format).</p>
           <p>Computational add-ons include diversity comparison, lipophilicity (LogP), aqueous solubility (LogS<sub>w</sub>), and absorption (F<sub>A</sub>) estimates. Related desktop software is offered separately at ChemDBsoft.com.</p>
         </div>
+        <div class="wrap">
+          <div class="plate-viz" data-plate-viz id="plate-layout">
+            <h3>Daughter plate layout</h3>
+            <p>Sample wells are shown filled. The outer columns are left empty for DMSO and assay controls. Hover or tap a well to see its ID.</p>
+            <div class="plate-toggle" role="group" aria-label="Plate format">
+              <button type="button" data-plate-size="96" aria-pressed="true">96-well</button>
+              <button type="button" data-plate-size="384" aria-pressed="false">384-well</button>
+            </div>
+            <div class="plate-frame">
+              <div class="plate-grid" data-plate-grid role="grid" aria-label="96-well plate layout"></div>
+            </div>
+            <p class="plate-count" data-plate-count>96-well plate: 80 compound wells + 16 control wells (96 total).</p>
+            <p class="plate-readout" data-plate-readout role="status" aria-live="polite">Hover or tap a well to see its ID.</p>
+            <ul class="plate-legend" aria-label="Legend">
+              <li><span class="plate-well is-sample" aria-hidden="true"></span> Sample well</li>
+              <li><span class="plate-well is-control" aria-hidden="true"></span> Empty control well (96-well: columns 1 and 12; 384-well: columns 1, 2, 23 and 24)</li>
+            </ul>
+            <p class="note">Example layout. Include any plate-map or control-column requirements in your inquiry.</p>
+            <p><a class="btn btn-ghost" href="../?topic=compound-management#inquiry">Compound management inquiry</a></p>
+            <noscript><p>96-well plate: 80 compound wells + 16 control wells. 384-well plate: 320 compound wells + 64 control wells.</p></noscript>
+          </div>
+        </div>
       </section>
 
       <section class="section" aria-labelledby="services-quote">
@@ -378,6 +400,7 @@
     </footer>
     <script src="../js/config.js"></script>
     <script src="../js/site.js"></script>
+    <script src="../js/plate-visualizer.js"></script>
     <script src="../js/timtec-analytics.js"></script>
   </body>
 </html>
