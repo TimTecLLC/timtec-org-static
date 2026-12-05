@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:18:25Z",
+  "updated": "2026-12-05T20:16:31Z",
   "max_items": 40,
   "feeds": [
     {
@@ -63,6 +63,54 @@
   ],
   "items": [
     {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
+      "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+      "published": "2026-12-05T17:50:11Z",
+      "excerpt": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis…"
+    },
+    {
+      "feed_id": "nature-news",
+      "source": "Nature",
+      "title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0",
+      "published": "2026-12-05T00:00:00Z",
+      "excerpt": "OpenAI says an AI model has overturned a longstanding conjecture in topology, closing a century-old saga if the results are verified."
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Voltage-regulated interfacial proton transfer orchestrates tandem nitrate reduction",
+      "url": "https://www.nature.com/articles/s41467-026-79618-y",
+      "published": "2026-12-05T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Computational vibrational spectroscopy identifies the bond asymmetry in hexagonal diamond",
+      "url": "https://www.nature.com/articles/s41467-026-79888-6",
+      "published": "2026-12-05T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Iron oxidation state and asymmetric coordination control the activity-stability tradeoff in Fe-N-C oxygen reduction catalysts",
+      "url": "https://www.nature.com/articles/s41467-026-79907-6",
+      "published": "2026-12-05T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Directly harvesting atmospheric ppm-level NO2 into electricity",
+      "url": "https://www.nature.com/articles/s41467-026-80141-3",
+      "published": "2026-12-05T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
       "title": "Heterogeneous oxygen intermediate coupling mechanism enables long-term seawater electrolysis",
@@ -71,10 +119,74 @@
       "excerpt": ""
     },
     {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Anion-regulated frameworks enable entropy engineering in sodium halide solid electrolytes",
+      "url": "https://www.nature.com/articles/s41467-026-80213-4",
+      "published": "2026-12-05T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Raw lacquer-derived sustainable interface enables stable Zn negative electrode for high-rate and low-temperature Zn-ion batteries",
+      "url": "https://www.nature.com/articles/s41467-026-80486-9",
+      "published": "2026-12-05T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Synthesis of methyl benzoate derivatives using a g-C3N4-supported Pd hybrid catalyst for the efficient esterification of aryl aldehydes",
+      "url": "https://www.nature.com/articles/s41598-026-67739-9",
+      "published": "2026-12-05T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Polyester dyeing with a natural colorant extracted from Garcinia cambogia fruit waste and antimicrobial assessment of the extract",
+      "url": "https://www.nature.com/articles/s41598-026-76781-6",
+      "published": "2026-12-05T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Modelling blue color TADF emitters: the role of hot exciton mediated reverse intersystem crossing",
+      "url": "https://www.nature.com/articles/s41598-026-78610-2",
+      "published": "2026-12-05T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Bio-functionalized Fe3O4 nanocatalyst based on basil seed mucilage for the synthesis of γ-lactam and 4H-pyran derivatives",
+      "url": "https://www.nature.com/articles/s41598-026-78935-y",
+      "published": "2026-12-05T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
       "title": "The self-sufficient Aspergillus fumigatus Δ9-fatty acid desaturase SdeA requires a fused cytochrome b5 domain and hinge-dependent self-association for virulence",
       "url": "https://www.nature.com/articles/s41598-026-80835-0",
+      "published": "2026-12-05T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "3D-printed ferulic acid-loaded alginate/PEG/nanocrystalline cellulose composite hydrogel inks for potential skin tissue engineering applications",
+      "url": "https://www.nature.com/articles/s41598-026-81561-3",
+      "published": "2026-12-05T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Molecular sensitization patterns to non-specific lipid transfer protein allergens in a polish cohort",
+      "url": "https://www.nature.com/articles/s41598-026-83761-3",
       "published": "2026-12-05T00:00:00Z",
       "excerpt": ""
     },
@@ -217,30 +329,6 @@
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
-      "title": "Intrinsic lattice formation strain guides screening of sulfide solid electrolytes",
-      "url": "https://www.nature.com/articles/s41524-026-02404-3",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Asymmetric energy landscapes control diffusion in glasses",
-      "url": "https://www.nature.com/articles/s41524-026-02409-y",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "High-throughput screening and rational design of high-mobility two-dimensional covalent organic frameworks",
-      "url": "https://www.nature.com/articles/s41535-026-00950-z",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
       "title": "Genetic encoding of backbone-constrained amino acids expands the protein Ramachandran landscape",
       "url": "https://www.nature.com/articles/s41557-026-02313-4",
       "published": "2026-12-04T00:00:00Z",
@@ -251,14 +339,6 @@
       "source": "Nature (Chemistry)",
       "title": "When polymers learn to adapt",
       "url": "https://www.nature.com/articles/s41563-026-02836-8",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Reaction-encoded structural plasticity in peptide nanofibrils for adaptive supramolecular catalysis",
-      "url": "https://www.nature.com/articles/s41565-026-02322-x",
       "published": "2026-12-04T00:00:00Z",
       "excerpt": ""
     },
@@ -299,86 +379,6 @@
       "source": "Nature (Biochemistry)",
       "title": "AI-designed whole genomes",
       "url": "https://www.nature.com/articles/s41592-026-03400-7",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Amphipathic helices enable fatty acid uptake and activation by human FATP2 at ER contact sites",
-      "url": "https://www.nature.com/articles/s41594-026-01935-z",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "A tubulin-GEF controls microtubule dynamics",
-      "url": "https://www.nature.com/articles/s41594-026-01938-w",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "An efficient novel one-pot synthesis of 2-acetamido-2-ylidene-4-thiazolidinones multicomponent and ultrasound-assisted green synthesis, molecular docking and insecticidal screening",
-      "url": "https://www.nature.com/articles/s41598-026-54654-2",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Formulation, insecticidal efficacy and cytotoxicity of a camphor oil-based nanoformulation against Sitotroga cerealella (Lepidoptera: Gelechiidae)",
-      "url": "https://www.nature.com/articles/s41598-026-76423-x",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Thermal decarboxylation of aza-annulation products via C = C bond isomerization for access to pyrrolin-2-ones",
-      "url": "https://www.nature.com/articles/s41598-026-79773-8",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Comparative evaluation of buckwheat husk-derived magnetic nanoadsorbents: physicochemical properties and methylene blue adsorption",
-      "url": "https://www.nature.com/articles/s41598-026-80740-6",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Comparative evaluation of saliva and blood multi-omics biomarkers for physical fitness prediction†",
-      "url": "https://www.nature.com/articles/s41598-026-80971-7",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Effects of sucrose on hydration kinetics, compressive strength, and chloride binding of cement-based materials: mechanistic insights",
-      "url": "https://www.nature.com/articles/s41598-026-81555-1",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Protective effect of pyrroloquinoline quinone and chlorogenic acid on canine semen during cool temperature",
-      "url": "https://www.nature.com/articles/s41598-026-82726-w",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Selenium, silicon dioxide, and zinc oxide nanoparticles alleviate paraquat-induced oxidative stress and enhance photosynthetic performance in sweet corn",
-      "url": "https://www.nature.com/articles/s41598-026-82759-1",
       "published": "2026-12-04T00:00:00Z",
       "excerpt": ""
     }
