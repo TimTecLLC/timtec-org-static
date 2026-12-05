@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T20:38:55Z",
+  "updated": "2026-12-05T07:18:25Z",
   "max_items": 40,
   "feeds": [
     {
@@ -63,6 +63,30 @@
   ],
   "items": [
     {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Heterogeneous oxygen intermediate coupling mechanism enables long-term seawater electrolysis",
+      "url": "https://www.nature.com/articles/s41467-026-80175-7",
+      "published": "2026-12-05T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "The self-sufficient Aspergillus fumigatus Δ9-fatty acid desaturase SdeA requires a fused cytochrome b5 domain and hinge-dependent self-association for virulence",
+      "url": "https://www.nature.com/articles/s41598-026-80835-0",
+      "published": "2026-12-05T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "N120 glycosylation modulates Trop2 assembly and hRS7-mediated internalization",
+      "url": "https://www.nature.com/articles/s42003-026-11401-7",
+      "published": "2026-12-05T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "fierce-biotech",
       "source": "Fierce Biotech",
       "title": "'The Top Line': What went down at London Life Sciences Week?",
@@ -105,6 +129,14 @@
     {
       "feed_id": "nature-news",
       "source": "Nature",
+      "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
+      "url": "https://www.nature.com/articles/d41586-026-03930-2",
+      "published": "2026-12-04T00:00:00Z",
+      "excerpt": "Race to develop engineered tissue for damaged hearts heats up."
+    },
+    {
+      "feed_id": "nature-news",
+      "source": "Nature",
       "title": "The super El Niño is peaking — forecasts for 2027 are ominous",
       "url": "https://www.nature.com/articles/d41586-026-03976-2",
       "published": "2026-12-04T00:00:00Z",
@@ -123,6 +155,14 @@
       "source": "Nature (Biochemistry)",
       "title": "Bulk polymerization of conjugated vinyl monomers initiated by organic phosphines and subsequent ring-closing without high dilution",
       "url": "https://www.nature.com/articles/s41428-026-01275-1",
+      "published": "2026-12-04T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "A heterotrimeric DEG/ENaC channel with a single peptide binding site gated by the endogenous wound signal Vulnusin",
+      "url": "https://www.nature.com/articles/s41467-026-78780-7",
       "published": "2026-12-04T00:00:00Z",
       "excerpt": ""
     },
@@ -171,6 +211,14 @@
       "source": "Nature (Chemistry)",
       "title": "Achieving ultralong organic phosphorescence via doublet radical cation-enhanced intersystem crossing",
       "url": "https://www.nature.com/articles/s41467-026-80305-1",
+      "published": "2026-12-04T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Intrinsic lattice formation strain guides screening of sulfide solid electrolytes",
+      "url": "https://www.nature.com/articles/s41524-026-02404-3",
       "published": "2026-12-04T00:00:00Z",
       "excerpt": ""
     },
@@ -311,6 +359,14 @@
       "excerpt": ""
     },
     {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Effects of sucrose on hydration kinetics, compressive strength, and chloride binding of cement-based materials: mechanistic insights",
+      "url": "https://www.nature.com/articles/s41598-026-81555-1",
+      "published": "2026-12-04T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
       "title": "Protective effect of pyrroloquinoline quinone and chlorogenic acid on canine semen during cool temperature",
@@ -323,62 +379,6 @@
       "source": "Nature (Biochemistry)",
       "title": "Selenium, silicon dioxide, and zinc oxide nanoparticles alleviate paraquat-induced oxidative stress and enhance photosynthetic performance in sweet corn",
       "url": "https://www.nature.com/articles/s41598-026-82759-1",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "The protective effect of Jiawei-WuBei-San on alcohol-induced gastric ulcers in mice and its antioxidant stress mechanism",
-      "url": "https://www.nature.com/articles/s41598-026-82788-w",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Li-ion and H+/(NH4)+-ions supercapacitors of energy on par with Li-ion and Ni-Cd batteries from composites of polyaniline, copper oxides, and vanadium oxides",
-      "url": "https://www.nature.com/articles/s41598-026-82793-z",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Synergistic extraction of lithium from spent lithium-ion battery recycling effluent using modified ionic liquids",
-      "url": "https://www.nature.com/articles/s41598-026-82920-w",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Deep eutectic solvent-impregnated cellulose triacetate matrix as a dual-function platform for selective preconcentration and colorimetric detection of Ni(II) ions",
-      "url": "https://www.nature.com/articles/s41598-026-82922-8",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Integrated in vivo and in silico assessment of ibuprofen-induced oxidative stress, genotoxicity, and chlorophyll biosynthesis in Allium cepa",
-      "url": "https://www.nature.com/articles/s41598-026-82955-z",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Comparative assessment of Ca- and Mg-doped ZnO nanoparticles synthesized using Malvastrum coromandelianum leaf extract for photocatalytic and bioagricultural applications",
-      "url": "https://www.nature.com/articles/s41598-026-83191-1",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Rational integration of graphene oxide on Sn-BDC MOF for enhanced supercapacitor activity",
-      "url": "https://www.nature.com/articles/s41598-026-83271-2",
       "published": "2026-12-04T00:00:00Z",
       "excerpt": ""
     }
