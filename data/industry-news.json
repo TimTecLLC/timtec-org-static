@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:04:18Z",
+  "updated": "2026-12-06T20:16:56Z",
   "max_items": 40,
   "feeds": [
     {
@@ -63,10 +63,138 @@
   ],
   "items": [
     {
+      "feed_id": "fierce-biotech",
+      "source": "Fierce Biotech",
+      "title": "New Medicare glucose monitoring coverage proposal spooks Dexcom and Abbott investors",
+      "url": "https://www.fiercebiotech.com/medtech/new-medicare-glucose-monitoring-coverage-proposal-spooks-dexcom-and-abbott-investors",
+      "published": "2026-12-06T04:30:00Z",
+      "excerpt": "The US Medicare agency has proposed limiting coverage criteria for continuous glucose monitors (CGMs)—a move that prompted stocks to slide 15% for Dexcom and 4% for Abbott."
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "A molecular pump for the synthesis and diversification of mechanically planar chiral rotaxanes",
+      "url": "https://www.nature.com/articles/s41467-026-79781-2",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
       "title": "Closed-to-open-shell molecular sensing enables highly selective detection of chemical warfare agents",
       "url": "https://www.nature.com/articles/s41467-026-79915-6",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Mechanism of phospholipid transport to the bacterial outer membrane by TAM",
+      "url": "https://www.nature.com/articles/s41467-026-79979-4",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Structural mechanism of alkaline sensation by an ionotropic taste receptor",
+      "url": "https://www.nature.com/articles/s41467-026-80086-7",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Diffusive ssDNA surveillance and bidirectional exoribonucleolysis by RNase H2 ensure thorough clearance of RNA–DNA hybrids",
+      "url": "https://www.nature.com/articles/s41467-026-80108-4",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Crystallographic observation of Fe–NO bond photoactivation in a nonheme iron nitrosyl complex",
+      "url": "https://www.nature.com/articles/s41467-026-80128-0",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Continuous-wave lasing in organic semiconductors through triplet–phonon decoupling",
+      "url": "https://www.nature.com/articles/s41467-026-80202-7",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Cooperative organocatalysis in polymer science",
+      "url": "https://www.nature.com/articles/s41467-026-80351-9",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Mechanically driven proton pump via carbon dots linked egg white hydrogel for piezo-protonic device",
+      "url": "https://www.nature.com/articles/s41467-026-80354-6",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Regio- and diastereoselective annulation of α,β-unsaturated aldimines with 1,3-dienes by rare-earth-catalyzed allylic C(sp3)−H activation",
+      "url": "https://www.nature.com/articles/s41467-026-80369-z",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Antidiabetic and antioxidant potential of Oenocarpus bataua Mart: a metabolomic and in silico study",
+      "url": "https://www.nature.com/articles/s41538-026-01279-4",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Cardiac safety evaluation of risperidone and Salix mucronata in ketamine-induced Sprague–Dawley rats",
+      "url": "https://www.nature.com/articles/s41598-026-81662-z",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Hybrid kinetic–machine learning modeling of drug release rate in polymeric system through unique mathematical analysis",
+      "url": "https://www.nature.com/articles/s41598-026-81774-6",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Large endothelial extracellular vesicles in addition to mineral particles drive phosphate-induced inflammatory and stress responses",
+      "url": "https://www.nature.com/articles/s41598-026-82269-0",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Proteome-wide screening identifies Skp as a suppressor of the liquid-to-solid transition of p53 condensates",
+      "url": "https://www.nature.com/articles/s41598-026-82289-w",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Synthesis of magnetic MnFe2O4 nanocatalyst for efficient oxytetracycline degradation in aqueous solutions",
+      "url": "https://www.nature.com/articles/s41598-026-82627-y",
       "published": "2026-12-06T00:00:00Z",
       "excerpt": ""
     },
@@ -101,6 +229,38 @@
       "url": "https://www.nature.com/articles/s41598-026-83389-3",
       "published": "2026-12-06T00:00:00Z",
       "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Antibacterial and antioxidant activities of Pinus brutia cone extracts prepared with different solvents and LC–MS/MS profiling of the methanol extract",
+      "url": "https://www.nature.com/articles/s41598-026-83699-6",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "A Co-Tyr MOF-enhanced bacterial cellulose nanogel indicator for early visual warning of chicken meat quality deterioration",
+      "url": "https://www.nature.com/articles/s41598-026-83820-9",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Cannabigerol alters colonic fatty acid handling in a rat model of high-fat high-sucrose diet-induced metabolic dysregulation",
+      "url": "https://www.nature.com/articles/s41598-026-83823-6",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
+      "title": "People who live to 100 share a surprising gut bacteria trait",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
+      "published": "2026-12-05T20:51:29Z",
+      "excerpt": "Scientists have uncovered a potentially protective function of gut bacteria associated with exceptional human longevity. Enhancing this activity with engineered bacteria improved metabolic health in…"
     },
     {
       "feed_id": "sciencedaily-pharmacology",
@@ -221,166 +381,6 @@
       "url": "https://www.nature.com/articles/s41598-026-81561-3",
       "published": "2026-12-05T00:00:00Z",
       "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Molecular sensitization patterns to non-specific lipid transfer protein allergens in a polish cohort",
-      "url": "https://www.nature.com/articles/s41598-026-83761-3",
-      "published": "2026-12-05T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "N120 glycosylation modulates Trop2 assembly and hRS7-mediated internalization",
-      "url": "https://www.nature.com/articles/s42003-026-11401-7",
-      "published": "2026-12-05T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "fierce-biotech",
-      "source": "Fierce Biotech",
-      "title": "'The Top Line': What went down at London Life Sciences Week?",
-      "url": "https://www.fiercebiotech.com/biotech/top-line-what-went-down-london-life-sciences-week",
-      "published": "2026-12-04T10:28:00Z",
-      "excerpt": "The biopharma world descended on London once again in November, and Fierce’s James Waldron and Ben Adams were both there to take the temperature of the industry."
-    },
-    {
-      "feed_id": "fierce-biotech",
-      "source": "Fierce Biotech",
-      "title": "BMS cuts ribbon at new $530M cancer R&D facility in San Diego",
-      "url": "https://www.fiercebiotech.com/biotech/bms-cuts-ribbon-new-530m-rd-home-san-diego",
-      "published": "2026-12-04T09:26:00Z",
-      "excerpt": "Bristol Myers Squibb has opened the doors to its brand-new $530 million R&D campus in San Diego, which will serve as the pharma giant’s flagship facility for cancer-focused scientific discovery."
-    },
-    {
-      "feed_id": "fierce-biotech",
-      "source": "Fierce Biotech",
-      "title": "FDA approves Boston Scientific’s coronary disease device",
-      "url": "https://www.fiercebiotech.com/medtech/fda-approves-boston-scientifics-coronary-disease-device",
-      "published": "2026-12-04T08:12:00Z",
-      "excerpt": "Boston Scientific has received FDA approval for the SEISMIQ 4CE Coronary Intravascular Lithotripsy (IVL) Catheter for patients with severely calcified coronary artery disease (CAD)."
-    },
-    {
-      "feed_id": "fierce-biotech",
-      "source": "Fierce Biotech",
-      "title": "Verily Health chief executive hits the exit as CTO Scott Burke takes reins",
-      "url": "https://www.fiercebiotech.com/medtech/verily-health-chief-executive-hits-exit-cto-scott-burke-picks-reins",
-      "published": "2026-12-04T02:38:00Z",
-      "excerpt": "Verily Health’s CEO Stephen Gillett is stepping down for “another opportunity outside the company.”"
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "What the world’s biggest AI research conference reveals about the future of the field",
-      "url": "https://www.nature.com/articles/d41586-026-02726-8",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": "As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared."
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "‘Exciting times’: stem-cell treatments for heart failure show promise",
-      "url": "https://www.nature.com/articles/d41586-026-03930-2",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": "Race to develop engineered tissue for damaged hearts heats up."
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "The super El Niño is peaking — forecasts for 2027 are ominous",
-      "url": "https://www.nature.com/articles/d41586-026-03976-2",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": "The heat pouring out of the Pacific Ocean is driving global average temperatures to record highs."
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "What’s going on with AI and Internet encryption?",
-      "url": "https://www.nature.com/articles/d41586-026-03989-x",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": "We round-up a week that has seen rumours, a quantum code-breaking algorithm, and calls urging the migration to post-quantum cryptography."
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Bulk polymerization of conjugated vinyl monomers initiated by organic phosphines and subsequent ring-closing without high dilution",
-      "url": "https://www.nature.com/articles/s41428-026-01275-1",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "A heterotrimeric DEG/ENaC channel with a single peptide binding site gated by the endogenous wound signal Vulnusin",
-      "url": "https://www.nature.com/articles/s41467-026-78780-7",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "A pillar[5]arene-based unidirectional rotary molecular motor",
-      "url": "https://www.nature.com/articles/s41467-026-79844-4",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Cryo-EM analysis of malignant hyperthermia RyR1 shows symmetry-breaking pore block by the 1,4-benzothiazepine S107",
-      "url": "https://www.nature.com/articles/s41467-026-80085-8",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Solvent-regulated weaving of two-dimensional honeycomb hydrogen-bonded organic frameworks",
-      "url": "https://www.nature.com/articles/s41467-026-80217-0",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Tuning interlayer and intralayer interactions between zero‑dimensional building units to construct high‑porosity metal-organic frameworks",
-      "url": "https://www.nature.com/articles/s41467-026-80241-0",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Achieving ultralong organic phosphorescence via doublet radical cation-enhanced intersystem crossing",
-      "url": "https://www.nature.com/articles/s41467-026-80305-1",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Genetic encoding of backbone-constrained amino acids expands the protein Ramachandran landscape",
-      "url": "https://www.nature.com/articles/s41557-026-02313-4",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "When polymers learn to adapt",
-      "url": "https://www.nature.com/articles/s41563-026-02836-8",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemical-biology",
-      "source": "Nature Chemical Biology",
-      "title": "Discovery of a VHL molecular glue degrader of GEMIN3 by picowell RNA-seq",
-      "url": "https://www.nature.com/articles/s41589-026-02381-0",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": "Nature Chemical Biology, Published online: 04 December 2026; doi:10.1038/s41589-026-02381-0 The authors combined a target-agnostic RNA-seq screen with a von Hippel–Lindau (VHL)-focused chemical…"
     }
   ]
 }
