@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:16:31Z",
+  "updated": "2026-12-06T07:04:18Z",
   "max_items": 40,
   "feeds": [
     {
@@ -62,6 +62,46 @@
     }
   ],
   "items": [
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Closed-to-open-shell molecular sensing enables highly selective detection of chemical warfare agents",
+      "url": "https://www.nature.com/articles/s41467-026-79915-6",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Integrated virtual screening and molecular dynamics identify a potential dual LasR/PqsR-targeting natural product against Pseudomonas aeruginosa",
+      "url": "https://www.nature.com/articles/s41598-026-83231-w",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Comparative characterisation and Cu(II) adsorption performance of biochar/Fe3O4 nanocomposites derived from sugarcane bagasse and corn stalk",
+      "url": "https://www.nature.com/articles/s41598-026-83245-4",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Effects of sulphur and zinc nutrition on yield, protein, and oil quality of sunflower hybrids",
+      "url": "https://www.nature.com/articles/s41598-026-83255-2",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Green synthesis of MgO-CuO nanocomposite for rapid visible-light photocatalytic degradation of direct Red 31",
+      "url": "https://www.nature.com/articles/s41598-026-83389-3",
+      "published": "2026-12-06T00:00:00Z",
+      "excerpt": ""
+    },
     {
       "feed_id": "sciencedaily-pharmacology",
       "source": "ScienceDaily",
@@ -281,14 +321,6 @@
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
-      "title": "Coupled phase transitions in crystalline solids with extreme chemical disorder",
-      "url": "https://www.nature.com/articles/s41467-026-79763-4",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
       "title": "A pillar[5]arene-based unidirectional rotary molecular motor",
       "url": "https://www.nature.com/articles/s41467-026-79844-4",
       "published": "2026-12-04T00:00:00Z",
@@ -349,38 +381,6 @@
       "url": "https://www.nature.com/articles/s41589-026-02381-0",
       "published": "2026-12-04T00:00:00Z",
       "excerpt": "Nature Chemical Biology, Published online: 04 December 2026; doi:10.1038/s41589-026-02381-0 The authors combined a target-agnostic RNA-seq screen with a von Hippel–Lindau (VHL)-focused chemical…"
-    },
-    {
-      "feed_id": "nature-chemical-biology",
-      "source": "Nature Chemical Biology",
-      "title": "Rapid degradation of ribosomal proteins determines the role of r-proteins on the ribosome",
-      "url": "https://www.nature.com/articles/s41589-026-02405-9",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": "Nature Chemical Biology, Published online: 04 December 2026; doi:10.1038/s41589-026-02405-9 The authors developed a chemically induced degradation method for rapid removal of single proteins from…"
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Next-generation enzymes for genome engineering",
-      "url": "https://www.nature.com/articles/s41592-026-03397-z",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "New detectors for biological microscopy",
-      "url": "https://www.nature.com/articles/s41592-026-03398-y",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "AI-designed whole genomes",
-      "url": "https://www.nature.com/articles/s41592-026-03400-7",
-      "published": "2026-12-04T00:00:00Z",
-      "excerpt": ""
     }
   ]
 }
