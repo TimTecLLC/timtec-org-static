@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T20:16:56Z",
+  "updated": "2026-12-07T07:42:07Z",
   "max_items": 40,
   "feeds": [
     {
@@ -62,6 +62,30 @@
     }
   ],
   "items": [
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "A surfactant cocktail overcomes air–water interface artifacts in single-particle cryoEM",
+      "url": "https://www.nature.com/articles/s41467-026-79772-3",
+      "published": "2026-12-07T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Development of a mass spectrometry method to assess lipoprotein quality in cardiovascular diseases",
+      "url": "https://www.nature.com/articles/s41598-026-81864-5",
+      "published": "2026-12-07T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Electrochemical corrosion behavior of arc-sprayed molybdenum coatings on AISI 316L stainless steel in simulated Mediterranean seawater",
+      "url": "https://www.nature.com/articles/s41598-026-83141-x",
+      "published": "2026-12-07T00:00:00Z",
+      "excerpt": ""
+    },
     {
       "feed_id": "fierce-biotech",
       "source": "Fierce Biotech",
@@ -355,30 +379,6 @@
       "source": "Nature (Chemistry)",
       "title": "Modelling blue color TADF emitters: the role of hot exciton mediated reverse intersystem crossing",
       "url": "https://www.nature.com/articles/s41598-026-78610-2",
-      "published": "2026-12-05T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Bio-functionalized Fe3O4 nanocatalyst based on basil seed mucilage for the synthesis of γ-lactam and 4H-pyran derivatives",
-      "url": "https://www.nature.com/articles/s41598-026-78935-y",
-      "published": "2026-12-05T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "The self-sufficient Aspergillus fumigatus Δ9-fatty acid desaturase SdeA requires a fused cytochrome b5 domain and hinge-dependent self-association for virulence",
-      "url": "https://www.nature.com/articles/s41598-026-80835-0",
-      "published": "2026-12-05T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "3D-printed ferulic acid-loaded alginate/PEG/nanocrystalline cellulose composite hydrogel inks for potential skin tissue engineering applications",
-      "url": "https://www.nature.com/articles/s41598-026-81561-3",
       "published": "2026-12-05T00:00:00Z",
       "excerpt": ""
     }
