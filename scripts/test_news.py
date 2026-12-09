@@ -231,6 +231,11 @@ class CitedTests(unittest.TestCase):
         post = render_post(live[0])
         self.assertNotIn("Secret draft", hub)
         self.assertIn("Published screen", hub)
+        self.assertIn("Literature Evidence Map", hub)
+        self.assertIn('href="evidence-map/"', hub)
+        self.assertIn('href="evidence-map/timtec_literature_database.csv"', hub)
+        body = hub.split("<body>", 1)[1]
+        self.assertLess(body.index("evidence-feature"), body.index("Published screen"))
         self.assertIn('"@type": "CollectionPage"', hub)
         self.assertIn('"@type": "ItemList"', hub)
         self.assertIn("ScholarlyArticle", post)

@@ -127,8 +127,11 @@ def header(depth: int, current: str | None) -> str:
     </header>"""
 
 
-def footer(depth: int) -> str:
+def footer(depth: int, *, analytics: bool = True) -> str:
     pre = prefix(depth)
+    analytics_tag = (
+        f'\n    <script src="{pre}js/timtec-analytics.js"></script>' if analytics else ""
+    )
     return f"""    <footer class="site-footer">
       <div class="wrap footer-grid">
         <div>
@@ -175,8 +178,7 @@ def footer(depth: int) -> str:
       </div>
     </footer>
     <script src="{pre}js/config.js"></script>
-    <script src="{pre}js/site.js"></script>
-    <script src="{pre}js/timtec-analytics.js"></script>"""
+    <script src="{pre}js/site.js"></script>{analytics_tag}"""
 
 
 def render_document(

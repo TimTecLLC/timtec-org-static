@@ -2182,3 +2182,18 @@ body.has-compare-bar {
 .catalog-downloads .catalog-size {
   white-space: nowrap;
 }
+
+/* Featured literature map on Cited in Research. Sits above the paper cards. */
+.evidence-feature {
+  border-color: var(--teal);
+  background: var(--note-bg);
+}
+
+.evidence-feature .kicker {
+  margin-bottom: 0.35rem;
+}
+
+.evidence-feature-links {
+  margin: 0.75rem 0 0;
+  font-weight: 600;
+}
