@@ -2119,3 +2119,66 @@ body.has-compare-bar {
     grid-template-columns: 0.9rem repeat(var(--plate-cols), minmax(0, 1fr));
   }
 }
+
+/* Catalog downloads table (R&D Chemicals) */
+.catalog-downloads {
+  max-width: 56rem;
+}
+
+.catalog-downloads th,
+.catalog-downloads td {
+  vertical-align: top;
+}
+
+.catalog-downloads tbody th {
+  background: transparent;
+  white-space: nowrap;
+}
+
+.catalog-downloads .catalog-stock {
+  display: block;
+  font-weight: 400;
+  font-size: 0.9em;
+  color: var(--ink-muted);
+}
+
+.catalog-downloads .catalog-parts a {
+  display: inline-block;
+  white-space: nowrap;
+  line-height: 1.7;
+}
+
+.catalog-downloads td a {
+  white-space: nowrap;
+}
+
+.catalog-downloads-note {
+  margin-top: 0.7rem;
+  font-size: 0.95rem;
+}
+
+.catalog-downloads-note .catalog-updated {
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+
+@media (max-width: 639px) {
+  .catalog-downloads th,
+  .catalog-downloads td {
+    padding: 0.45rem 0.4rem;
+    font-size: 0.86rem;
+  }
+
+  .catalog-downloads tbody th {
+    white-space: normal;
+  }
+
+  .catalog-downloads .catalog-parts a,
+  .catalog-downloads td a {
+    white-space: normal;
+  }
+}
+
+.catalog-downloads .catalog-size {
+  white-space: nowrap;
+}
