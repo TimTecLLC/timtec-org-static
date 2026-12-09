@@ -9,6 +9,10 @@ Writes index.html and timtec_literature_database.csv next to data.json.
 The page uses the site header, nav, and footer. It does not load remote
 fonts, the analytics script, or any script hosted on another origin.
 DOI links are the only outbound links in the map itself.
+
+Also reads register.json (papers listed in TimTec's Cited in Research index
+that are not mapped above) and crosscheck.json (how the 40 mapped papers
+relate to that index), and writes timtec_vendor_register.csv.
 """
 
 from __future__ import annotations
@@ -29,6 +33,8 @@ from site_chrome import SITE, footer, header, json_ld, organization  # noqa: E40
 PAPER_COUNT = 40
 SONG_DOI = "10.3389/fcell.2021.665646"
 PERKINS_DOI = "10.3390/biology3040645"
+REGISTER_START = "<!--REGISTER-START-->"
+REGISTER_END = "<!--REGISTER-END-->"
 
 AREA_ORDER = [
     "Infectious disease",
@@ -160,6 +166,151 @@ def write_csv(papers: list[dict]) -> None:
             writer.writerow(row)
 
 
+def load_register() -> tuple[list[dict], dict]:
+    register = json.loads((BASE / "register.json").read_text(encoding="utf-8"))
+    cc = json.loads((BASE / "crosscheck.json").read_text(encoding="utf-8"))
+    dois = [row["doi"].lower() for row in register]
+    if len(set(dois)) != len(dois):
+        raise SystemExit("register.json has a duplicate DOI")
+    if any(not row["doi"] for row in register):
+        raise SystemExit("register.json has a row without a DOI")
+    if cc["n_register"] != len(register) + len(cc["in"]):
+        raise SystemExit(
+            f"crosscheck.json n_register ({cc['n_register']}) must equal register rows "
+            f"({len(register)}) plus mapped papers found in the index ({len(cc['in'])})"
+        )
+    return register, cc
+
+
+def write_register_csv(register: list[dict]) -> None:
+    path = BASE / "timtec_vendor_register.csv"
+    with path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.writer(handle)
+        writer.writerow(["Title", "First author", "Journal", "Year", "DOI", "Collection named by vendor", "Vendor note"])
+        for row in register:
+            writer.writerow([
+                row["title"], row["authors"], row["journal"], row["year"],
+                "https://doi.org/" + row["doi"], row["coll"], row["vendornote"],
+            ])
+
+
+def _norm(text: str) -> str:
+    text = (text or "").lower()
+    text = "".join(ch if ch.isalnum() or ch == " " else " " for ch in text)
+    return " ".join(text.split())
+
+
+def register_row(row: dict) -> str:
+    doi = html.escape(row["doi"], quote=True)
+    title = html.escape(row["title"])
+    meta = " · ".join(x for x in [html.escape(row["authors"] or ""), html.escape(row["journal"] or ""), str(row["year"] or "")] if x)
+    tag = html.escape(row["coll"]) if row["coll"] else ""
+    q = _norm(" ".join([row["title"], row["authors"] or "", row["journal"] or "", row["coll"] or ""]))
+    return (
+        # data-pubyear, not data-year: js/site.js writes the current year into
+        # every [data-year] element (the footer copyright) and that would wipe the row.
+        f'<div class="rrow" data-named="{1 if row["coll"] else 0}" data-q="{html.escape(q, quote=True)}" '
+        f'data-pubyear="{row["year"] or 0}" data-auth="{html.escape(_norm(row["authors"]), quote=True)}" '
+        f'data-journal="{html.escape(_norm(row["journal"]), quote=True)}">'
+        f'<div class="ryear">{row["year"] or ""}</div>'
+        f'<div class="rmain"><a class="rt" href="https://doi.org/{doi}" target="_blank" rel="noopener">{title}</a>'
+        f'<div class="rmeta">{meta}</div></div>'
+        + (f'<div class="rtag">{tag}</div>' if tag else '<div class="rtag empty"></div>')
+        + "</div>"
+    )
+
+
+def register_block(register: list[dict], cc: dict, n_papers: int) -> str:
+    named = sum(1 for row in register if row["coll"])
+    absent = "; ".join(html.escape(x) for x in cc["absent"])
+    rows_html = "".join(register_row(row) for row in register)
+    return f"""{REGISTER_START}
+          <div class="collected" id="register">
+            <h2>Other papers in TimTec's Cited in Research index</h2>
+            <p class="cap">TimTec's <a href="../">Cited in Research</a> index lists <b>{cc['n_register']}</b> papers. {len(cc['in'])} of the {n_papers} papers mapped above are in it. The other <b>{len(register)}</b> are listed here. Every DOI below was checked against Crossref. These papers name a TimTec compound or collection, but their library size, throughput and hit counts have not been extracted, so they are listed and are not counted in the totals above. {named} of them name a specific collection and carry that tag.</p>
+            <p class="cap small">{len(cc['absent'])} of the {n_papers} mapped papers are not in the index ({absent}), so the index is a floor and not a complete census. <a class="csvlink" href="timtec_vendor_register.csv" download>Download this list as CSV</a></p>
+            <div class="regctl">
+              <div class="rsearch"><input id="rq" type="search" placeholder="Search these papers…" aria-label="Search the index list"></div>
+              <label class="chk"><input type="checkbox" id="rnamed"> Named collection only</label>
+              <select id="rsort" aria-label="Sort the index list"><option value="year">Newest first</option><option value="old">Oldest first</option><option value="auth">First author</option><option value="journal">Journal</option></select>
+              <span class="rcount" id="rcount"></span>
+            </div>
+            <div class="reglist" id="reglist">{rows_html}</div>
+          </div>
+          {REGISTER_END}"""
+
+
+REGISTER_CSS = """
+.evidence .collected{margin-top:34px;padding-top:22px;border-top:1px solid var(--line);scroll-margin-top:5.5rem}
+.evidence .collected h2{margin:0 0 8px;font-family:var(--font);font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-muted);font-weight:700}
+.evidence .cap{max-width:900px;color:var(--ink);font-size:14px;margin:0 0 12px}
+.evidence .cap.small{font-size:12.5px;color:var(--ink-muted)}
+.evidence a.csvlink{color:var(--link);text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+.evidence .regctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.evidence .rsearch{flex:1 1 220px;min-width:0}
+.evidence .rsearch input{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);font:inherit;font-size:16px;color:var(--ink)}
+.evidence .chk{display:inline-flex;gap:6px;align-items:center;font-size:13px;color:var(--ink);border:1px solid var(--line);background:var(--card);border-radius:8px;padding:8px 10px;cursor:pointer}
+.evidence .rcount{margin-left:auto;font-size:13px;color:var(--ink-muted);font-variant-numeric:tabular-nums}
+.evidence .reglist{background:var(--card);border:1px solid var(--line);border-radius:10px;max-height:620px;overflow:auto}
+.evidence .rrow{display:grid;grid-template-columns:52px 1fr 148px;gap:14px;padding:9px 14px;border-bottom:1px solid var(--line);align-items:start}
+.evidence .rrow[hidden]{display:none}
+.evidence .rrow:last-child{border-bottom:0}
+.evidence .rrow:hover{background:var(--paper)}
+.evidence .ryear{font-size:12px;color:var(--ink-muted);font-variant-numeric:tabular-nums;padding-top:1px}
+.evidence a.rt{color:var(--ink);text-decoration:none;font-size:13.5px;line-height:1.35;display:block}
+.evidence a.rt:hover{color:var(--link);text-decoration:underline}
+.evidence .rmeta{font-size:12px;color:var(--ink-muted);margin-top:2px}
+.evidence .rtag{font-size:11.5px;color:var(--ink);background:var(--note-bg);border:1px solid var(--line);border-radius:5px;padding:2px 6px;justify-self:start;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.evidence .rtag.empty{background:none;border:0;padding:0}
+@media (max-width:760px){
+  .evidence .rrow{grid-template-columns:1fr;gap:2px}
+  .evidence .ryear{display:none}
+  .evidence .rcount{margin-left:0;width:100%}
+}
+"""
+
+REGISTER_JS = r"""
+(function () {
+  const list = document.getElementById("reglist");
+  if (!list) return;
+  const rows = Array.prototype.slice.call(list.children);
+  const q = document.getElementById("rq");
+  const named = document.getElementById("rnamed");
+  const sort = document.getElementById("rsort");
+  const count = document.getElementById("rcount");
+  function fold(text) {
+    return (text || "").toLowerCase().replace(/[^\p{L}\p{N}\s]+/gu, " ").replace(/\s+/g, " ").trim();
+  }
+  function sortRows() {
+    const mode = sort.value;
+    const arr = rows.slice().sort(function (a, b) {
+      if (mode === "year") return (+b.dataset.pubyear) - (+a.dataset.pubyear) || a.dataset.auth.localeCompare(b.dataset.auth);
+      if (mode === "old") return (+a.dataset.pubyear) - (+b.dataset.pubyear) || a.dataset.auth.localeCompare(b.dataset.auth);
+      if (mode === "auth") return a.dataset.auth.localeCompare(b.dataset.auth) || (+b.dataset.pubyear) - (+a.dataset.pubyear);
+      return a.dataset.journal.localeCompare(b.dataset.journal) || (+b.dataset.pubyear) - (+a.dataset.pubyear);
+    });
+    arr.forEach(function (r) { list.appendChild(r); });
+  }
+  function apply() {
+    const term = fold(q.value);
+    let shown = 0;
+    rows.forEach(function (r) {
+      let ok = !term || r.dataset.q.indexOf(term) !== -1;
+      if (ok && named.checked) ok = r.dataset.named === "1";
+      r.hidden = !ok;
+      if (ok) shown++;
+    });
+    count.textContent = shown + " of " + rows.length + " papers";
+    sortRows();
+  }
+  q.addEventListener("input", apply);
+  named.addEventListener("change", apply);
+  sort.addEventListener("change", apply);
+  apply();
+})();
+"""
+
+
 def count_by(papers: list[dict], key: str) -> dict:
     counts: dict[str, int] = {}
     for paper in papers:
@@ -230,6 +381,7 @@ CSS = """
 .evidence .bar-track{height:9px;background:var(--paper);border-radius:5px;overflow:hidden;border:1px solid var(--line)}
 .evidence .bar-fill{display:block;height:100%;border-radius:5px}
 .evidence .bar-count{font-size:12px;color:var(--ink-muted);text-align:right;font-variant-numeric:tabular-nums}
+.evidence .map-stick{position:relative}
 .evidence .toolbar{position:sticky;top:var(--emap-head,5.6rem);z-index:30;background:var(--paper);border-bottom:1px solid var(--line);padding:12px 0;margin:8px 0 16px}
 .evidence .toolbar-inner{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .evidence .search{flex:1 1 220px;position:relative;min-width:0}
@@ -582,7 +734,7 @@ def embed_json(value: object) -> str:
     return raw.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
 
 
-def build_html(papers: list[dict]) -> str:
+def build_html(papers: list[dict], register: list[dict], cc: dict) -> str:
     n = len(papers)
     libraries = len({paper["library"] for paper in papers if paper.get("library")})
     timtec_total = sum(paper.get("timtec_n") or 0 for paper in papers)
@@ -651,6 +803,7 @@ def build_html(papers: list[dict]) -> str:
     <link rel="stylesheet" href="{pre}css/themes/clean-air.css" />
     <style>
 {CSS}
+{REGISTER_CSS}
     </style>
     <script type="application/ld+json">
 {json_ld(graph)}
@@ -678,6 +831,7 @@ def build_html(papers: list[dict]) -> str:
           <div class="charts">
             {charts}
           </div>
+          <div class="map-stick">
           <div class="toolbar">
             <div class="toolbar-inner">
               <div class="search">
@@ -719,11 +873,13 @@ def build_html(papers: list[dict]) -> str:
               <tbody id="tbody"></tbody>
             </table>
           </div>
+          </div>
+          {register_block(register, cc, n)}
           <div class="map-notes prose">
             <h2>How this table was built</h2>
             <p><b>Question.</b> Which published studies have used TimTec screening compounds or building blocks, what library did each use, what target or cellular assay was run, what throughput was achieved, and what hits came out?</p>
             <p><b>Inclusion.</b> Studies that name a TimTec collection or catalogue compound and report a screen or a benchmark use, in English, any year through December 2026. One review is listed with its citation only. One paper is listed because TimTec compounds were used as a benchmark set. <b>Exclusion.</b> Vendor application notes and papers that mention TimTec only in passing without a library or benchmark statement.</p>
-            <p><b>Verification.</b> Authors, year, journal, title, and DOI were checked against Crossref and PubMed in December 2026. Library names and hit counts were checked against the abstract or open full text where that text was available. A blank cell means the figure was not supported for that paper. No number on this page was filled in to replace a blank.</p>
+            <p><b>Verification.</b> Authors, year, journal, title, and DOI were checked against Crossref and PubMed in December 2026. Library names and hit counts were checked against the abstract or open full text where that text was available. A blank cell means the figure was not supported for that paper. No number on this page was filled in to replace a blank. The papers in the index list below were checked the same way: each DOI was checked against Crossref, and against PubMed where the paper is indexed there.</p>
             <p><b>Tiers.</b> Tier 1 marks a peer-reviewed paper in the source record. Tier 2 marks a preprint or thesis. The tier does not by itself mean every count in the row was confirmed.</p>
             <p><b>Read the numbers carefully.</b> Where a hit rate is shown, the denominator is the TimTec set size reported for that paper. "Screened" is the total the authors give for the whole campaign, which often includes other vendors. "Hits" means compounds the authors confirmed, not single-point actives. Both figures are in the expanded row when the paper reports them. Hit rates are not comparable across assays.</p>
             <p><b>Known gaps.</b> Several hits are catalogue codes whose structures are only drawn in a figure, so the structure field may give a code or a scaffold class rather than a structure string. Papers whose supplementary tables were not available may under-report hit lists.</p>
@@ -735,6 +891,7 @@ def build_html(papers: list[dict]) -> str:
     </main>
     <script>
 {js}
+{REGISTER_JS}
     </script>
 {footer(3, analytics=False)}
   </body>
@@ -754,9 +911,17 @@ def allowed_href(href: str) -> bool:
 
 def check_html(page: str) -> None:
     lowered = page.lower()
-    for banned in ("fonts.googleapis.com", "fonts.gstatic.com", "timtec-analytics", "st057529", "atatreh"):
+    for banned in ("fonts.googleapis.com", "fonts.gstatic.com", "timtec-analytics", "st057529",
+                   "pplx", "perplexity", "localhost", "127.0.0.1", "contenteditable"):
         if banned in lowered:
             raise SystemExit(f"page contains banned text: {banned}")
+    if REGISTER_START not in page or REGISTER_END not in page:
+        raise SystemExit("register block markers missing")
+    # The index list legitimately contains common surnames (Chen) and an unrelated
+    # 2026 Atatreh paper, so the old-byline checks run on the page without it.
+    core = page[: page.index(REGISTER_START)] + page[page.index(REGISTER_END):]
+    if "atatreh" in core.lower():
+        raise SystemExit("page contains banned text: atatreh")
     if "compound 6 — pc-3" in lowered or "pc-3 ic50" in lowered:
         raise SystemExit("page still contains the unsupported compound 6 claim")
     parser = HrefCollector()
@@ -780,7 +945,7 @@ def check_html(page: str) -> None:
     for href in found:
         if href.startswith("https://doi.org/"):
             continue
-        if href.startswith("../") or href.startswith("timtec_literature_database.csv"):
+        if href.startswith("../") or href in ("timtec_literature_database.csv", "timtec_vendor_register.csv"):
             continue
         raise SystemExit(f"evidence map has a non-DOI outbound link: {href}")
     for href, _where in parser.hrefs:
@@ -799,7 +964,7 @@ def check_html(page: str) -> None:
     if "Perkins 2014" not in page or "Perkins A, Phillips J, Kerkvliet N, Tanguay R, Perdew G, Kolluri S, Bisson W" not in page or PERKINS_DOI not in page:
         raise SystemExit("Perkins 2014 citation missing from the page")
     for banned in ("Chen", "Koch"):
-        if banned in page:
+        if banned in core:
             raise SystemExit(f"old byline still on the page: {banned}")
     if "Robles 2017" not in page or "Holder 2007" not in page or "Peek 2014" not in page:
         raise SystemExit("rows 11, 21, or 25 missing from the page")
@@ -811,13 +976,17 @@ def check_html(page: str) -> None:
 
 def main() -> int:
     papers = load_papers()
+    register, cc = load_register()
     write_csv(papers)
-    page = build_html(papers)
+    write_register_csv(register)
+    page = build_html(papers, register, cc)
     check_html(page)
     (BASE / "index.html").write_text(page, encoding="utf-8")
     libraries = len({paper["library"] for paper in papers if paper.get("library")})
     print(
         "papers:", len(papers),
+        "index list:", len(register),
+        "index total:", cc["n_register"],
         "libraries:", libraries,
         "bytes:", len(page.encode("utf-8")),
     )

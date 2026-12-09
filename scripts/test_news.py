@@ -234,6 +234,8 @@ class CitedTests(unittest.TestCase):
         self.assertIn("Literature Evidence Map", hub)
         self.assertIn('href="evidence-map/"', hub)
         self.assertIn('href="evidence-map/timtec_literature_database.csv"', hub)
+        self.assertIn('href="evidence-map/timtec_vendor_register.csv"', hub)
+        self.assertIn("searchable register of 224 other Cited in Research papers", hub)
         body = hub.split("<body>", 1)[1]
         self.assertLess(body.index("evidence-feature"), body.index("Published screen"))
         self.assertIn('"@type": "CollectionPage"', hub)
