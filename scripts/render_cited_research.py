@@ -22,6 +22,8 @@ from site_chrome import SITE, prefix, render_document, write_sitemap
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / "data" / "cited-research.json"
 HUB_DIR = ROOT / "news" / "cited-in-research"
+# Kept when published-paper directories are rebuilt. Not a DOI slug.
+PRESERVE_DIRS = {"evidence-map"}
 
 COLLECTION_PAGES = {
     "NPL-800": "screening-collections/npl-800/",
@@ -139,6 +141,16 @@ def switch(depth: int, cited_current: bool) -> str:
     )
 
 
+def evidence_feature_card() -> str:
+    return """            <article class="card news-item evidence-feature">
+              <p class="kicker">Literature evidence map</p>
+              <h2><a href="evidence-map/">Compound Libraries — Literature Evidence Map</a></h2>
+              <p class="news-meta">40 papers · library, assay, throughput, and hits where each paper reports them</p>
+              <p>Sortable map of publications that used TimTec compound collections. Fields are left blank where a count or compound id was not supported. The same records are in the CSV.</p>
+              <p class="evidence-feature-links"><a href="evidence-map/">Open the map</a> · <a href="evidence-map/timtec_literature_database.csv" download>Download CSV</a></p>
+            </article>"""
+
+
 def render_hub(entries: list[dict]) -> str:
     cards = []
     list_items = []
@@ -168,10 +180,11 @@ def render_hub(entries: list[dict]) -> str:
             }
         )
     if cards:
-        listing = "\n".join(cards)
+        listing = evidence_feature_card() + "\n" + "\n".join(cards)
         lede = "Peer-reviewed papers that used TimTec compounds or screening libraries. Each page has the citation, the DOI, and the collection named in the paper."
     else:
-        listing = """            <article class="card news-item">
+        listing = evidence_feature_card() + """
+            <article class="card news-item">
               <h2>No papers published here yet</h2>
               <p>TimTec adds a paper to this page after review. Drafts are not listed.</p>
             </article>"""
@@ -315,7 +328,7 @@ def remove_stale_posts(slugs: set[str]) -> None:
     if not HUB_DIR.exists():
         return
     for child in HUB_DIR.iterdir():
-        if child.is_dir() and child.name not in slugs:
+        if child.is_dir() and child.name not in slugs and child.name not in PRESERVE_DIRS:
             shutil.rmtree(child)
 
 
@@ -339,7 +352,10 @@ def render_all(today: str | None = None) -> int:
     remove_stale_posts(set(slugs))
     hub_html = render_hub(entries)
     (HUB_DIR / "index.html").write_text(hub_html, encoding="utf-8")
-    sitemap_entries = [(f"{SITE}/news/cited-in-research/", today)]
+    sitemap_entries = [
+        (f"{SITE}/news/cited-in-research/", today),
+        (f"{SITE}/news/cited-in-research/evidence-map/", today),
+    ]
     for entry in entries:
         slug = entry["_slug"]
         html = render_post(entry)
