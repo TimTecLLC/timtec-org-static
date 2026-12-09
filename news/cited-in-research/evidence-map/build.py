@@ -102,10 +102,10 @@ def check_publication_rules(papers: list[dict]) -> None:
 
     song = by_id[38]
     song_blob = json.dumps(song, ensure_ascii=False)
-    if song["doi"] != SONG_DOI or song["short"] != "Chen 2021":
-        raise SystemExit("row 38 must keep the Song 2021 review citation from original_data.json")
-    if song["authors"] != "Chen Y, et al." or song["year"] != 2021:
-        raise SystemExit("row 38 authors and year must match original_data.json")
+    if song["doi"] != SONG_DOI or song["short"] != "Song 2021":
+        raise SystemExit("row 38 short citation must be Song 2021")
+    if song["authors"] != "Song YQ, Wu C, Wu KJ, Han QB, Miao XM, Ma DL, Leung CH" or song["year"] != 2021:
+        raise SystemExit("row 38 authors must be the Crossref byline")
     if song["journal"] != "Front. Cell Dev. Biol.":
         raise SystemExit("row 38 journal must match original_data.json")
     for banned in ("Atatreh", "Compound 6", "compound 6", "5.61", "1.22", "580,000", "580000", "582474", "582,474"):
@@ -117,10 +117,15 @@ def check_publication_rules(papers: list[dict]) -> None:
 
     perkins = by_id[40]
     perkins_blob = json.dumps(perkins, ensure_ascii=False)
-    if perkins["doi"] != PERKINS_DOI or perkins["short"] != "Koch 2014":
-        raise SystemExit("row 40 must keep the citation stored for the Perkins 2014 paper")
-    if perkins["authors"] != "Koch DC, et al.":
-        raise SystemExit("row 40 authors must match original_data.json")
+    if perkins["doi"] != PERKINS_DOI or perkins["short"] != "Perkins 2014":
+        raise SystemExit("row 40 short citation must be Perkins 2014")
+    if perkins["authors"] != "Perkins A, Phillips J, Kerkvliet N, Tanguay R, Perdew G, Kolluri S, Bisson W":
+        raise SystemExit("row 40 authors must be the Crossref byline")
+    if perkins["title"] != (
+        "A Structural Switch between Agonist and Antagonist Bound Conformations "
+        "for a Ligand-Optimized Model of the Human Aryl Hydrocarbon Receptor Ligand Binding Domain"
+    ):
+        raise SystemExit("row 40 title does not match the Perkins 2014 paper")
     if perkins.get("library") != "NPL (physical + virtual)":
         raise SystemExit("row 40 library must be kept")
     if "ST057529" in perkins_blob or "ST057529" in json.dumps(papers):
@@ -789,10 +794,13 @@ def check_html(page: str) -> None:
     for href in parser.stylesheets:
         if "://" in href or href.startswith("//"):
             raise SystemExit(f"remote stylesheet: {href}")
-    if "Chen 2021" not in page or SONG_DOI not in page:
+    if "Song 2021" not in page or "Song YQ, Wu C, Wu KJ, Han QB, Miao XM, Ma DL, Leung CH" not in page or SONG_DOI not in page:
         raise SystemExit("Song 2021 review citation missing from the page")
-    if "Koch 2014" not in page or PERKINS_DOI not in page:
+    if "Perkins 2014" not in page or "Perkins A, Phillips J, Kerkvliet N, Tanguay R, Perdew G, Kolluri S, Bisson W" not in page or PERKINS_DOI not in page:
         raise SystemExit("Perkins 2014 citation missing from the page")
+    for banned in ("Chen", "Koch"):
+        if banned in page:
+            raise SystemExit(f"old byline still on the page: {banned}")
     if "Robles 2017" not in page or "Holder 2007" not in page or "Peek 2014" not in page:
         raise SystemExit("rows 11, 21, or 25 missing from the page")
     if page.count('"doi":"10.') < 30:
