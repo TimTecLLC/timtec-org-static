@@ -4,6 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TimTec A01/A02 In-Stock Compounds · Interactive Physicochemical Profile</title>
+<link rel="canonical" href="https://www.timtec.org/a01-a02-profile/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TimTec">
+<meta property="og:title" content="TimTec A01/A02 In-Stock Compounds: Interactive Physicochemical Profile">
+<meta property="og:description" content="Molecular weight, Crippen LogP, H-bond donor and acceptor distributions for 154,451 in-stock TimTec A01/A02 screening compounds, with rule-of-five and other property presets.">
+<meta property="og:url" content="https://www.timtec.org/a01-a02-profile/">
+<meta property="og:image" content="https://www.timtec.org/assets/timtec-a01-a02-in-stock-compounds-physicochemical-profile.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#132a7a">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/favicon.png">
 <meta name="description" content="Interactive molecular weight, Crippen LogP, H-bond donor and acceptor profile of TimTec A01/A02 in-stock screening compounds, with rule-of-five and other property presets.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,650&display=swap" rel="stylesheet">
@@ -116,7 +128,18 @@ tr.row.sel td:first-child{box-shadow:inset 4px 0 0 var(--blue)}
 #toast{position:fixed;left:50%;bottom:1.25rem;transform:translateX(-50%) translateY(20px);background:var(--navy);color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-weight:600;opacity:0;transition:all .2s;z-index:60;pointer-events:none;white-space:nowrap}
 #toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-@media (max-width:1000px){.kpis{grid-template-columns:repeat(2,1fr)}.sliders{grid-template-columns:repeat(2,1fr)}.cmp{grid-template-columns:1fr}.ex-grid{grid-template-columns:1fr}.spot{position:static;order:-1}}
+.btn{text-decoration:none;display:inline-flex;align-items:center}
+#open-full{display:none}
+html.embedded #open-full{display:inline-flex}
+html.embedded .head .kicker,html.embedded .head h1{display:none}
+.detail td{white-space:normal;background:#fbfcff;padding:.7rem .8rem}
+.detail .dwrap{display:grid;grid-template-columns:150px 1fr;gap:.8rem;align-items:center}
+.detail .struct{background:#fff;border:1px solid #e5e9f2;border-radius:8px;height:120px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.detail .struct svg{width:100%;height:100%}
+.detail dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.1rem .6rem;font-size:.88rem}
+.detail dt{color:var(--muted)}.detail dd{margin:0;text-align:right;font-weight:600}
+.detail .sid{font-family:var(--mono);font-weight:700;color:var(--navy);margin-bottom:.25rem}
+@media (max-width:1000px){.spot{display:none}.tscroll{max-height:none;overflow:visible;border:0}.tscroll table{border:1px solid var(--line)}th{position:static}.kpis{grid-template-columns:repeat(2,1fr)}.sliders{grid-template-columns:repeat(2,1fr)}.cmp{grid-template-columns:1fr}.ex-grid{grid-template-columns:1fr}.spot{position:static;order:-1}}
 @media (max-width:760px){.charts{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:560px){
  .wrap{padding:1rem .8rem 2.5rem}.topbar-in{padding:.55rem .8rem}.topbar .site{display:none}
@@ -139,11 +162,14 @@ tr.row.sel td:first-child{box-shadow:inset 4px 0 0 var(--blue)}
  <div>
   <p class="kicker">U.S. screening stock</p>
   <h1>TimTec A01/A02 In-Stock Compounds</h1>
-  <p class="sub">Interactive physicochemical profile &middot; <span class="num" id="hdr-n"></span> compounds</p>
+  <p class="sub">Interactive physicochemical profile &middot; <span class="num" id="hdr-n" aria-live="polite"></span> compounds &middot; catalog snapshot Dec 6, 2026</p>
  </div>
  <div class="head-right">
   <div class="legend" aria-label="Legend"><span><i class="sw a01"></i>A01 <span class="num" id="lg-a01"></span></span><span><i class="sw a02"></i>A02 <span class="num" id="lg-a02"></span></span><span><i class="sw lim"></i>Property limit</span></div>
-  <button type="button" class="btn primary" id="btn-export">Export PNG</button>
+  <a class="btn primary" id="cta-quote" href="https://www.timtec.org/contact/" target="_top">Request a quote for A01/A02</a>
+  <a class="btn" id="cta-search" href="https://structure.timtec.org/search" target="_blank" rel="noopener">Search by ID or structure</a>
+  <a class="btn" id="open-full" href="https://www.timtec.org/a01-a02-profile/" target="_top">Open full page</a>
+  <button type="button" class="btn" id="btn-export">Export PNG</button>
  </div>
 </header>
 
@@ -171,10 +197,10 @@ tr.row.sel td:first-child{box-shadow:inset 4px 0 0 var(--blue)}
 </section>
 
 <section class="kpis" aria-label="Key figures">
- <div class="card kpi" style="--c:#132a7a"><div class="v" id="k-n"></div><div class="l">In-stock compounds</div><div class="s" id="k-n-s"></div></div>
- <div class="card kpi" style="--c:#1d4ed8"><div class="v" id="k-mw"></div><div class="l" id="k-mw-l"></div><div class="s">Share of the selected catalog</div></div>
- <div class="card kpi" style="--c:#9a4a06"><div class="v" id="k-lp"></div><div class="l">Median Crippen LogP</div><div class="s" id="k-lp-s"></div></div>
- <div class="card kpi" style="--c:#0f766e"><div class="v" id="k-all"></div><div class="l" id="k-all-l"></div><div class="s" id="k-all-s"></div></div>
+ <div class="card kpi" style="--c:#132a7a"><div class="v" id="k-n" aria-live="polite" aria-atomic="true"></div><div class="l">In-stock compounds</div><div class="s" id="k-n-s"></div></div>
+ <div class="card kpi" style="--c:#1d4ed8"><div class="v" id="k-mw" aria-live="polite" aria-atomic="true"></div><div class="l" id="k-mw-l"></div><div class="s">Share of the selected catalog</div></div>
+ <div class="card kpi" style="--c:#9a4a06"><div class="v" id="k-lp" aria-live="polite" aria-atomic="true"></div><div class="l">Median Crippen LogP</div><div class="s" id="k-lp-s"></div></div>
+ <div class="card kpi" style="--c:#0f766e"><div class="v" id="k-all" aria-live="polite" aria-atomic="true"></div><div class="l" id="k-all-l"></div><div class="s" id="k-all-s"></div></div>
 </section>
 
 <section class="charts" aria-label="Charts">
@@ -205,7 +231,7 @@ tr.row.sel td:first-child{box-shadow:inset 4px 0 0 var(--blue)}
  </div>
  <div class="card panel">
   <div class="panel-h"><h3>Example in-stock compounds</h3>
-   <div class="tools"><input class="search" id="q" type="search" placeholder="Filter by ID (ST, STX, HTS)" aria-label="Filter examples by ID"><span class="tag num" id="ex-count"></span><button type="button" class="btn" id="btn-copy">Copy passing IDs</button></div>
+   <div class="tools"><input class="search" id="q" type="search" placeholder="Filter by ID (ST, STX, HTS)" aria-label="Filter examples by ID"><span class="tag num" id="ex-count"></span><button type="button" class="btn" id="btn-copy">Copy passing example IDs</button></div>
   </div>
   <p class="desc">A mix of TimTec ID formats from A01 and A02, including some that exceed the limits. Click a row to see its structure and mark it in the chart.</p>
   <div class="ex-grid">
@@ -394,6 +420,10 @@ function renderAll(){renderPanels();renderCharts()}
 function formulaEl(f){var s=document.createDocumentFragment();f.replace(/([A-Z][a-z]?)(\d*)/g,function(m,el,n){s.appendChild(document.createTextNode(el));if(n){var u=document.createElement("sub");u.textContent=n;s.appendChild(u)}return m});return s}
 function td(t,c){var e=document.createElement("td");if(c)e.className=c;if(t!=null)e.textContent=t;return e}
 function visibleEx(){var q=S.q.trim().toUpperCase();return D.ex.filter(function(e){return !q||e.id.indexOf(q)>-1})}
+var mq=window.matchMedia("(max-width:1000px)");
+function narrow(){return mq.matches}
+function detailHTML(e){var f=passEx(e);return '<div class="dwrap"><div class="struct">'+e.svg+'</div><div><div class="sid">'+e.id+'</div><dl><dt>Catalog</dt><dd>'+e.lib+'</dd><dt>Formula</dt><dd>'+e.f+'</dd><dt>MW</dt><dd>'+e.mw.toFixed(2)+'</dd><dt>LogP</dt><dd>'+e.lp.toFixed(2)+'</dd><dt>HBD / HBA</dt><dd>'+e.hbd+' / '+e.hba+'</dd><dt>Status</dt><dd>'+(f.length?"Exceeds "+f.join(", "):"Pass")+'</dd></dl></div></div>'}
+if(mq.addEventListener)mq.addEventListener("change",function(){renderTable()});
 function renderTable(){
  var tb=$("tb");tb.textContent="";var list=visibleEx(),np=0;
  list.forEach(function(e){var f=passEx(e),ok=f.length===0;if(ok)np++;
@@ -401,7 +431,7 @@ function renderTable(){
   tr.appendChild(td(e.id,"idc"));var c=td(null);var sp=document.createElement("span");sp.className="lib "+e.lib;sp.textContent=e.lib;c.appendChild(sp);tr.appendChild(c);
   var fc=td(null,"hide-s");fc.appendChild(formulaEl(e.f));tr.appendChild(fc);
   tr.appendChild(td(e.mw.toFixed(2),"r"));tr.appendChild(td(e.lp.toFixed(2),"r"));tr.appendChild(td(e.hbd+" / "+e.hba,"c hide-s"));
-  var sc=td(null,"stc");var b=document.createElement("span");b.className="st "+(ok?"ok":"no");b.textContent=ok?"Pass":"Exceeds "+f.join(", ");sc.appendChild(b);tr.appendChild(sc);tb.appendChild(tr)});
+  var sc=td(null,"stc");var b=document.createElement("span");b.className="st "+(ok?"ok":"no");b.textContent=ok?"Pass":"Exceeds "+f.join(", ");sc.appendChild(b);tr.appendChild(sc);tb.appendChild(tr);if(narrow()&&S.sel===e.id){var dt=document.createElement("tr");dt.className="detail";var dc=document.createElement("td");dc.colSpan=7;dc.innerHTML=detailHTML(e);dt.appendChild(dc);tb.appendChild(dt)}});
  $("ex-count").textContent=np+" / "+list.length+" pass";
  renderSpot();
 }
@@ -411,7 +441,7 @@ function renderSpot(){
  var f=passEx(e);
  el.innerHTML='<div class="struct">'+e.svg+'</div><div class="sid">'+e.id+'</div><dl><dt>Catalog</dt><dd>'+e.lib+'</dd><dt>Formula</dt><dd>'+e.f+'</dd><dt>MW</dt><dd>'+e.mw.toFixed(2)+'</dd><dt>LogP</dt><dd>'+e.lp.toFixed(2)+'</dd><dt>HBD / HBA</dt><dd>'+e.hbd+' / '+e.hba+'</dd><dt>Status</dt><dd>'+(f.length?"Exceeds "+f.join(", "):"Pass")+'</dd></dl>';
 }
-function select(id){S.sel=id;renderTable();space($("c-sp"));var r=document.querySelector('tr[data-id="'+id+'"]');if(r&&r.scrollIntoView)r.scrollIntoView({block:"nearest"})}
+function select(id){S.sel=id;renderTable();space($("c-sp"));var r=(narrow()&&document.querySelector("tr.detail"))||document.querySelector('tr[data-id="'+id+'"]');if(r&&r.scrollIntoView)r.scrollIntoView({block:"nearest"})}
 
 /* ---------- tooltip + hover ---------- */
 var tip=$("tip");
@@ -447,7 +477,7 @@ $("tb").addEventListener("click",function(ev){var tr=ev.target.closest("tr.row")
 $("tb").addEventListener("keydown",function(ev){if(ev.key==="Enter"||ev.key===" "){var tr=ev.target.closest("tr.row");if(tr){ev.preventDefault();select(tr.dataset.id)}}});
 var toastT;function toast(m){var t=$("toast");t.textContent=m;t.classList.add("on");clearTimeout(toastT);toastT=setTimeout(function(){t.classList.remove("on")},2200)}
 $("btn-copy").addEventListener("click",function(){var ids=visibleEx().filter(function(e){return passEx(e).length===0}).map(function(e){return e.id}),txt=ids.join("\n");
- function done(){toast(ids.length?"Copied "+ids.length+" passing ID"+(ids.length===1?"":"s"):"No passing IDs to copy")}
+ function done(){toast(ids.length?"Copied "+ids.length+" passing example ID"+(ids.length===1?"":"s"):"No passing example IDs to copy")}
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){fallback()})}else fallback();
  function fallback(){var ta=document.createElement("textarea");ta.value=txt;ta.style.position="fixed";ta.style.opacity=0;document.body.appendChild(ta);ta.select();try{document.execCommand("copy")}catch(e){}document.body.removeChild(ta);done()}});
 
@@ -467,7 +497,7 @@ $("btn-export").addEventListener("click",function(){
 
 /* ---------- init ---------- */
 $("hdr-n").textContent=fmt(NT);$("lg-a01").textContent="("+fmt(NA)+")";$("lg-a02").textContent="("+fmt(NB)+")";
-$("foot-main").textContent="n = "+fmt(NT)+" in-stock compounds with a valid structure (A01 "+fmt(NA)+", A02 "+fmt(NB)+"). "+fmt(D.records_excluded)+" in-stock A01/A02 records with no usable structure are excluded. Counts from the December 2026 catalog data.";
+$("foot-main").textContent="n = "+fmt(NT)+" in-stock compounds with a valid structure (A01 "+fmt(NA)+", A02 "+fmt(NB)+"). "+fmt(D.records_excluded)+" in-stock A01/A02 records with no usable structure are excluded. Catalog snapshot: December 6, 2026 (TimTec catalog database; in-stock A01/A02 records with a valid structure).";
 renderAll();
 var rt;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(renderCharts,80)});
 if(window.ResizeObserver){new ResizeObserver(function(){clearTimeout(rt);rt=setTimeout(renderCharts,60)}).observe(document.querySelector(".charts"))}
