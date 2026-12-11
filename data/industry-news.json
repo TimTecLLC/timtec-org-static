@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:20:31Z",
+  "updated": "2026-12-11T14:44:38Z",
   "max_items": 40,
   "feeds": [
     {
@@ -65,6 +65,254 @@
     {
       "feed_id": "sciencedaily-pharmacology",
       "source": "ScienceDaily",
+      "title": "A seemingly obvious way to reverse cognitive decline just failed a major test",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209060246.htm",
+      "published": "2026-12-11T02:08:24Z",
+      "excerpt": "Restoring blood flow to the brain by reopening severely blocked carotid arteries does not improve cognition beyond what medication alone achieves, according to a surprising clinical trial. The…"
+    },
+    {
+      "feed_id": "nature-news",
+      "source": "Nature",
+      "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
+      "url": "https://www.nature.com/articles/d41586-026-03914-2",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": "Artificial intelligence has torn through some of the toughest problems in mathematics — but there will always be questions left to answer."
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Phosphoproteome modifications and cortical circuit dysfunction are linked to the early-stage progression of alpha-synuclein aggregation",
+      "url": "https://www.nature.com/articles/s41467-026-78663-x",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Spin orientation switching in anion-ordered layered perovskite Pb3Fe2O5F2",
+      "url": "https://www.nature.com/articles/s41467-026-79717-w",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "A flexible coordination network that separates the methanol-toluene azeotrope by cooperative pore-opening and sieving",
+      "url": "https://www.nature.com/articles/s41467-026-80018-5",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Enabling high-turnover methanol-to-syngas reforming",
+      "url": "https://www.nature.com/articles/s41467-026-80269-2",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Scalable intensification of CO2-to-methanol conversion in polymeric membrane reactors",
+      "url": "https://www.nature.com/articles/s41467-026-80449-0",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Mutations differentially impacting alpha-synuclein solubility mediate its synaptic localization, impair synaptic function, and alter endocytosis in mice",
+      "url": "https://www.nature.com/articles/s41531-026-01648-6",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Chicken-liver hydrolysates alleviate muscle and cognitive decline in naturally aging mice: insights from in vivo and in silico analyses",
+      "url": "https://www.nature.com/articles/s41538-026-01287-4",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Penkin kinetic ensemble model prioritizes robust targets for penicillin overproduction in Penicillium rubens",
+      "url": "https://www.nature.com/articles/s41540-026-00865-2",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Stereoselective radical polymerization mediated by organocobalt complexes",
+      "url": "https://www.nature.com/articles/s41557-026-02295-3",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Antibody-free, ultra-low-input profiling of lysine lactylation and diverse acyl-proteomes",
+      "url": "https://www.nature.com/articles/s41557-026-02299-z",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Assembly history shapes peptide catalysis",
+      "url": "https://www.nature.com/articles/s41565-026-02337-4",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Betulinic acid attenuates benign prostatic hyperplasia by modulating androgen-associated inflammation, oxidative stress, and apoptosis",
+      "url": "https://www.nature.com/articles/s41598-026-72782-7",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Effect of organic acids tenderization on physicochemical quality of myofibril protein in spiced sous-vide cooked Labeo rohita fillets",
+      "url": "https://www.nature.com/articles/s41598-026-79539-2",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Auraptene derivative SU5 alleviates metabolic dysfunction-associated steatohepatitis by activating the AKT/Nrf2 pathway",
+      "url": "https://www.nature.com/articles/s41598-026-81546-2",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Preexisting liver disease and cytochrome modulation associate with possible AAV reactivation in drug exacerbated liver injury from Tinospora cordifolia (Giloy)",
+      "url": "https://www.nature.com/articles/s41598-026-81847-6",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Lipid matrix and emulsifier film jointly control the in vitro lipolysis of vitamin D3-loaded emulsions",
+      "url": "https://www.nature.com/articles/s41598-026-82721-1",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Metabolic collapse in pancreatic cancer via combined inhibition of lactate export and thioredoxin reductase",
+      "url": "https://www.nature.com/articles/s41598-026-82845-4",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Experimental and density functional theory study of ciprofloxacin adsorption by a chitosan-modified nickel ferrite nanocomposite",
+      "url": "https://www.nature.com/articles/s41598-026-83519-x",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Cyclization of endomorphin-2 analogs modulates opioid receptor selectivity and G protein / β-arrestin 2 signaling",
+      "url": "https://www.nature.com/articles/s41598-026-83986-2",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "A novel silver-decorated magnetic nanosorbent for ultrasensitive UV-Vis spectrophotometric monitoring of occupational exposure to hexavalent chromium",
+      "url": "https://www.nature.com/articles/s41598-026-84193-9",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Naked-eye color visualization of light helicity in luminescent films for advanced security inks",
+      "url": "https://www.nature.com/articles/s42004-026-02278-y",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Engineering Janus polarity and intercalation for high-performance two-dimensional hydrogen evolution catalysts",
+      "url": "https://www.nature.com/articles/s42004-026-02290-2",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Millimolar hydrogen peroxide accumulation under air–water contact with Boc-amino-acid poly(ionic liquid)s",
+      "url": "https://www.nature.com/articles/s42004-026-02308-9",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Multimodal nano-analysis enables single-nanoplastic detection and chemical surface-degradation characterization in commercial bottled water",
+      "url": "https://www.nature.com/articles/s43016-026-01454-6",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Multimodal spectroscopy-driven reconstruction of three-dimensional molecular structures using a conditional diffusion model",
+      "url": "https://www.nature.com/articles/s43588-026-01087-6",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Building stable platinum catalysts through reticular control",
+      "url": "https://www.nature.com/articles/s44160-026-01235-w",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "A stirring view of alternating polarity",
+      "url": "https://www.nature.com/articles/s44286-026-00482-0",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Accelerating CO2 electrocatalysis research through a human–AI–automation framework",
+      "url": "https://www.nature.com/articles/s44286-026-00484-y",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Small-molecule data splitting for machine learning in drug design",
+      "url": "https://www.nature.com/articles/s44386-026-00105-x",
+      "published": "2026-12-11T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
       "title": "Scientists discover a way to kill cancer cells by making them consume more sugar",
       "url": "https://www.sciencedaily.com/releases/2026/12/261209060300.htm",
       "published": "2026-12-10T13:07:21Z",
@@ -111,14 +359,6 @@
       "excerpt": "Bacteria growing continuously in specialized vessels have become remarkably fast at cell replication."
     },
     {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "I work with an astronaut on Earth-bound research — perhaps you could, too",
-      "url": "https://www.nature.com/articles/d41586-026-04034-7",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
       "feed_id": "nature-news",
       "source": "Nature",
       "title": "This ‘immortal’ jellyfish can escape death — now biologists know how",
@@ -139,246 +379,6 @@
       "source": "Nature (Biochemistry)",
       "title": "Vancomycin-resistance-inducing activity of a peptidoglycan-derived peptide in β-lactam antibiotic-induced vancomycin-resistant MRSA",
       "url": "https://www.nature.com/articles/s41429-026-00976-2",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "NMRPeak: a cross-modal learning system for molecular structure elucidation",
-      "url": "https://www.nature.com/articles/s41467-026-79806-w",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Artemisinin-resistant Plasmodium falciparum escape splenic clearance by preserving the deformability of infected erythrocytes",
-      "url": "https://www.nature.com/articles/s41467-026-79849-z",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Oligoquinane Hydrocarbons Display Dual Fluorescence & Phosphorescence Anti-Kasha Emissions",
-      "url": "https://www.nature.com/articles/s41467-026-79858-y",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Surface nitridation of TiFe-based alloys for improved hydrogen storage under low-purity conditions",
-      "url": "https://www.nature.com/articles/s41467-026-79913-8",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Intrabody-guided synapse proteomics defines pyramidal neuron input architecture and remodeling in disease",
-      "url": "https://www.nature.com/articles/s41467-026-79927-2",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Triftosylhydrazones derived from α-Ketoesters as alternatives to α-diazo esters for enantioselective [2+1] cycloaddition",
-      "url": "https://www.nature.com/articles/s41467-026-79945-0",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Mechanism of human tRNA 3’CCA maturation",
-      "url": "https://www.nature.com/articles/s41467-026-80048-z",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Structure and active site configuration of the hovlinc ribozyme",
-      "url": "https://www.nature.com/articles/s41467-026-80050-5",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Engineering charge extraction through two-dimensional overlayers in BiVO4 photoanodes",
-      "url": "https://www.nature.com/articles/s41467-026-80053-2",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Multispecific nanobody degraders co-deplete membrane receptors and enable targeted delivery of diverse payloads",
-      "url": "https://www.nature.com/articles/s41467-026-80055-0",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "A reconfigurable DNA memory architecture for hierarchical data management via programmable phase transitions",
-      "url": "https://www.nature.com/articles/s41467-026-80089-4",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Accelerated investigation of complex reaction cascades via programmable aerosol chemistry coupled to online mass spectrometry",
-      "url": "https://www.nature.com/articles/s41467-026-80262-9",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Scalable hetero-atom substitution strategy enables two-Li cooperative diffusion for high-rate lithium metal batteries",
-      "url": "https://www.nature.com/articles/s41467-026-80312-2",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Electron-pool triggering high-dose active Ir-O-Co bridging motifs for low-iridium acidic water electrolysis",
-      "url": "https://www.nature.com/articles/s41467-026-80360-8",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Generative-predictive models enable the discovery of topological materials",
-      "url": "https://www.nature.com/articles/s41524-026-02407-0",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Structure-durability relationship in magnesium-containing ISG glasses: insights from experimental characterization and MD simulation",
-      "url": "https://www.nature.com/articles/s41529-026-00926-1",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Ligilactobacillus salivarius Li01 ameliorates MASLD via bile acid-FXR axis and shows efficacy in combination with dietary fiber",
-      "url": "https://www.nature.com/articles/s41538-026-01296-3",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Achieving carbon sequestration via electrolysis of domestic sewage",
-      "url": "https://www.nature.com/articles/s41545-026-00654-8",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemical-biology",
-      "source": "Nature Chemical Biology",
-      "title": "Frontiers in ferroptosis research",
-      "url": "https://www.nature.com/articles/s41589-026-02393-w",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": "Nature Chemical Biology, Published online: 10 December 2026; doi:10.1038/s41589-026-02393-w We asked a collection of ferroptosis researchers: “What do you think are the most exciting frontiers or…"
-    },
-    {
-      "feed_id": "nature-chemical-biology",
-      "source": "Nature Chemical Biology",
-      "title": "Evolved Cas1–Cas2 enables noninvasive recording and lineage tracing in the gut",
-      "url": "https://www.nature.com/articles/s41589-026-02401-z",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": "Nature Chemical Biology, Published online: 10 December 2026; doi:10.1038/s41589-026-02401-z Directed evolution of the CRISPR–Cas spacer acquisition machinery yields more sensitive molecular…"
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Toward plant single-cell metabolomics atlases",
-      "url": "https://www.nature.com/articles/s41592-026-03405-2",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Genetic basis of human skeletal evolution",
-      "url": "https://www.nature.com/articles/s41594-026-01965-7",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Low-cost magnetic activated carbon from sour cherry stone for efficient removal of α-naphthol: process optimization via RSM",
-      "url": "https://www.nature.com/articles/s41598-026-83502-6",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "UHPLC-HRMS/MS-based untargeted metabolomics and biochemometrics analysis revealed cytotoxic metabolites from the bark of Dovyalis abyssinica (A.Rich.) Warb",
-      "url": "https://www.nature.com/articles/s41598-026-83700-2",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "BPM2 negatively regulates MYB52-mediated transcriptional repression without triggering target degradation",
-      "url": "https://www.nature.com/articles/s41598-026-83841-4",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Eco-friendly and biodegradable nylon-starch-graphene oxide nanocomposites with advanced mechanical properties and thermal stability",
-      "url": "https://www.nature.com/articles/s41598-026-83887-4",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Re-examination of the Acinetobacter calcoaceticus “MTC 127” lineage: no evidence for (+)-catechin conversion under tested conditions",
-      "url": "https://www.nature.com/articles/s41598-026-83899-0",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Manipulation of local surface potential in chondroitinase ABC I",
-      "url": "https://www.nature.com/articles/s41598-026-84111-z",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Publisher Correction: Solution-processed wafer-scale indium selenide semiconductor thin films with high mobilities",
-      "url": "https://www.nature.com/articles/s41928-026-01766-2",
-      "published": "2026-12-10T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Cryo-EM structure analysis of phage ΦXacm4-11 that infects the phytopathogen Xanthomonas citri",
-      "url": "https://www.nature.com/articles/s42003-026-11412-4",
       "published": "2026-12-10T00:00:00Z",
       "excerpt": ""
     }
