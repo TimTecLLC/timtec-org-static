@@ -4,9 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="canonical" href="https://www.timtec.org/helix-spectra/">
+  <meta name="description" content="Helix Spectra from TimTec: interactive NMR and LC-MS spectra linked to the atoms of TimTec compounds. Five compounds with spectra; request spectra or a quote.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TimTec">
+  <meta property="og:title" content="Helix Spectra: NMR and LC-MS spectra linked to compound structures | TimTec">
+  <meta property="og:description" content="Interactive NMR and LC-MS spectra for TimTec compounds, with each signal linked to atoms or fragments of the structure.">
+  <meta property="og:url" content="https://www.timtec.org/helix-spectra/">
+  <meta property="og:image" content="https://www.timtec.org/assets/logo.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/favicon.png">
   <title>Helix Spectra — Structure Elucidation from Raw NMR &amp; LC-MS Data</title>
-  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
   <style>
@@ -15,7 +26,7 @@
       --red: #dc2626;
       --gray: #9ca3af;
       --ink: #111827;
-      --muted: #6b7280;
+      --muted: #4b5563;
     }
     * { box-sizing: border-box; }
     body {
@@ -46,17 +57,20 @@
       width: 100%;
       display: block;
       cursor: grab;
-      touch-action: none;
+      touch-action: pan-y;
     }
     .spec-canvas:active { cursor: grabbing; }
     .tab-btn {
       transition: all 0.15s ease;
     }
-    .tab-btn.active {
-      background: #111827;
-      color: #ffffff;
-      border-color: #111827;
+    .tab-btn.active, .tab-btn.active:hover, .tab-btn.active:focus {
+      background: #111827 !important;
+      color: #ffffff !important;
+      border-color: #111827 !important;
     }
+    a:focus-visible, button:focus-visible, [tabindex]:focus-visible, input:focus-visible { outline: 3px solid #0f766e; outline-offset: 2px; }
+    tr[data-peak-id]:focus-visible { outline-offset: -3px; background: #f0fdfa; }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
     .filter-pill {
       transition: all 0.15s ease;
       user-select: none;
@@ -81,9 +95,9 @@
       border: 1px solid rgba(255, 255, 255, 0.12);
     }
   </style>
-<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.relative{position:relative}.sticky{position:sticky}.top-0{top:0px}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.ml-1{margin-left:0.25rem}.mr-1{margin-right:0.25rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.mt-5{margin-top:1.25rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-px{height:1px}.max-h-\[480px\]{max-height:480px}.min-h-screen{min-height:100vh}.w-24{width:6rem}.w-4{width:1rem}.w-8{width:2rem}.w-full{width:100%}.max-w-\[1440px\]{max-width:1440px}.flex-1{flex:1 1 0%}.border-collapse{border-collapse:collapse}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-5{gap:1.25rem}.gap-x-4{column-gap:1rem}.gap-y-2{row-gap:0.5rem}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-gray-100 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(243 244 246 / var(--tw-divide-opacity, 1))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-gray-100{--tw-border-opacity:1;border-color:rgb(243 244 246 / var(--tw-border-opacity, 1))}.border-gray-200{--tw-border-opacity:1;border-color:rgb(229 231 235 / var(--tw-border-opacity, 1))}.border-gray-200\/80{border-color:rgb(229 231 235 / 0.8)}.border-gray-200\/90{border-color:rgb(229 231 235 / 0.9)}.border-gray-300{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.border-gray-400{--tw-border-opacity:1;border-color:rgb(156 163 175 / var(--tw-border-opacity, 1))}.border-red-200\/80{border-color:rgb(254 202 202 / 0.8)}.border-teal-200{--tw-border-opacity:1;border-color:rgb(153 246 228 / var(--tw-border-opacity, 1))}.border-teal-200\/80{border-color:rgb(153 246 228 / 0.8)}.border-teal-600{--tw-border-opacity:1;border-color:rgb(13 148 136 / var(--tw-border-opacity, 1))}.bg-gray-100{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.bg-gray-300{--tw-bg-opacity:1;background-color:rgb(209 213 219 / var(--tw-bg-opacity, 1))}.bg-gray-400{--tw-bg-opacity:1;background-color:rgb(156 163 175 / var(--tw-bg-opacity, 1))}.bg-gray-50{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.bg-gray-50\/70{background-color:rgb(249 250 251 / 0.7)}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-red-50\/70{background-color:rgb(254 242 242 / 0.7)}.bg-red-600{--tw-bg-opacity:1;background-color:rgb(220 38 38 / var(--tw-bg-opacity, 1))}.bg-teal-50{--tw-bg-opacity:1;background-color:rgb(240 253 250 / var(--tw-bg-opacity, 1))}.bg-teal-50\/70{background-color:rgb(240 253 250 / 0.7)}.bg-teal-600{--tw-bg-opacity:1;background-color:rgb(13 148 136 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.p-0\.5{padding:0.125rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.pb-10{padding-bottom:2.5rem}.pb-4{padding-bottom:1rem}.pt-1{padding-top:0.25rem}.pt-2{padding-top:0.5rem}.pt-3{padding-top:0.75rem}.pt-5{padding-top:1.25rem}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-gray-700{--tw-text-opacity:1;color:rgb(55 65 81 / var(--tw-text-opacity, 1))}.text-gray-800{--tw-text-opacity:1;color:rgb(31 41 55 / var(--tw-text-opacity, 1))}.text-gray-900{--tw-text-opacity:1;color:rgb(17 24 39 / var(--tw-text-opacity, 1))}.text-gray-950{--tw-text-opacity:1;color:rgb(3 7 18 / var(--tw-text-opacity, 1))}.text-red-600{--tw-text-opacity:1;color:rgb(220 38 38 / var(--tw-text-opacity, 1))}.text-teal-700{--tw-text-opacity:1;color:rgb(15 118 110 / var(--tw-text-opacity, 1))}.text-teal-800{--tw-text-opacity:1;color:rgb(17 94 89 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.underline-offset-2{text-underline-offset:2px}.accent-teal-600{accent-color:#0d9488}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:border-gray-300:hover{--tw-border-opacity:1;border-color:rgb(209 213 219 / var(--tw-border-opacity, 1))}.hover\:bg-gray-100:hover{--tw-bg-opacity:1;background-color:rgb(243 244 246 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-200:hover{--tw-bg-opacity:1;background-color:rgb(229 231 235 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-200\/70:hover{background-color:rgb(229 231 235 / 0.7)}.hover\:bg-gray-50:hover{--tw-bg-opacity:1;background-color:rgb(249 250 251 / var(--tw-bg-opacity, 1))}.hover\:bg-gray-800:hover{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.hover\:bg-red-50:hover{--tw-bg-opacity:1;background-color:rgb(254 242 242 / var(--tw-bg-opacity, 1))}.hover\:bg-teal-50:hover{--tw-bg-opacity:1;background-color:rgb(240 253 250 / var(--tw-bg-opacity, 1))}.hover\:text-teal-900:hover{--tw-text-opacity:1;color:rgb(19 78 74 / var(--tw-text-opacity, 1))}@media (min-width: 640px){.sm\:gap-3{gap:0.75rem}.sm\:p-4{padding:1rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 1024px){.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style></head>
+<link rel="stylesheet" href="helix-spectra.css"></head>
 <body class="bg-white text-gray-900 min-h-screen">
-  <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-3 text-xs sm:text-sm"><a href="https://www.timtec.org/r-and-d-chemicals/" class="text-teal-700 hover:text-teal-900 underline underline-offset-2">&larr; TimTec R&amp;D Chemicals</a> <span class="text-gray-400">&middot;</span> <a href="https://www.timtec.org/" class="text-gray-500 hover:text-gray-700 underline underline-offset-2">www.timtec.org</a></div>
+  <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-3 text-xs sm:text-sm"><a href="https://www.timtec.org/r-and-d-chemicals/" class="text-teal-700 hover:text-teal-900 underline underline-offset-2">&larr; TimTec R&amp;D Chemicals</a> <span class="text-gray-600">&middot;</span> <a href="https://www.timtec.org/" class="text-gray-600 hover:text-gray-700 underline underline-offset-2">www.timtec.org</a></div>
   <!-- Floating Tooltip -->
   <div id="tooltip"></div>
 
@@ -134,11 +148,17 @@
             Deep-Dive Inspector
           </button>
           <button type="button" data-view="portfolio" class="tab-btn px-3 py-1.5 text-xs sm:text-sm font-medium rounded-lg border border-gray-200 text-gray-700 hover:bg-gray-50">
-            LC-MS Portfolio (6)
+            LC-MS Portfolio (4)
           </button>
         </nav>
       </div>
     </header>
+
+    <section class="mt-4 rounded-xl border border-gray-200 bg-gray-50 p-4 sm:p-5" aria-labelledby="helix-intro-h">
+      <h2 id="helix-intro-h" class="text-base sm:text-lg font-bold text-gray-900">What is Helix Spectra?</h2>
+      <p class="mt-1 text-sm text-gray-700 max-w-3xl">Helix Spectra links each signal in a raw NMR or LC-MS spectrum to the atoms or fragments of the TimTec compound that produced it. This page shows 5 TimTec compounds with spectra: one <sup>1</sup>H NMR spectrum and four LC-MS runs. Hover or tap a diamond marker to see its assignment.</p>
+      <div class="mt-3"><a href="https://www.timtec.org/contact/" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-700 text-white text-sm font-semibold hover:bg-teal-800">Request spectra / quote <span aria-hidden="true">&rarr;</span></a></div>
+    </section>
 
     <!-- ============================================================ -->
     <!-- VIEW 1: 3-PANEL HELIX SPECTRA SHOWCASE (MATCHING ATTACHED VIDEO)  -->
@@ -162,7 +182,7 @@
         </div>
         <div class="flex flex-wrap items-center gap-2.5">
           <div class="inline-flex rounded-lg border border-gray-300 bg-white p-0.5 text-xs">
-            <button type="button" id="lcms-mode-ms" class="px-2.5 py-1 rounded-md bg-teal-600 text-white font-medium">LC-MS: MS (m/z)</button>
+            <button type="button" id="lcms-mode-ms" class="px-2.5 py-1 rounded-md bg-teal-700 text-white font-medium">LC-MS: MS (m/z)</button>
             <button type="button" id="lcms-mode-chrom" class="px-2.5 py-1 rounded-md text-gray-700 hover:bg-gray-100 font-medium">LC-MS: Chromatogram (RT)</button>
           </div>
           <button type="button" id="btn-export-png" class="px-3 py-1.5 rounded-lg bg-white border border-gray-300 text-gray-800 font-medium hover:bg-gray-100">
@@ -177,7 +197,7 @@
         <div class="flex flex-col items-center bg-white rounded-xl border border-gray-200/90 p-3 sm:p-4 hover:border-gray-300 transition-colors">
           <div class="text-center mb-1">
             <h2 class="text-base sm:text-lg font-bold text-gray-900">ST50350428</h2>
-            <p class="text-xs text-gray-500">1H NMR (DMSO-d6) · C<sub>29</sub>H<sub>28</sub>N<sub>6</sub>O · MW 476.59</p>
+            <p class="text-xs text-gray-600">1H NMR (DMSO-d6) · C<sub>29</sub>H<sub>28</sub>N<sub>6</sub>O · MW 476.59</p>
           </div>
           <div class="w-full relative">
             <canvas id="canvas-ST50350428" class="spec-canvas" style="height: 455px;" width="347" height="455"></canvas>
@@ -187,8 +207,8 @@
               <span class="diamond-sm bg-gray-400"></span>
               <span id="stat-ST50350428-obs">18 spectral observations</span>
             </div>
-            <div id="stat-ST50350428-tied" class="text-gray-500 mt-0.5">14 tied to 28 protons · 9/26/2016</div>
-            <button type="button" data-inspect="ST50350428" class="mt-2 text-[11px] font-medium text-teal-700 hover:text-teal-900 underline underline-offset-2">
+            <div id="stat-ST50350428-tied" class="text-gray-600 mt-0.5">14 tied to 28 protons · 9/26/2016</div>
+            <button type="button" data-inspect="ST50350428" class="mt-2 text-xs font-medium text-teal-700 hover:text-teal-900 underline underline-offset-2">
               Open Deep-Dive Inspector →
             </button>
           </div>
@@ -198,7 +218,7 @@
         <div class="flex flex-col items-center bg-white rounded-xl border border-gray-200/90 p-3 sm:p-4 hover:border-gray-300 transition-colors">
           <div class="text-center mb-1">
             <h2 class="text-base sm:text-lg font-bold text-gray-900">ST079290</h2>
-            <p class="text-xs text-gray-500">APCI+ LC-MS · C<sub>22</sub>H<sub>22</sub>N<sub>2</sub>O<sub>2</sub> · MW 346.43</p>
+            <p class="text-xs text-gray-600">APCI+ LC-MS · C<sub>22</sub>H<sub>22</sub>N<sub>2</sub>O<sub>2</sub> · MW 346.43</p>
           </div>
           <div class="w-full relative">
             <canvas id="canvas-ST079290" class="spec-canvas" style="height: 455px;" width="347" height="455"></canvas>
@@ -208,8 +228,8 @@
               <span class="diamond-sm bg-gray-400"></span>
               <span id="stat-ST079290-obs">9 spectral observations</span>
             </div>
-            <div id="stat-ST079290-tied" class="text-gray-500 mt-0.5">3 tied to molecular fragments · RT 1.569 min</div>
-            <button type="button" data-inspect="ST079290" class="mt-2 text-[11px] font-medium text-teal-700 hover:text-teal-900 underline underline-offset-2">
+            <div id="stat-ST079290-tied" class="text-gray-600 mt-0.5">3 tied to molecular fragments · RT 1.569 min</div>
+            <button type="button" data-inspect="ST079290" class="mt-2 text-xs font-medium text-teal-700 hover:text-teal-900 underline underline-offset-2">
               Open Deep-Dive Inspector →
             </button>
           </div>
@@ -219,7 +239,7 @@
         <div class="flex flex-col items-center bg-white rounded-xl border border-gray-200/90 p-3 sm:p-4 hover:border-gray-300 transition-colors">
           <div class="text-center mb-1">
             <h2 class="text-base sm:text-lg font-bold text-gray-900">ST089283</h2>
-            <p class="text-xs text-gray-500">APCI+ LC-MS · C<sub>11</sub>H<sub>19</sub>NO<sub>6</sub> · MW 261.27</p>
+            <p class="text-xs text-gray-600">APCI+ LC-MS · C<sub>11</sub>H<sub>19</sub>NO<sub>6</sub> · MW 261.27</p>
           </div>
           <div class="w-full relative">
             <canvas id="canvas-ST089283" class="spec-canvas" style="height: 455px;" width="347" height="455"></canvas>
@@ -229,16 +249,16 @@
               <span class="diamond-sm bg-gray-400"></span>
               <span id="stat-ST089283-obs">8 spectral observations</span>
             </div>
-            <div id="stat-ST089283-tied" class="text-gray-500 mt-0.5">5 tied to cleavage sites</div>
-            <button type="button" data-inspect="ST089283" class="mt-2 text-[11px] font-medium text-teal-700 hover:text-teal-900 underline underline-offset-2">
+            <div id="stat-ST089283-tied" class="text-gray-600 mt-0.5">5 tied to cleavage sites</div>
+            <button type="button" data-inspect="ST089283" class="mt-2 text-xs font-medium text-teal-700 hover:text-teal-900 underline underline-offset-2">
               Open Deep-Dive Inspector →
             </button>
           </div>
         </div>
       </div>
 
-      <p class="text-center text-xs text-gray-400 mt-3">
-        Drag any 3D molecule to orbit manually · Hover any diamond marker on a spectrum to isolate its linked atoms &amp; assignment
+      <p class="text-center text-xs text-gray-600 mt-3">
+        Drag any 3D molecule to orbit it · Hover or tap any diamond marker on a spectrum to isolate its linked atoms &amp; assignment
       </p>
     </section>
 
@@ -248,8 +268,8 @@
     <section id="view-inspector" class="mt-5 hidden">
       <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
         <div class="flex flex-wrap items-center gap-2">
-          <span class="text-xs font-semibold uppercase tracking-wider text-gray-500 mr-1">Compound:</span>
-          <button type="button" data-sel="ST50350428" class="insp-sel px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-teal-600 text-white border border-teal-600">
+          <span class="text-xs font-semibold uppercase tracking-wider text-gray-600 mr-1">Compound:</span>
+          <button type="button" data-sel="ST50350428" class="insp-sel px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-teal-700 text-white border border-teal-700">
             ST50350428 (1H NMR)
           </button>
           <button type="button" data-sel="ST079290" class="insp-sel px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-white text-gray-700 border border-gray-300 hover:bg-gray-50">
@@ -271,7 +291,7 @@
             <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
               <div>
                 <h2 id="insp-title" class="text-lg font-bold text-gray-900">ST50350428</h2>
-                <p id="insp-subtitle" class="text-xs text-gray-500"></p>
+                <p id="insp-subtitle" class="text-xs text-gray-600"></p>
               </div>
               <span id="insp-badge" class="mono text-xs px-2.5 py-1 rounded-full bg-teal-50 text-teal-800 border border-teal-200"></span>
             </div>
@@ -280,8 +300,8 @@
 
           <div class="bg-white rounded-xl border border-gray-200 p-4">
             <div class="flex items-center justify-between mb-2">
-              <h3 id="insp-sub-title" class="text-sm font-semibold text-gray-800">Expanded Aromatic Inset (7.7 – 5.4 ppm)</h3>
-              <span id="insp-sub-note" class="text-xs text-gray-500"></span>
+              <h3 id="insp-sub-title" class="text-sm font-semibold text-gray-800">Expanded Aromatic &amp; Benzylic Inset (7.75 – 5.30 ppm)</h3>
+              <span id="insp-sub-note" class="text-xs text-gray-600"></span>
             </div>
             <canvas id="canvas-inspector-sub" class="w-full block" style="height: 200px;"></canvas>
           </div>
@@ -290,18 +310,18 @@
         <!-- Right 5 cols: Signal Assignment Table + Metadata -->
         <div class="lg:col-span-5 flex flex-col gap-4">
           <div class="bg-gray-50 rounded-xl border border-gray-200 p-4">
-            <h3 class="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-2">Record Metadata</h3>
+            <h3 class="text-xs font-semibold uppercase tracking-wider text-gray-600 mb-2">Record Metadata</h3>
             <dl id="insp-meta" class="grid grid-cols-2 gap-x-4 gap-y-2 text-xs"></dl>
           </div>
 
           <div class="bg-white rounded-xl border border-gray-200 overflow-hidden flex-1 flex flex-col">
             <div class="px-4 py-3 border-b border-gray-200 flex items-center justify-between bg-gray-50/70">
               <h3 class="text-sm font-semibold text-gray-900">Signal-to-Structure Assignments</h3>
-              <span class="text-[11px] text-gray-500">Click row to lock atoms</span>
+              <span class="text-xs text-gray-600">Click or press Enter on a row to lock atoms</span>
             </div>
             <div class="overflow-x-auto max-h-[480px] overflow-y-auto">
               <table class="w-full text-left border-collapse text-xs">
-                <thead class="bg-gray-50 sticky top-0 border-b border-gray-200 text-gray-500">
+                <thead class="bg-gray-50 sticky top-0 border-b border-gray-200 text-gray-600">
                   <tr>
                     <th class="py-2 px-3 font-medium">Class</th>
                     <th id="insp-col-x" class="py-2 px-3 font-medium">Shift (ppm)</th>
@@ -324,14 +344,14 @@
       <!-- KPI Strip -->
       <div class="grid grid-cols-2 gap-3 mb-5">
         <div class="rounded-xl border border-gray-200 p-3.5 bg-white">
-          <div class="text-xs text-gray-500">LC-MS Spectra Loaded</div>
-          <div class="text-2xl font-bold text-gray-900 mt-1">6 <span class="text-xs font-normal text-gray-500">+ 1 NMR</span></div>
-          <div class="text-[11px] text-teal-700 mt-0.5">All parsed from primary files</div>
+          <div class="text-xs text-gray-600">LC-MS Spectra Loaded</div>
+          <div class="text-2xl font-bold text-gray-900 mt-1">4 <span class="text-xs font-normal text-gray-600">+ 1 NMR</span></div>
+          <div class="text-xs text-teal-700 mt-0.5">All parsed from primary files</div>
         </div>
         <div class="rounded-xl border border-gray-200 p-3.5 bg-white">
-          <div class="text-xs text-gray-500">Analyte Base Peak Range</div>
-          <div class="text-2xl font-bold text-gray-900 mt-1 mono">262 – 526</div>
-          <div class="text-[11px] text-gray-500 mt-0.5">m/z [M+H]<sup>+</sup> (APCI+ / ESI+)</div>
+          <div class="text-xs text-gray-600">Analyte Base Peak Range</div>
+          <div class="text-2xl font-bold text-gray-900 mt-1 mono">262 – 580</div>
+          <div class="text-xs text-gray-600 mt-0.5">m/z molecular ion (APCI+ / ESI+ / ESI&minus;)</div>
         </div>
       </div>
 
@@ -340,7 +360,7 @@
         <div class="lg:col-span-5 bg-white rounded-xl border border-gray-200 overflow-hidden flex flex-col">
           <div class="px-4 py-3 border-b border-gray-200 bg-gray-50/70">
             <h2 class="text-sm font-semibold text-gray-900">LC-MS Portfolio</h2>
-            <p class="text-[11px] text-gray-500">Click any compound to inspect its chromatogram &amp; mass spectrum</p>
+            <p class="text-xs text-gray-600">Click any compound to inspect its chromatogram &amp; mass spectrum</p>
           </div>
           <div class="divide-y divide-gray-100" id="portfolio-list"></div>
         </div>
@@ -351,18 +371,18 @@
             <div class="flex flex-wrap items-baseline justify-between gap-2 mb-3">
               <div>
                 <h2 id="port-title" class="text-lg font-bold text-gray-900">ST079290</h2>
-                <p id="port-sub" class="text-xs text-gray-500"></p>
+                <p id="port-sub" class="text-xs text-gray-600"></p>
               </div>
             </div>
-            <div class="mb-1 flex items-center justify-between text-xs text-gray-500">
+            <div class="mb-1 flex items-center justify-between text-xs text-gray-600">
               <span id="port-chrom-label" class="font-medium text-gray-700">UV / TIC Chromatogram (RT min)</span>
               <span>Teal ◆ = Analyte · Red ◆ = Void / Impurity</span>
             </div>
             <canvas id="canvas-port-chrom" class="w-full block mb-4" style="height: 195px;"></canvas>
 
-            <div class="mb-1 flex items-center justify-between text-xs text-gray-500 pt-3 border-t border-gray-100">
+            <div class="mb-1 flex items-center justify-between text-xs text-gray-600 pt-3 border-t border-gray-100">
               <span id="port-ms-label" class="font-medium text-gray-700">Mass Spectrum (m/z)</span>
-              <span id="port-ms-note" class="mono text-[11px]"></span>
+              <span id="port-ms-note" class="mono text-xs"></span>
             </div>
             <canvas id="canvas-port-ms" class="w-full block" style="height: 215px;"></canvas>
           </div>
@@ -406,7 +426,6 @@ const COMPOUNDS = {
     xMax: 0.4,
     xTicks: [11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1],
     meta: {
-      'Source File': 'ST50350428_NMR.pdf (Attached)',
       'Formula / MW': 'C29H28N6O / 476.59 Da',
       'Acquisition Date': '9/26/2016',
       'Solvent': 'DMSO-d6 (X = H2O 3.33, DMSO 2.50)',
@@ -414,24 +433,24 @@ const COMPOUNDS = {
     },
     // Peaks directly from ST50350428_NMR.pdf
     peaks: [
-      { id: 'p1', x: 11.15, h: 0.24, w: 0.08, cls: 'analyte', tag: 'nh', integral: '0.9200 (1H)', label: 'Quinolin-2-one N–H', note: 'Broad singlet at 11.15 ppm' },
-      { id: 'p2', x: 9.10,  h: 0.06, w: 0.06, cls: 'unclassified', tag: null, integral: '0.2228', label: 'Minor trace signal', note: 'Low-intensity unclassified baseline peak' },
-      { id: 'p3', x: 7.60,  h: 0.54, w: 0.035, cls: 'analyte', tag: 'ar_ch', integral: '14.252 (13H)', label: 'Quinolinone H4 / Ar–H', note: 'Downfield aromatic singlet/doublet' },
-      { id: 'p4', x: 7.34,  h: 0.42, w: 0.04, cls: 'analyte', tag: 'ar_ch', integral: 'in 14.252', label: 'Aromatic H (Q-H5/H7)', note: 'Expanded inset 7.34 ppm' },
-      { id: 'p5', x: 7.21,  h: 0.86, w: 0.045, cls: 'analyte', tag: 'ar_ch', integral: 'in 14.252', label: 'Benzyl Ph ortho/meta H', note: 'Intense multiplet cluster 7.25–7.12 ppm' },
-      { id: 'p6', x: 7.15,  h: 0.72, w: 0.05, cls: 'analyte', tag: 'ar_ch', integral: 'in 14.252', label: 'Benzyl Ph para / THQ Ar–H', note: 'Overlapping aromatic multiplet' },
-      { id: 'p7', x: 6.92,  h: 0.56, w: 0.045, cls: 'analyte', tag: 'ar_ch', integral: 'in 14.252', label: 'THQ Aromatic H', note: 'Triplet/doublet at 6.92 ppm' },
-      { id: 'p8', x: 6.56,  h: 0.34, w: 0.04, cls: 'analyte', tag: 'ar_ch', integral: 'in 14.252', label: 'THQ ortho/para Ar–H', note: 'Shielded aniline-type Ar–H' },
-      { id: 'p9', x: 6.44,  h: 0.64, w: 0.045, cls: 'analyte', tag: 'ar_ch', integral: 'in 14.252', label: 'Methine CH (N–CH–Tet)', note: 'Deshielded chiral methine proton' },
-      { id: 'p10', x: 5.58, h: 0.44, w: 0.04, cls: 'analyte', tag: 'bn_ch2', integral: '2.0000 (2H)', label: 'Benzylic N–CH2–Ph (Ha)', note: 'Diastereotopic AB quartet (reference 2.00H)' },
-      { id: 'p11', x: 5.52, h: 0.46, w: 0.04, cls: 'analyte', tag: 'bn_ch2', integral: 'in 2.0000', label: 'Benzylic N–CH2–Ph (Hb)', note: 'Second half of benzylic AB quartet' },
-      { id: 'p12', x: 3.33, h: 1.00, w: 0.045, cls: 'nonanalyte', tag: null, integral: '7.7024 (incl. CH2)', label: 'Residual H2O in DMSO-d6', note: 'Marked X on spectrum (solvent water)' },
-      { id: 'p13', x: 3.22, h: 0.22, w: 0.055, cls: 'analyte', tag: 'thq_n_ch2', integral: 'in 7.7024', label: 'THQ N–CH2 (C2)', note: 'Partially overlapped under H2O shoulder' },
-      { id: 'p14', x: 2.50, h: 0.94, w: 0.045, cls: 'nonanalyte', tag: null, integral: '14.678 (incl. Me/CH2)', label: 'DMSO-d5 Solvent Peak', note: 'Marked X on spectrum (2.50 ppm quintet)' },
-      { id: 'p15', x: 2.42, h: 0.78, w: 0.04, cls: 'analyte', tag: 'me_ch2', integral: 'in 14.678', label: 'Quinolinone 8-CH3', note: 'Sharp aromatic methyl singlet' },
-      { id: 'p16', x: 2.34, h: 0.80, w: 0.04, cls: 'analyte', tag: 'me_ch2', integral: 'in 14.678', label: 'Quinolinone 6-CH3 + THQ C4-CH2', note: 'Sharp methyl + benzylic CH2' },
-      { id: 'p17', x: 1.76, h: 0.16, w: 0.07, cls: 'analyte', tag: 'thq_mid_ch2', integral: '2.7859 (2H)', label: 'THQ C3–CH2 (multiplet)', note: 'Aliphatic ring methylene' },
-      { id: 'p18', x: 1.56, h: 0.14, w: 0.07, cls: 'unclassified', tag: null, integral: 'in 2.7859', label: 'Minor aliphatic trace', note: 'Upfield shoulder / trace grease' },
+      { id: 'p1', x: 11.15, h: 0.24, w: 0.08, cls: 'analyte', tag: 'nh', integral: '0.92 (1H)', label: 'Quinolin-2-one N–H', note: 'Broad singlet at 11.15 ppm' },
+      { id: 'p2', x: 9.10,  h: 0.06, w: 0.06, cls: 'unclassified', tag: null, integral: '0.22', label: 'Minor trace signal', note: 'Low-intensity unclassified baseline peak' },
+      { id: 'p3', x: 7.60,  h: 0.54, w: 0.035, cls: 'analyte', tag: 'ar_ch', integral: '14.25 (13H)', label: 'Quinolinone H4 / Ar–H', note: 'Downfield aromatic singlet/doublet' },
+      { id: 'p4', x: 7.34,  h: 0.42, w: 0.04, cls: 'analyte', tag: 'ar_ch', integral: 'in 14.25', label: 'Aromatic H (Q-H5/H7)', note: 'Expanded inset 7.34 ppm' },
+      { id: 'p5', x: 7.21,  h: 0.86, w: 0.045, cls: 'analyte', tag: 'ar_ch', integral: 'in 14.25', label: 'Benzyl Ph ortho/meta H', note: 'Intense multiplet cluster 7.25–7.12 ppm' },
+      { id: 'p6', x: 7.15,  h: 0.72, w: 0.05, cls: 'analyte', tag: 'ar_ch', integral: 'in 14.25', label: 'Benzyl Ph para / THQ Ar–H', note: 'Overlapping aromatic multiplet' },
+      { id: 'p7', x: 6.92,  h: 0.56, w: 0.045, cls: 'analyte', tag: 'ar_ch', integral: 'in 14.25', label: 'THQ Aromatic H', note: 'Triplet/doublet at 6.92 ppm' },
+      { id: 'p8', x: 6.56,  h: 0.34, w: 0.04, cls: 'analyte', tag: 'ar_ch', integral: 'in 14.25', label: 'THQ ortho/para Ar–H', note: 'Shielded aniline-type Ar–H' },
+      { id: 'p9', x: 6.44,  h: 0.64, w: 0.045, cls: 'analyte', tag: 'ar_ch', integral: 'in 14.25', label: 'Methine CH (N–CH–Tet)', note: 'Deshielded chiral methine proton' },
+      { id: 'p10', x: 5.58, h: 0.44, w: 0.04, cls: 'analyte', tag: 'bn_ch2', integral: '2.00 (2H)', label: 'Benzylic N–CH2–Ph (Ha)', note: 'Diastereotopic AB quartet (reference 2.00H)' },
+      { id: 'p11', x: 5.52, h: 0.46, w: 0.04, cls: 'analyte', tag: 'bn_ch2', integral: 'in 2.00', label: 'Benzylic N–CH2–Ph (Hb)', note: 'Second half of benzylic AB quartet' },
+      { id: 'p12', x: 3.33, h: 1.00, w: 0.045, cls: 'nonanalyte', tag: null, integral: 'Solvent (excluded)', label: 'Water (solvent) in DMSO-d6', note: 'Solvent water, marked X on spectrum; not integrated' },
+      { id: 'p13', x: 3.22, h: 0.22, w: 0.055, cls: 'analyte', tag: 'thq_n_ch2', integral: 'Overlapped by H2O (not resolved)', label: 'THQ N–CH2 (C2)', note: 'Partially overlapped under H2O shoulder' },
+      { id: 'p14', x: 2.50, h: 0.94, w: 0.045, cls: 'nonanalyte', tag: null, integral: 'Solvent (excluded)', label: 'DMSO-d5 Solvent Peak', note: 'Marked X on spectrum (2.50 ppm quintet)' },
+      { id: 'p15', x: 2.42, h: 0.78, w: 0.04, cls: 'analyte', tag: 'me_ch2', integral: '14.68 (Me/CH2 region)', label: 'Quinolinone 8-CH3', note: 'Sharp aromatic methyl singlet' },
+      { id: 'p16', x: 2.34, h: 0.80, w: 0.04, cls: 'analyte', tag: 'me_ch2', integral: 'in 14.68', label: 'Quinolinone 6-CH3 + THQ C4-CH2', note: 'Sharp methyl + benzylic CH2' },
+      { id: 'p17', x: 1.76, h: 0.16, w: 0.07, cls: 'analyte', tag: 'thq_mid_ch2', integral: '2.79 (2H)', label: 'THQ C3–CH2 (multiplet)', note: 'Aliphatic ring methylene' },
+      { id: 'p18', x: 1.56, h: 0.14, w: 0.07, cls: 'unclassified', tag: null, integral: 'in 2.79', label: 'Minor aliphatic trace', note: 'Upfield shoulder / trace grease' },
     ],
   },
 
@@ -564,33 +583,6 @@ const PORTFOLIO = [
     ]
   },
   {
-    id: 'TimTec ID pending',
-    file: 'ID_pending_LCMS.pdf',
-    formula: 'Structure not provided',
-    mw: '369.8',
-    rt: '1.68 min',
-    basePeak: '370.81',
-    ionMode: 'APCI Pos',
-    chromLabel: 'TIC MS (1.68 min) + PDA (0.36, 1.66 min) + ELSD (1.72 min)',
-    chromXMax: 5.0,
-    chromPeaks: [
-      { x: 0.36, h: 0.38, w: 0.06, cls: 'nonanalyte', label: '0.36 min (PDA void)' },
-      { x: 1.68, h: 1.00, w: 0.045, cls: 'analyte', label: '1.68 min (Analyte)' }
-    ],
-    msRange: [85, 1000],
-    msNote: 'Scan #133 · RT 1.68 min · NL 1.10E6',
-    msPeaks: [
-      { x: 124.91, h: 0.04, cls: 'unclassified', label: '124.9' },
-      { x: 194.75, h: 0.05, cls: 'unclassified', label: '194.8' },
-      { x: 302.83, h: 0.04, cls: 'unclassified', label: '302.8' },
-      { x: 370.81, h: 1.00, cls: 'analyte', label: '370.81 [M+H]+' },
-      { x: 371.81, h: 0.18, cls: 'analyte', label: '' },
-      { x: 426.13, h: 0.03, cls: 'nonanalyte', label: '426.1' },
-      { x: 521.27, h: 0.03, cls: 'nonanalyte', label: '521.3' },
-      { x: 693.65, h: 0.03, cls: 'nonanalyte', label: '' }
-    ]
-  },
-  {
     id: 'ST057245',
     file: 'ST057245_LCMS.tif',
     formula: 'C34H32N2O7',
@@ -613,39 +605,6 @@ const PORTFOLIO = [
       { x: 383.2, h: 0.18, cls: 'unclassified', label: '383.2' },
       { x: 579.5, h: 0.85, cls: 'analyte', label: '579.5 (ES- BPM)' },
       { x: 581.4, h: 0.22, cls: 'analyte', label: '581.4' }
-    ]
-  },
-  {
-    id: 'ST079972',
-    file: 'ST079972_LCMS.jpg',
-    formula: 'Shimadzu LCMS',
-    mw: '524.95',
-    rt: '5.981 min',
-    basePeak: '525.95',
-    ionMode: 'ESI Pos',
-    chromLabel: 'UV 254 nm (5 Peaks, XDB C18, 90% ACN/0.1% TFA)',
-    chromXMax: 13.0,
-    chromPeaks: [
-      { x: 3.322, h: 0.04, w: 0.12, cls: 'nonanalyte', label: '3.32m (1.6%)' },
-      { x: 3.601, h: 0.07, w: 0.14, cls: 'nonanalyte', label: '3.60m (5.2%)' },
-      { x: 4.199, h: 0.03, w: 0.12, cls: 'unclassified', label: '4.20m (1.0%)' },
-      { x: 5.981, h: 1.00, w: 0.18, cls: 'analyte', label: '5.981m' },
-      { x: 7.121, h: 0.15, w: 0.16, cls: 'nonanalyte', label: '7.12m (11.7%)' }
-    ],
-    msRange: [100, 600],
-    msNote: 'RT 6.082 min · 270 Mass Peaks · Base 525.95 (502k)',
-    msPeaks: [
-      { x: 101, h: 0.15, cls: 'unclassified', label: '101' },
-      { x: 145, h: 0.30, cls: 'analyte', label: '145' },
-      { x: 165, h: 0.08, cls: 'unclassified', label: '' },
-      { x: 242, h: 0.10, cls: 'analyte', label: '242' },
-      { x: 319, h: 0.10, cls: 'analyte', label: '319' },
-      { x: 351, h: 0.10, cls: 'analyte', label: '351' },
-      { x: 383, h: 0.11, cls: 'analyte', label: '383' },
-      { x: 461, h: 0.09, cls: 'unclassified', label: '461' },
-      { x: 525.95, h: 1.00, cls: 'analyte', label: '525.95 [M+H]+' },
-      { x: 527.0, h: 0.32, cls: 'analyte', label: '' },
-      { x: 567, h: 0.07, cls: 'nonanalyte', label: '567' }
     ]
   },
   {
@@ -682,6 +641,24 @@ const PORTFOLIO = [
 // =========================================================================
 // 3. APPLICATION STATE
 // =========================================================================
+function describeSignals(peaks, mode) {
+  const unit = mode === 'NMR' ? 'ppm' : 'm/z';
+  return peaks.map(p => p.x.toFixed(mode === 'NMR' ? 2 : 1)).join(', ') + ' ' + unit;
+}
+function setCanvasA11y(id, label) {
+  const c = document.getElementById(id);
+  if (!c) return;
+  c.setAttribute('role', 'img');
+  c.setAttribute('aria-label', label);
+  c.textContent = label;
+}
+function initCanvasA11y() {
+  ['ST50350428', 'ST079290', 'ST089283'].forEach(id => {
+    const c = COMPOUNDS[id];
+    const kind = c.mode === 'NMR' ? '1H NMR spectrum' : 'LC-MS mass spectrum';
+    setCanvasA11y('canvas-' + id, id + ': rotating 3D structure with its ' + kind + '. ' + c.peaks.length + ' signals marked: ' + describeSignals(c.peaks, c.mode) + '. Open the Deep-Dive Inspector for the assignment table.');
+  });
+}
 const state = {
   view: 'showcase',
   playing: true,
@@ -1157,12 +1134,48 @@ const tooltipEl = document.getElementById('tooltip');
 
 function bindCanvasInteractions(canvasId, rotKey, getCompoundId) {
   const canvas = document.getElementById(canvasId);
-  let lastX = 0, lastY = 0;
+  let lastX = 0, lastY = 0, startX = 0, startY = 0, moved = 0;
+
+  function hitAt(mx, my) {
+    const hits = state.hitTargets[rotKey] || [];
+    let best = null, bestD = 18;
+    for (const h of hits) {
+      const d = Math.hypot(mx - h.x, my - h.y);
+      if (d < bestD) { bestD = d; best = h; }
+    }
+    return best;
+  }
+  function showTip(best, e) {
+    state.hover[rotKey] = { peakId: best.peak.id };
+    canvas.style.cursor = 'pointer';
+    const p = best.peak;
+    const comp = COMPOUNDS[getCompoundId()];
+    const badgeCol = p.cls === 'analyte' ? '#2dd4bf' : (p.cls === 'nonanalyte' ? '#f87171' : '#d1d5db');
+    const unit = comp.mode === 'NMR' ? `${p.x.toFixed(2)} ppm` : (state.lcmsMode === 'chrom' && rotKey !== 'inspector' ? `RT ${p.x.toFixed(3)} min` : `m/z ${p.x.toFixed(1)}`);
+    tooltipEl.innerHTML = `
+      <div style="display:flex;align-items:center;gap:6px;margin-bottom:3px;">
+        <span style="display:inline-block;width:8px;height:8px;transform:rotate(45deg);background:${badgeCol};"></span>
+        <strong style="font-size:12.5px;">${p.label}</strong>
+      </div>
+      <div class="mono" style="color:#99f6e4;font-size:12px;">${unit} &middot; ${p.integral}</div>
+      <div style="color:#e5e7eb;font-size:12px;margin-top:2px;">${p.note}</div>
+    `;
+    tooltipEl.style.display = 'block';
+    const touch = e.pointerType === 'touch';
+    tooltipEl.style.left = Math.max(8, Math.min(window.innerWidth - 295, e.clientX + (touch ? -120 : 14))) + 'px';
+    tooltipEl.style.top = Math.max(10, e.clientY - (touch ? 90 : 22)) + 'px';
+  }
+  function hideTip() {
+    delete state.hover[rotKey];
+    canvas.style.cursor = 'grab';
+    tooltipEl.style.display = 'none';
+  }
 
   canvas.addEventListener('pointerdown', (e) => {
     state.rot[rotKey].drag = true;
-    lastX = e.clientX;
-    lastY = e.clientY;
+    lastX = startX = e.clientX;
+    lastY = startY = e.clientY;
+    moved = 0;
     canvas.setPointerCapture(e.pointerId);
   });
 
@@ -1174,53 +1187,40 @@ function bindCanvasInteractions(canvasId, rotKey, getCompoundId) {
     if (state.rot[rotKey].drag) {
       const dx = e.clientX - lastX;
       const dy = e.clientY - lastY;
+      moved = Math.max(moved, Math.hypot(e.clientX - startX, e.clientY - startY));
       state.rot[rotKey].ry += dx * 0.012;
       state.rot[rotKey].rx = Math.max(-1.4, Math.min(1.4, state.rot[rotKey].rx + dy * 0.012));
       lastX = e.clientX;
       lastY = e.clientY;
-      tooltipEl.style.display = 'none';
+      if (moved >= 8) tooltipEl.style.display = 'none';
       return;
     }
-
-    // Hit test diamond markers
-    const hits = state.hitTargets[rotKey] || [];
-    let best = null, bestD = 14;
-    for (const h of hits) {
-      const d = Math.hypot(mx - h.x, my - h.y);
-      if (d < bestD) { bestD = d; best = h; }
-    }
-    if (best) {
-      state.hover[rotKey] = { peakId: best.peak.id };
-      canvas.style.cursor = 'pointer';
-      const p = best.peak;
-      const comp = COMPOUNDS[getCompoundId()];
-      const badgeCol = p.cls === 'analyte' ? '#2dd4bf' : (p.cls === 'nonanalyte' ? '#f87171' : '#d1d5db');
-      const unit = comp.mode === 'NMR' ? `${p.x.toFixed(2)} ppm` : (state.lcmsMode === 'chrom' && rotKey !== 'inspector' ? `RT ${p.x.toFixed(3)} min` : `m/z ${p.x.toFixed(1)}`);
-      tooltipEl.innerHTML = `
-        <div style="display:flex;align-items:center;gap:6px;margin-bottom:3px;">
-          <span style="display:inline-block;width:8px;height:8px;transform:rotate(45deg);background:${badgeCol};"></span>
-          <strong style="font-size:12.5px;">${p.label}</strong>
-        </div>
-        <div class="mono" style="color:#99f6e4;font-size:11px;">${unit} &middot; ${p.integral}</div>
-        <div style="color:#d1d5db;font-size:11px;margin-top:2px;">${p.note}</div>
-      `;
-      tooltipEl.style.display = 'block';
-      tooltipEl.style.left = Math.min(window.innerWidth - 295, e.clientX + 14) + 'px';
-      tooltipEl.style.top = Math.max(10, e.clientY - 22) + 'px';
-    } else {
-      if (state.hover[rotKey]) delete state.hover[rotKey];
-      canvas.style.cursor = 'grab';
-      tooltipEl.style.display = 'none';
-    }
+    if (e.pointerType === 'touch') return;
+    const best = hitAt(mx, my);
+    if (best) showTip(best, e); else hideTip();
   });
 
-  canvas.addEventListener('pointerup', () => { state.rot[rotKey].drag = false; });
-  canvas.addEventListener('pointerleave', () => {
+  // Tap / click: select the marker under the pointer (works on touch, where there is no hover)
+  canvas.addEventListener('pointerup', (e) => {
+    const wasDrag = state.rot[rotKey].drag;
     state.rot[rotKey].drag = false;
-    delete state.hover[rotKey];
-    tooltipEl.style.display = 'none';
+    if (!wasDrag || moved >= 8) return;
+    const rect = canvas.getBoundingClientRect();
+    const best = hitAt(e.clientX - rect.left, e.clientY - rect.top);
+    if (best) showTip(best, e); else hideTip();
+  });
+  canvas.addEventListener('pointercancel', () => { state.rot[rotKey].drag = false; });
+  canvas.addEventListener('pointerleave', (e) => {
+    state.rot[rotKey].drag = false;
+    if (e.pointerType === 'touch') return;
+    hideTip();
   });
 }
+document.addEventListener('pointerdown', (e) => {
+  if (e.target.closest && e.target.closest('canvas.spec-canvas')) return;
+  tooltipEl.style.display = 'none';
+  state.hover = {};
+});
 
 bindCanvasInteractions('canvas-ST50350428', 'ST50350428', () => 'ST50350428');
 bindCanvasInteractions('canvas-ST079290', 'ST079290', () => 'ST079290');
@@ -1232,6 +1232,8 @@ bindCanvasInteractions('canvas-inspector-main', 'inspector', () => state.inspect
 // =========================================================================
 function updateInspectorUI() {
   const comp = COMPOUNDS[state.inspectorId];
+  setCanvasA11y('canvas-inspector-main', comp.title + ': 3D structure with ' + (comp.mode === 'NMR' ? '1H NMR' : 'LC-MS') + ' signals. ' + comp.peaks.length + ' signals: ' + describeSignals(comp.peaks, comp.mode) + '. See the assignment table.');
+  setCanvasA11y('canvas-inspector-sub', comp.mode === 'NMR' ? 'Expanded aromatic and benzylic region, 7.75 to 5.30 ppm, of the 1H NMR spectrum.' : 'Chromatogram for ' + comp.title + ' over ' + comp.chromXMax + ' minutes.');
   document.getElementById('insp-title').textContent = `${comp.title} — ${comp.mode === 'NMR' ? '1H NMR Structure Elucidation' : 'APCI+ LC-MS Fragment Elucidation'}`;
   document.getElementById('insp-subtitle').textContent = comp.fullName;
   document.getElementById('insp-badge').textContent = `${comp.formula} · MW ${comp.mw}`;
@@ -1240,7 +1242,7 @@ function updateInspectorUI() {
   const metaEl = document.getElementById('insp-meta');
   metaEl.innerHTML = Object.entries(comp.meta).map(([k, v]) => `
     <div>
-      <dt class="text-gray-400 text-[11px]">${k}</dt>
+      <dt class="text-gray-600 text-xs">${k}</dt>
       <dd class="font-medium text-gray-800 mt-0.5">${v}</dd>
     </div>
   `).join('');
@@ -1254,7 +1256,7 @@ function updateInspectorUI() {
     const isLocked = state.lockedPeakId === p.id;
     const col = CLASS_COLOR[p.cls];
     return `
-      <tr data-peak-id="${p.id}" class="cursor-pointer transition-colors ${isLocked ? 'bg-teal-50' : 'hover:bg-gray-50'}">
+      <tr data-peak-id="${p.id}" tabindex="0" role="button" aria-pressed="${isLocked}" aria-label="${p.label}, ${p.x.toFixed(2)}, ${p.integral}" class="cursor-pointer transition-colors ${isLocked ? 'bg-teal-50' : 'hover:bg-gray-50'}">
         <td class="py-2 px-3">
           <span class="diamond-sm" style="background:${p.cls === 'unclassified' ? '#fff' : col};border:1px solid ${p.cls === 'unclassified' ? '#6b7280' : col};"></span>
         </td>
@@ -1262,26 +1264,34 @@ function updateInspectorUI() {
         <td class="py-2 px-3 mono text-gray-600">${p.integral}</td>
         <td class="py-2 px-3">
           <div class="font-medium text-gray-900">${p.label}</div>
-          <div class="text-[11px] text-gray-500">${p.note}</div>
+          <div class="text-xs text-gray-600">${p.note}</div>
         </td>
       </tr>
     `;
   }).join('');
 
+  function lockRow(pid) {
+    state.lockedPeakId = (state.lockedPeakId === pid) ? null : pid;
+    document.getElementById('btn-clear-lock').classList.toggle('hidden', !state.lockedPeakId);
+    updateInspectorUI();
+    const again = document.querySelector('#insp-table-body tr[data-peak-id="' + pid + '"]');
+    if (again) again.focus();
+  }
   tbody.querySelectorAll('tr').forEach(tr => {
-    tr.addEventListener('click', () => {
-      const pid = tr.getAttribute('data-peak-id');
-      state.lockedPeakId = (state.lockedPeakId === pid) ? null : pid;
-      document.getElementById('btn-clear-lock').classList.toggle('hidden', !state.lockedPeakId);
-      updateInspectorUI();
+    const pid = tr.getAttribute('data-peak-id');
+    tr.addEventListener('click', () => lockRow(pid));
+    tr.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); lockRow(pid); }
     });
+    tr.addEventListener('focus', () => { state.hover.inspector = { peakId: pid }; });
+    tr.addEventListener('blur', () => { if (state.hover.inspector && state.hover.inspector.peakId === pid) delete state.hover.inspector; });
   });
 
   // Secondary trace (Expanded Aromatic Inset for NMR, Chromatogram for LC-MS)
   const subCanvas = document.getElementById('canvas-inspector-sub');
   if (comp.mode === 'NMR') {
-    document.getElementById('insp-sub-title').textContent = 'Expanded Aromatic & Benzylic Inset (7.7 – 5.3 ppm)';
-    document.getElementById('insp-sub-note').textContent = '12 Har + CH (14.252) & benzylic CH2 (2.0000)';
+    document.getElementById('insp-sub-title').textContent = 'Expanded Aromatic & Benzylic Inset (7.75 – 5.30 ppm)';
+    document.getElementById('insp-sub-note').textContent = '12 Har + CH (14.25) & benzylic CH2 (2.00)';
     renderSimpleTrace(subCanvas, {
       type: 'curve',
       lorentz: true,
@@ -1309,7 +1319,7 @@ function updateInspectorUI() {
   document.querySelectorAll('.insp-sel').forEach(btn => {
     const active = btn.getAttribute('data-sel') === state.inspectorId;
     btn.className = active
-      ? 'insp-sel px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-teal-600 text-white border border-teal-600'
+      ? 'insp-sel px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-teal-700 text-white border border-teal-700'
       : 'insp-sel px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-white text-gray-700 border border-gray-300 hover:bg-gray-50';
   });
 }
@@ -1323,7 +1333,7 @@ function updatePortfolioUI() {
         <div class="flex items-center justify-between gap-2">
           <span class="font-semibold text-sm text-gray-900">${item.id}</span>
         </div>
-        <div class="text-[11px] text-gray-500 mt-0.5 flex items-center justify-between">
+        <div class="text-xs text-gray-600 mt-0.5 flex items-center justify-between">
           <span class="mono">${item.formula} &middot; m/z ${item.basePeak}</span>
           <span>RT ${item.rt}</span>
         </div>
@@ -1339,6 +1349,8 @@ function updatePortfolioUI() {
   });
 
   const sel = PORTFOLIO.find(p => p.id === state.portfolioId) || PORTFOLIO[0];
+  setCanvasA11y('canvas-port-chrom', sel.id + ' chromatogram, ' + sel.chromPeaks.length + ' peaks: ' + sel.chromPeaks.map(p => p.label).join('; ') + '.');
+  setCanvasA11y('canvas-port-ms', sel.id + ' mass spectrum, base peak m/z ' + sel.basePeak + '. ' + sel.msNote + '.');
   document.getElementById('port-title').textContent = `${sel.id} — ${sel.file}`;
   document.getElementById('port-sub').textContent = `${sel.formula} · MW ${sel.mw} · ${sel.ionMode} · RT ${sel.rt}`;
 
@@ -1375,6 +1387,8 @@ function setView(v) {
   document.getElementById('view-portfolio').classList.toggle('hidden', v !== 'portfolio');
   document.querySelectorAll('.tab-btn').forEach(b => {
     b.classList.toggle('active', b.getAttribute('data-view') === v);
+    b.classList.toggle('hover:bg-gray-50', b.getAttribute('data-view') !== v);
+    if (b.getAttribute('data-view') === v) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
     if (b.getAttribute('data-view') !== v) b.classList.add('text-gray-700');
     else b.classList.remove('text-gray-700');
   });
@@ -1446,13 +1460,13 @@ document.getElementById('speed-slider').addEventListener('input', (e) => {
 
 document.getElementById('lcms-mode-ms').addEventListener('click', () => {
   state.lcmsMode = 'ms';
-  document.getElementById('lcms-mode-ms').className = 'px-2.5 py-1 rounded-md bg-teal-600 text-white font-medium';
+  document.getElementById('lcms-mode-ms').className = 'px-2.5 py-1 rounded-md bg-teal-700 text-white font-medium';
   document.getElementById('lcms-mode-chrom').className = 'px-2.5 py-1 rounded-md text-gray-700 hover:bg-gray-100 font-medium';
 });
 
 document.getElementById('lcms-mode-chrom').addEventListener('click', () => {
   state.lcmsMode = 'chrom';
-  document.getElementById('lcms-mode-chrom').className = 'px-2.5 py-1 rounded-md bg-teal-600 text-white font-medium';
+  document.getElementById('lcms-mode-chrom').className = 'px-2.5 py-1 rounded-md bg-teal-700 text-white font-medium';
   document.getElementById('lcms-mode-ms').className = 'px-2.5 py-1 rounded-md text-gray-700 hover:bg-gray-100 font-medium';
 });
 
@@ -1527,6 +1541,12 @@ window.addEventListener('resize', () => {
 });
 
 window.addEventListener('load', () => {
+  initCanvasA11y();
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    state.playing = false;
+  }
+  document.getElementById('play-icon').innerHTML = state.playing ? '&#9646;&#9646;' : '&#9654;';
+  document.getElementById('play-label').textContent = state.playing ? 'Pause 3D' : 'Play 3D';
   requestAnimationFrame(animate);
 });
 </script>
