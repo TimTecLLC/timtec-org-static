@@ -176,11 +176,11 @@ html.embedded .head .kicker,html.embedded .head h1{display:none}
 <section class="card controls" aria-label="Controls">
  <div class="ctl-row">
   <div class="grp" role="group" aria-label="Catalog"><span class="glabel">Catalog</span>
-   <button type="button" class="btn pill cohort" data-cohort="us" aria-pressed="true">A01 + A02 (U.S. in-stock)</button>
+   <button type="button" class="btn pill cohort" data-cohort="us" aria-pressed="false">A01 + A02 (U.S. in-stock)</button>
    <button type="button" class="btn pill cohort" data-cohort="a01" aria-pressed="false">A01 only</button>
    <button type="button" class="btn pill cohort" data-cohort="a02" aria-pressed="false">A02 only</button>
    <button type="button" class="btn pill cohort" data-cohort="a03" aria-pressed="false">A03 (overseas stock)</button>
-   <button type="button" class="btn pill cohort" data-cohort="all" aria-pressed="false">All catalogs</button>
+   <button type="button" class="btn pill cohort" data-cohort="all" aria-pressed="true">All catalogs</button>
   </div>
   <div class="grp" role="group" aria-label="Rule preset"><span class="glabel">Rule preset</span>
    <button type="button" class="btn pill preset" data-preset="ro5" aria-pressed="true">Lipinski Ro5</button>
@@ -266,7 +266,7 @@ function stockName(l){return l+(l==="A03"?" (overseas stock)":" (U.S. in-stock)"
 var C={a01:"#1d4ed8",a02:"#d97706",a02t:"#9a4a06",a03:"#7c3aed",lim:"#b91c1c",ok:"#0f766e",grid:"#e3e8f3",axis:"#8791a8",ink:"#12182a",mut:"#3d4760"};
 var FONT='"Source Sans 3","Segoe UI","Helvetica Neue",Arial,sans-serif';
 var PRESETS={ro5:{n:"Lipinski Ro5",mw:500,lp:5,hbd:5,hba:10},lead:{n:"Lead-like",mw:350,lp:3.5,hbd:3,hba:6},frag:{n:"Fragment (Ro3)",mw:300,lp:3,hbd:3,hba:3},cns:{n:"CNS-like",mw:400,lp:4,hbd:3,hba:7}};
-var S={cohort:"us",preset:"ro5",mw:500,lp:5,hbd:5,hba:10,pins:true,sel:"STX105415",q:"",hov:{}};
+var S={cohort:"all",preset:"ro5",mw:500,lp:5,hbd:5,hba:10,pins:true,sel:"STX105415",q:"",hov:{}};
 var $=function(id){return document.getElementById(id)};
 var fmt=function(n){return n.toLocaleString("en-US")};
 var pct=function(x,d){return (x*100).toFixed(d==null?1:d)+"%"};
