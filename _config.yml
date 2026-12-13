@@ -1,0 +1,15 @@
+# Legacy GitHub Pages publishes this repository from / with Jekyll.
+# theme: null keeps the primer theme off this static HTML site.
+# HTML has no front matter and is copied as-is. optional_front_matter
+# and readme_index stay off so Markdown is not turned into new pages.
+# docs/, scripts/, and data/ remain in the repo for editors and
+# GitHub Actions. No public page fetches /data/*.json.
+theme: null
+optional_front_matter:
+  enabled: false
+readme_index:
+  enabled: false
+exclude:
+  - docs
+  - scripts
+  - data

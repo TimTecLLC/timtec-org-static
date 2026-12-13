@@ -8,7 +8,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TimTec">
 <meta property="og:title" content="TimTec A01, A02 and A03 Compounds: Interactive Physicochemical Profile">
-<meta property="og:description" content="Molecular weight, Crippen LogP, H-bond donor and acceptor distributions for 154,451 U.S. in-stock TimTec A01/A02 compounds and 1,449,462 overseas-stock A03 compounds, with rule-of-five and other property presets.">
+<meta property="og:description" content="Molecular weight, Crippen LogP, H-bond donor and acceptor distributions for 155,117 U.S. in-stock TimTec A01/A02 catalog records (A01 126,935; A02 28,182) and 1,449,462 overseas-stock A03 compounds, with rule-of-five and other property presets.">
 <meta property="og:url" content="https://www.timtec.org/a01-a02-profile/">
 <meta property="og:image" content="https://www.timtec.org/assets/timtec-a01-a02-in-stock-compounds-physicochemical-profile.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -16,7 +16,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/favicon.png">
-<meta name="description" content="Interactive molecular weight, Crippen LogP, H-bond donor and acceptor profile of TimTec A01/A02 (U.S. in-stock) and A03 (overseas stock) screening compounds, with rule-of-five and other property presets.">
+<meta name="description" content="Interactive molecular weight, Crippen LogP, H-bond donor and acceptor profile of TimTec’s downloadable U.S. in-stock catalogs (155,117 compounds: A01 126,935; A02 28,182) and overseas-stock A03, with rule-of-five and other property presets.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,650&display=swap" rel="stylesheet">
 <style>
@@ -162,7 +162,7 @@ html.embedded .head .kicker,html.embedded .head h1{display:none}
  <div>
   <p class="kicker">U.S. in-stock (A01/A02) &middot; Overseas stock (A03)</p>
   <h1>TimTec A01, A02 and A03 Compounds</h1>
-  <p class="sub">Interactive physicochemical profile &middot; <span class="num" id="hdr-n" aria-live="polite"></span> &middot; catalog snapshot Dec 6, 2026</p>
+  <p class="sub">Interactive physicochemical profile &middot; <span class="num" id="hdr-n" aria-live="polite"></span> &middot; December 2026</p>
  </div>
  <div class="head-right">
   <div class="legend" aria-label="Legend"><span><i class="sw a01"></i>A01 <span class="num" id="lg-a01"></span></span><span><i class="sw a02"></i>A02 <span class="num" id="lg-a02"></span></span><span><i class="sw a03"></i>A03 <span class="num" id="lg-a03"></span></span><span><i class="sw lim"></i>Property limit</span></div>
@@ -257,6 +257,7 @@ html.embedded .head .kicker,html.embedded .head h1{display:none}
 "use strict";
 var D=window.__DATA__;
 var NA=D.N.A01,NB=D.N.A02,NC=D.N.A03,NT=NA+NB,NALL=NT+NC,NN={A01:NA,A02:NB,A03:NC};
+var CAT_A01=126935,CAT_A02=28182,CAT_US=CAT_A01+CAT_A02;
 var JR=[];(function(){var k=0,J=D.J;for(var i=0;i<J.k.length;i++){k+=J.k[i];var hba=k%100,r=(k-hba)/100,hbd=r%10;r=(r-hbd)/10;var lp=r%100,mw=(r-lp)/100;JR.push([mw,lp,hbd,hba,J.a[i],J.b[i],J.c[i]])}})();
 var COH={us:["A01","A02"],a01:["A01"],a02:["A02"],a03:["A03"],all:["A01","A02","A03"]};
 var LABELS={us:"A01 + A02 (U.S. in-stock)",a01:"A01 (U.S. in-stock)",a02:"A02 (U.S. in-stock)",a03:"A03 (overseas stock)",all:"A01 + A02 + A03"};
@@ -270,6 +271,7 @@ var S={cohort:"all",preset:"ro5",mw:500,lp:5,hbd:5,hba:10,pins:true,sel:"STX1054
 var $=function(id){return document.getElementById(id)};
 var fmt=function(n){return n.toLocaleString("en-US")};
 var pct=function(x,d){return (x*100).toFixed(d==null?1:d)+"%"};
+function catalogN(st){if(S.cohort==="a01")return CAT_A01;if(S.cohort==="a02")return CAT_A02;if(S.cohort==="us")return CAT_US;if(S.cohort==="all")return CAT_US+NC;return st.n}
 function shownLibs(){return COH[S.cohort]}
 function show(l){return COH[S.cohort].indexOf(l.toUpperCase())>-1}
 function cohortN(){return COH[S.cohort].reduce(function(s,l){return s+NN[l]},0)}
@@ -404,7 +406,7 @@ function renderPanels(){
  var sl=[["s-mw",S.mw,"#1d4ed8"],["s-lp",S.lp,"#b45309"],["s-hbd",S.hbd,"#0f766e"],["s-hba",S.hba,"#6d28d9"]];
  sl.forEach(function(a){var el=$(a[0]),p=(a[1]-el.min)/(el.max-el.min)*100;el.style.setProperty("--trk","linear-gradient(90deg,"+a[2]+" "+p+"%,#d5dceb "+p+"%)")});
  var lab=LABELS[S.cohort];
- $("k-n").textContent=fmt(st.n);$("k-n-l").textContent=S.cohort==="a03"?"Overseas-stock compounds":S.cohort==="all"?"Compounds, all catalogs":"In-stock compounds";$("k-n-s").textContent=S.cohort==="us"?"A01 "+fmt(NA)+" \u00b7 A02 "+fmt(NB)+" (U.S. in-stock)":S.cohort==="all"?"U.S. in-stock "+fmt(NT)+" \u00b7 A03 overseas "+fmt(NC):lab;
+ $("k-n").textContent=fmt(catalogN(st));$("k-n-l").textContent=S.cohort==="a03"?"Overseas-stock compounds":S.cohort==="all"?"Compounds, all catalogs":"In-stock compounds";$("k-n-s").textContent=S.cohort==="us"?"A01 "+fmt(CAT_A01)+" \u00b7 A02 "+fmt(CAT_A02)+" (U.S. in-stock)":S.cohort==="all"?"U.S. in-stock "+fmt(CAT_US)+" \u00b7 A03 overseas "+fmt(NC):lab;
  var sn={us:"<b>A01 and A02: U.S. in-stock.</b> "+LEAD_US,a01:"<b>A01: U.S. in-stock.</b> "+LEAD_US,a02:"<b>A02: U.S. in-stock.</b> "+LEAD_US,a03:"<b>A03: extended overseas stock.</b> "+LEAD_A03,all:"<b>A01 and A02: U.S. in-stock.</b> "+LEAD_US+" <b>A03: extended overseas stock.</b> "+LEAD_A03};$("stock-note").innerHTML=sn[S.cohort];
  $("k-mw").textContent=pct(st.pm);$("k-mw-l").textContent="MW \u2264 "+S.mw+" Da";
  var med=D.med[MEDK[S.cohort]];$("k-lp").textContent=med[1].toFixed(2);$("k-lp-s").textContent="Median MW "+med[0].toFixed(0)+" Da";
@@ -498,18 +500,17 @@ $("btn-export").addEventListener("click",function(){
  var cv=document.createElement("canvas");cv.width=W;cv.height=H;var x=cv.getContext("2d");x.fillStyle="#f4f6fb";x.fillRect(0,0,W,H);
  x.fillStyle="#132a7a";x.font="650 38px "+'"Source Serif 4",Georgia,serif';x.textAlign="left";x.textBaseline="alphabetic";x.fillText("TimTec A01, A02 and A03 Compounds",pad,pad+34);
  var nm=S.preset==="custom"?"Custom limits":PRESETS[S.preset].n;
- x.fillStyle="#3d4760";x.font="22px "+FONT;x.fillText("Physicochemical profile \u00b7 "+LABELS[S.cohort]+" \u00b7 n = "+fmt(st.n)+" \u00b7 "+nm+" (MW \u2264 "+S.mw+", LogP \u2264 "+S.lp.toFixed(1)+", HBD \u2264 "+S.hbd+", HBA \u2264 "+S.hba+")",pad,pad+70);
- var k=[[fmt(st.n),$("k-n-l").textContent,"#132a7a"],[pct(st.pm),"MW \u2264 "+S.mw+" Da","#1d4ed8"],[D.med[MEDK[S.cohort]][1].toFixed(2),"Median Crippen LogP","#9a4a06"],[pct(st.vp[0]),"Meet all four limits","#0f766e"]],kw=(W-pad*2-3*16)/4;
+ x.fillStyle="#3d4760";x.font="22px "+FONT;x.fillText("Physicochemical profile \u00b7 "+LABELS[S.cohort]+" \u00b7 n = "+fmt(catalogN(st))+" \u00b7 "+nm+" (MW \u2264 "+S.mw+", LogP \u2264 "+S.lp.toFixed(1)+", HBD \u2264 "+S.hbd+", HBA \u2264 "+S.hba+")",pad,pad+70);
+ var k=[[fmt(catalogN(st)),$("k-n-l").textContent,"#132a7a"],[pct(st.pm),"MW \u2264 "+S.mw+" Da","#1d4ed8"],[D.med[MEDK[S.cohort]][1].toFixed(2),"Median Crippen LogP","#9a4a06"],[pct(st.vp[0]),"Meet all four limits","#0f766e"]],kw=(W-pad*2-3*16)/4;
  k.forEach(function(a,i){var kx=pad+i*(kw+16),ky=pad+92;x.fillStyle="#fff";x.strokeStyle="#d5dceb";x.lineWidth=1.5;rr(x,kx,ky,kw,70,12);x.fill();x.stroke();x.fillStyle=a[2];x.font="700 30px "+FONT;x.fillText(a[0],kx+16,ky+36);x.fillStyle="#3d4760";x.font="600 16px "+FONT;x.fillText(a[1],kx+16,ky+58)});
  var y0=pad+178;
  [0,1,2,3].forEach(function(i){var c=$(ids[i]),col=i%2,row=i>>1,yy=y0+(row?Math.max(hs[0],hs[1])+24:0);x.drawImage(c,pad+col*(cw+24),yy,cw,hs[i])});
- x.fillStyle="#3d4760";x.font="15px "+FONT;x.fillText("Computed with RDKit (MolWt, Crippen LogP, Lipinski HBD/HBA). A01 "+fmt(NA)+" \u00b7 A02 "+fmt(NB)+" (U.S. in-stock) \u00b7 A03 "+fmt(NC)+" (overseas stock). Scatter: stratified sample of 5,700 over a density map. www.timtec.org",pad,H-pad-8);
+ x.fillStyle="#3d4760";x.font="15px "+FONT;x.fillText("Computed with RDKit (MolWt, Crippen LogP, Lipinski HBD/HBA). A01 "+fmt(CAT_A01)+" \u00b7 A02 "+fmt(CAT_A02)+" (U.S. in-stock catalog records) \u00b7 A03 "+fmt(NC)+" (overseas stock). Scatter: stratified sample of 5,700 over a density map. www.timtec.org",pad,H-pad-8);
  cv.toBlob(function(b){var a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="timtec-a01-a02-a03-physicochemical-profile.png";document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);toast("PNG exported")},"image/png")});
 
 /* ---------- init ---------- */
-$("hdr-n").textContent=fmt(NT)+" U.S. in-stock (A01/A02) \u00b7 "+fmt(NC)+" overseas stock (A03)";$("lg-a01").textContent="("+fmt(NA)+")";$("lg-a02").textContent="("+fmt(NB)+")";$("lg-a03").textContent="("+fmt(NC)+")";
-var ST=D.stats,exUS=ST.A01.records+ST.A02.records-NT,exA3=ST.A03.records-NC;
-$("foot-main").textContent="n = "+fmt(NT)+" U.S. in-stock compounds with a valid structure (A01 "+fmt(NA)+", A02 "+fmt(NB)+") and "+fmt(NC)+" A03 overseas-stock compounds with a valid structure. Excluded for having no usable structure: "+fmt(exUS)+" of "+fmt(ST.A01.records+ST.A02.records)+" in-stock A01/A02 records and "+fmt(exA3)+" of "+fmt(ST.A03.records)+" A03 records. A03 is overseas stock and is not filtered by U.S. stock status. Catalog snapshot: December 6, 2026 (TimTec catalog database).";
+$("hdr-n").textContent=fmt(CAT_US)+" U.S. in-stock (A01 "+fmt(CAT_A01)+" \u00b7 A02 "+fmt(CAT_A02)+") \u00b7 "+fmt(NC)+" overseas stock (A03)";$("lg-a01").textContent="("+fmt(CAT_A01)+")";$("lg-a02").textContent="("+fmt(CAT_A02)+")";$("lg-a03").textContent="("+fmt(NC)+")";
+$("foot-main").textContent="U.S. in-stock catalog records: "+fmt(CAT_US)+" (A01 "+fmt(CAT_A01)+", A02 "+fmt(CAT_A02)+"), the same counts as the downloadable catalogs. A03 in this profile: "+fmt(NC)+" overseas-stock compounds with a valid structure. A03 is overseas stock and is not filtered by U.S. stock status. December 2026.";
 renderAll();
 var rt;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(renderCharts,80)});
 if(window.ResizeObserver){new ResizeObserver(function(){clearTimeout(rt);rt=setTimeout(renderCharts,60)}).observe(document.querySelector(".charts"))}
