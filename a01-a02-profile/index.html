@@ -820,8 +820,8 @@ var tb=$("tb");
 if(tb){tb.addEventListener("click",function(ev){var tr=ev.target.closest&&ev.target.closest("tr.row");if(tr)onSelect(tr.dataset.id,true)});
  tb.addEventListener("keydown",function(ev){if(ev.key==="Enter"||ev.key===" "){var tr=ev.target.closest&&ev.target.closest("tr.row");if(tr)onSelect(tr.dataset.id,true)}})}
 var sp=$("c-sp");if(sp)sp.addEventListener("click",function(){setTimeout(function(){var s=document.querySelector("#tb tr.row.sel");if(s)onSelect(s.dataset.id,true)},0)});
-/* initial state: the page pre-selects one example in its detail view; show its ID but leave MW empty until a row is clicked */
-var sel0=document.querySelector("#tb tr.row.sel");if(sel0)onSelect(sel0.dataset.id,false);
+/* initial state: prefill MW and ID from the example the page highlights on load */
+var sel0=document.querySelector("#tb tr.row.sel");if(sel0)onSelect(sel0.dataset.id,true);
 renderAllCalc();
 })();
 </script>
