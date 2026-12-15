@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T13:41:51Z",
+  "updated": "2026-12-15T13:49:18Z",
   "max_items": 40,
   "feeds": [
     {
@@ -65,6 +65,78 @@
     {
       "feed_id": "sciencedaily-pharmacology",
       "source": "ScienceDaily",
+      "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+      "published": "2026-12-15T10:38:55Z",
+      "excerpt": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that…"
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Domestic cooking generates distinct phytochemical fingerprints in olive oils while preserving the compositional advantage of extra virgin olive oil",
+      "url": "https://www.nature.com/articles/s41538-026-01267-8",
+      "published": "2026-12-15T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Novel chalcone/cyanopyridine tethered urea fragment as anti-proliferative agents via tyrosine kinase inhibitors",
+      "url": "https://www.nature.com/articles/s41598-026-75988-x",
+      "published": "2026-12-15T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Ligand-controlled Cs3Bi2Br9 nanocrystals from self-trapped excitons to bipolar resistive random-access memory",
+      "url": "https://www.nature.com/articles/s41598-026-76277-3",
+      "published": "2026-12-15T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Optimization of methylene blue adsorption by polypyrrole-immobilized CuO nanocomposite (PPy@CuO) and predictive modeling using machine learning models",
+      "url": "https://www.nature.com/articles/s41598-026-78078-0",
+      "published": "2026-12-15T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Effect of blending ratios on the properties of chickpea-button mushroom-urad dal composite flours using mixture design and multivariate analysis",
+      "url": "https://www.nature.com/articles/s41598-026-83650-9",
+      "published": "2026-12-15T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Synthesis, molecular structure, and anticancer evaluation of 1,3-Diaryl-3-Hydroxy-5 H-imidazo[2,1-b][1,3]thiazinium bromides as potential protein Phosphatase 2 A (PP2A) inducers",
+      "url": "https://www.nature.com/articles/s41598-026-83856-x",
+      "published": "2026-12-15T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Enzymatic methacrylation and in situ polymerisation enable greener polymer production from rose geranium oil",
+      "url": "https://www.nature.com/articles/s41598-026-83890-9",
+      "published": "2026-12-15T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Liver–alpha cell axis: role of hyperglucagonemia and glucagon resistance in MASLD, MASPD and diabetes",
+      "url": "https://www.nature.com/articles/s44324-026-00143-z",
+      "published": "2026-12-15T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
       "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
       "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
       "published": "2026-12-14T13:19:35Z",
@@ -85,6 +157,14 @@
       "url": "https://www.nature.com/articles/d41586-026-03984-2",
       "published": "2026-12-14T00:00:00Z",
       "excerpt": "Marvels of microscopy, daring space missions, unusually athletic robots and more."
+    },
+    {
+      "feed_id": "nature-news",
+      "source": "Nature",
+      "title": "‘Alien genius’: OpenAI’s latest maths claims stun researchers",
+      "url": "https://www.nature.com/articles/d41586-026-04079-8",
+      "published": "2026-12-14T00:00:00Z",
+      "excerpt": "The firm's latest papers claim to solve famous problems in number theory using connections to computer science."
     },
     {
       "feed_id": "nature-biochemistry",
@@ -135,6 +215,30 @@
       "excerpt": ""
     },
     {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Author Correction: Nitrate reduction to ammonia catalyzed by GaN/Si photoelectrodes with metal clusters",
+      "url": "https://www.nature.com/articles/s41467-026-80606-5",
+      "published": "2026-12-14T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Discovery and validation of dairy biomarkers using untargeted metabolomics across feeding trials and observational cohorts",
+      "url": "https://www.nature.com/articles/s41467-026-80941-7",
+      "published": "2026-12-14T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Author Correction: Confined-hydrogel fluidic memristor crossbar array for neuromorphic computing",
+      "url": "https://www.nature.com/articles/s41467-026-81059-6",
+      "published": "2026-12-14T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
       "title": "Benzimidazole class molecules in metabolic reprogramming, autophagy, and implications for healthy ageing",
@@ -153,8 +257,24 @@
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
+      "title": "Mechanisms and thermodynamics of 5 HMF removal from apple juice using hierarchical porous carbon derived from apricot kernel shell",
+      "url": "https://www.nature.com/articles/s41538-026-01254-z",
+      "published": "2026-12-14T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
       "title": "Valorization of spent coffee grounds to produce highly pure mannobiose and mannotriose using combined physical and enzymatic treatments",
       "url": "https://www.nature.com/articles/s41538-026-01255-y",
+      "published": "2026-12-14T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Life as an anomaly against a systemic abiotic baseline",
+      "url": "https://www.nature.com/articles/s41550-026-03042-x",
       "published": "2026-12-14T00:00:00Z",
       "excerpt": ""
     },
@@ -175,10 +295,34 @@
       "excerpt": ""
     },
     {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Upcycling expired paracetamol into a fluorescent probe for sensitive spectrofluorimetric individual quantification of meloxicam and piroxicam in biological and environmental samples",
+      "url": "https://www.nature.com/articles/s41598-026-78046-8",
+      "published": "2026-12-14T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Phytochemical profiling and multi-target enzyme inhibitory potentials of Ceiba insignis and Ceiba crispiflora leaf and flower extracts",
+      "url": "https://www.nature.com/articles/s41598-026-78936-x",
+      "published": "2026-12-14T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
       "title": "Phytoequivalency and in vitro bioactivity of Ziziphus species revealed by UHPLC MS and GC MS metabolomics",
       "url": "https://www.nature.com/articles/s41598-026-78962-9",
+      "published": "2026-12-14T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Green synthesis of selenium nanoparticles using Morus alba leaf extract: phytochemical profiling, target prediction, molecular docking, and biological evaluation",
+      "url": "https://www.nature.com/articles/s41598-026-78998-x",
       "published": "2026-12-14T00:00:00Z",
       "excerpt": ""
     },
@@ -199,6 +343,14 @@
       "excerpt": ""
     },
     {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Influence of plant parts and extraction solvents on phytochemical composition, antimicrobial effects, and antiproliferative activity of Withania somnifera against lung cancer cell lines",
+      "url": "https://www.nature.com/articles/s41598-026-82089-2",
+      "published": "2026-12-14T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
       "title": "Heavy metal accumulation in dog uroliths from two industrial cities of India’s Saurashtra Peninsula",
@@ -209,177 +361,25 @@
     {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
+      "title": "Targeted lysC T311I modification in Corynebacterium glutamicum and preliminary assessment of ninhydrin-derived L-lysine-equivalent accumulation",
+      "url": "https://www.nature.com/articles/s41598-026-83199-7",
+      "published": "2026-12-14T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Off-target sphingosine 1-phosphate receptor antagonism by sphingosine kinase 1 inhibitors and its impact on endothelial barrier function",
+      "url": "https://www.nature.com/articles/s41598-026-83777-9",
+      "published": "2026-12-14T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
       "title": "Coding cytosine-to-uracil/thymine substitutions directionally alter predicted amyloidogenicity in yeast prion proteins",
       "url": "https://www.nature.com/articles/s41598-026-83893-6",
       "published": "2026-12-14T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Sub-acute administration of UiO-66-NH2 nanostructures exhibits no detectable behavioral deficits or hippocampal oxidative stress in male Wistar rats",
-      "url": "https://www.nature.com/articles/s41598-026-84338-w",
-      "published": "2026-12-14T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Transient surface dipole stabilizes transition states in acid-catalysed naphtha-type reforming on chlorinated γ-alumina",
-      "url": "https://www.nature.com/articles/s41929-026-01651-3",
-      "published": "2026-12-14T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Intelligent sensors via triboelectrification for chemical identification",
-      "url": "https://www.nature.com/articles/s43246-026-01447-9",
-      "published": "2026-12-14T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "An integrated reaction–separation process for converting poly(ethylene terephthalate) waste into chemicals and fuels",
-      "url": "https://www.nature.com/articles/s44286-026-00481-1",
-      "published": "2026-12-14T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "sciencedaily-pharmacology",
-      "source": "ScienceDaily",
-      "title": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004700.htm",
-      "published": "2026-12-13T13:25:51Z",
-      "excerpt": "Weight-loss drugs such as Wegovy and Mounjaro may have an overlooked downside, with some users unknowingly consuming extremely low levels of calories and essential nutrients. A small study…"
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "DJ-1 and ATP synthase are required for local protein synthesis in midbrain dopaminergic neurons",
-      "url": "https://www.nature.com/articles/s41467-026-79894-8",
-      "published": "2026-12-13T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Selective single-electron reduction of diphosphaquinoid enables isolation of a non-planar phosphorus semiquinoid radical anion",
-      "url": "https://www.nature.com/articles/s41467-026-80116-4",
-      "published": "2026-12-13T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Light-modulated self-oscillators enable enhancement in frequency and energy efficiency for soft robotic actuation",
-      "url": "https://www.nature.com/articles/s41467-026-80127-1",
-      "published": "2026-12-13T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Stereoselective methyl-swapping demonstrates target specificity of the cognitive enhancer ISRIB",
-      "url": "https://www.nature.com/articles/s41467-026-80130-6",
-      "published": "2026-12-13T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "A Synthetic Platform for Systematic Acyl-Group Remodeling to Optimize Terpenoid Bioactivity",
-      "url": "https://www.nature.com/articles/s41467-026-80222-3",
-      "published": "2026-12-13T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Cooperative receptor-ligand recruitment and superselectivity as control parameters in vesicle self-assembly",
-      "url": "https://www.nature.com/articles/s41467-026-80226-z",
-      "published": "2026-12-13T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Tuning the interaction of a ParA-type ATPase with its partner protein separates bacterial organelle positioning from partitioning",
-      "url": "https://www.nature.com/articles/s41467-026-80323-z",
-      "published": "2026-12-13T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Efficient discovery of anticancer peptides via cost-aware ranking learning",
-      "url": "https://www.nature.com/articles/s41467-026-80345-7",
-      "published": "2026-12-13T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Simultaneous degradation of transmembrane and intracellular checkpoint proteins potentiates cancer immunotherapy",
-      "url": "https://www.nature.com/articles/s41467-026-80382-2",
-      "published": "2026-12-13T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "High-entropy-driven d-band modulation in single-atom catalysts for advanced water treatment",
-      "url": "https://www.nature.com/articles/s41467-026-80567-9",
-      "published": "2026-12-13T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Modulating the aroma profile of light-fermented sour tea via co-fermentation with floral and fruity botanicals",
-      "url": "https://www.nature.com/articles/s41538-026-01262-z",
-      "published": "2026-12-13T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "An electrically-induced SERS method for in situ detecting chloramphenicol residues in tuna tissue on a flexible conductive RGO/ZnO/Au/Ag film",
-      "url": "https://www.nature.com/articles/s41538-026-01273-w",
-      "published": "2026-12-13T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Taurine in diet–gut microbiome interactions: intestinal availability, metabolic fates and host responses",
-      "url": "https://www.nature.com/articles/s41538-026-01277-6",
-      "published": "2026-12-13T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Optimizing anti-virulence metabolites in sweet basil (Ocimum basilicum L.): tissue culture and integrative metabolomics",
-      "url": "https://www.nature.com/articles/s41598-026-75964-5",
-      "published": "2026-12-13T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "A validated analytical method for the simultaneous determination of metformin and nilotinib in a promising synergistic anti-leukemia strategy aligned with sustainable development goals",
-      "url": "https://www.nature.com/articles/s41598-026-77486-6",
-      "published": "2026-12-13T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Efficient adsorption of tartrazine dye from wastewater utilizing a novel strontium aluminate spinel/chitosan composite",
-      "url": "https://www.nature.com/articles/s41598-026-78727-4",
-      "published": "2026-12-13T00:00:00Z",
       "excerpt": ""
     }
   ]
