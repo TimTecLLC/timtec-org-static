@@ -150,6 +150,9 @@
           <button type="button" data-view="portfolio" class="tab-btn px-3 py-1.5 text-xs sm:text-sm font-medium rounded-lg border border-gray-200 text-gray-700 hover:bg-gray-50">
             LC-MS Portfolio (4)
           </button>
+          <button type="button" data-view="scanned" class="tab-btn px-3 py-1.5 text-xs sm:text-sm font-medium rounded-lg border border-gray-200 text-gray-700 hover:bg-gray-50">
+            Scanned Spectra (471)
+          </button>
         </nav>
       </div>
     </header>
@@ -389,6 +392,68 @@
         </div>
       </div>
     </section>
+    <!-- ============================================================ -->
+    <!-- VIEW 4: SCANNED SPECTRA (digitized from cleaned scans)        -->
+    <!-- ============================================================ -->
+    <style>
+      .ss-wrap { display: grid; grid-template-columns: minmax(260px, 340px) 1fr; gap: 20px; }
+      @media (max-width: 900px) { .ss-wrap { grid-template-columns: 1fr; } }
+      .ss-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden; }
+      .ss-head { padding: 12px 16px; border-bottom: 1px solid #e5e7eb; background: rgba(249,250,251,.7); }
+      .ss-head h2 { font-size: 14px; font-weight: 600; margin: 0; color: #111827; }
+      .ss-head p { font-size: 12px; color: #4b5563; margin: 2px 0 0; }
+      .ss-tools { padding: 10px 12px; border-bottom: 1px solid #f3f4f6; display: flex; flex-direction: column; gap: 8px; }
+      .ss-search { width: 100%; padding: 7px 10px; border: 1px solid #d1d5db; border-radius: 8px; font: 500 13px 'JetBrains Mono', ui-monospace, monospace; }
+      .ss-filters { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+      .ss-f { padding: 4px 10px; border: 1px solid #e5e7eb; border-radius: 999px; background: #fff; font-size: 12px; font-weight: 500; color: #374151; cursor: pointer; }
+      .ss-f.on { background: #111827; color: #fff; border-color: #111827; }
+      .ss-count { font-size: 12px; color: #4b5563; margin-left: auto; }
+      .ss-list { max-height: 560px; overflow-y: auto; }
+      .ss-item { width: 100%; text-align: left; display: flex; align-items: center; gap: 10px; padding: 8px 14px; border: 0; border-bottom: 1px solid #f3f4f6; background: #fff; cursor: pointer; font-size: 13px; }
+      .ss-item:hover { background: #f9fafb; }
+      .ss-item.on { background: rgba(240,253,250,.8); box-shadow: inset 4px 0 0 #0d9488; }
+      .ss-id { font-family: 'JetBrains Mono', ui-monospace, monospace; font-weight: 500; color: #111827; }
+      .ss-badge { font-size: 11px; padding: 1px 7px; border-radius: 999px; border: 1px solid #99f6e4; background: #f0fdfa; color: #115e59; }
+      .ss-badge.lc { border-color: #fecaca; background: #fef2f2; color: #991b1b; }
+      .ss-date { margin-left: auto; font-size: 11px; color: #6b7280; }
+      .ss-plot-head { padding: 12px 16px; border-bottom: 1px solid #e5e7eb; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; }
+      .ss-plot-head h2 { margin: 0; font-size: 18px; font-weight: 700; }
+      .ss-meta { font-size: 12px; color: #4b5563; }
+      .ss-note { font-size: 12px; color: #92400e; background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px; padding: 6px 10px; margin: 10px 16px 0; }
+      .ss-plot { height: 520px; margin: 4px 8px 8px; }
+      .ss-empty { padding: 60px 20px; text-align: center; color: #6b7280; font-size: 14px; }
+      .ss-hint { font-size: 11px; color: #6b7280; padding: 0 16px 12px; }
+    </style>
+    <section id="view-scanned" class="mt-5 hidden" aria-labelledby="ss-title">
+      <div class="ss-wrap">
+        <div class="ss-card">
+          <div class="ss-head">
+            <h2 id="ss-title">Scanned Spectra</h2>
+            <p>471 archived spectra, digitized from the scanned plots. Search by TimTec ID.</p>
+          </div>
+          <div class="ss-tools">
+            <input id="ss-q" class="ss-search" type="search" placeholder="Search TimTec ID (e.g. ST50427375)" aria-label="Search by TimTec ID">
+            <div class="ss-filters" role="group" aria-label="Spectrum type">
+              <button type="button" class="ss-f on" data-ssf="all">All</button>
+              <button type="button" class="ss-f" data-ssf="NMR">1H NMR</button>
+              <button type="button" class="ss-f" data-ssf="LC-MS">LC-MS</button>
+              <span id="ss-count" class="ss-count"></span>
+            </div>
+          </div>
+          <div id="ss-list" class="ss-list" role="listbox" aria-label="Scanned spectra"></div>
+        </div>
+        <div class="ss-card">
+          <div class="ss-plot-head">
+            <h2 id="ss-ptitle" class="mono">Select a spectrum</h2>
+            <span id="ss-pmeta" class="ss-meta"></span>
+          </div>
+          <div class="ss-note">Digitized from scanned spectrum; for reference only.</div>
+          <div id="ss-plot" class="ss-plot"><div class="ss-empty">Pick a TimTec ID on the left to open its digitized trace.</div></div>
+          <div class="ss-hint">Drag to zoom, double-click to reset, shift-drag or use the toolbar to pan. Y axis is relative intensity (0–1).</div>
+        </div>
+      </div>
+    </section>
+
   </div>
 
 <script>
@@ -1551,4 +1616,91 @@ window.addEventListener('load', () => {
 });
 </script>
 
+<script>
+// ===== Scanned Spectra tab (digitized traces, lazy-loaded per file) =====
+(function () {
+  var SS = { index: null, filter: 'all', q: '', cur: null, plotly: null, loading: null };
+  function $(id) { return document.getElementById(id); }
+  function loadPlotly() {
+    if (window.Plotly) return Promise.resolve();
+    if (!SS.plotly) SS.plotly = new Promise(function (res, rej) {
+      var s = document.createElement('script'); s.src = 'vendor/plotly-basic.min.js'; s.onload = res; s.onerror = rej; document.head.appendChild(s);
+    });
+    return SS.plotly;
+  }
+  function show(on) {
+    $('view-scanned').classList.toggle('hidden', !on);
+    if (on) init();
+  }
+  document.querySelectorAll('.tab-btn').forEach(function (b) {
+    b.addEventListener('click', function () { show(b.getAttribute('data-view') === 'scanned'); });
+  });
+  function init() {
+    if (SS.loading) return SS.loading;
+    SS.loading = fetch('scanned/traces/index.json').then(function (r) { return r.json(); }).then(function (ix) { SS.index = ix; renderList(); });
+    return SS.loading;
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function matches(it) {
+    if (SS.filter === 'NMR' && it.type.indexOf('NMR') < 0) return false;
+    if (SS.filter === 'LC-MS' && it.type.indexOf('LC') !== 0) return false;
+    return !SS.q || it.id.toUpperCase().indexOf(SS.q) >= 0;
+  }
+  function renderList() {
+    var items = SS.index.filter(matches);
+    $('ss-count').textContent = items.length + ' of ' + SS.index.length;
+    var html = items.slice(0, 600).map(function (it) {
+      var lc = it.type.indexOf('LC') === 0;
+      return '<button type="button" role="option" class="ss-item' + (SS.cur === it.f ? ' on' : '') + '" data-ssfile="' + esc(it.f) + '">' +
+        '<span class="ss-id">' + esc(it.id) + '</span><span class="ss-badge' + (lc ? ' lc' : '') + '">' + esc(it.type) + '</span>' +
+        '<span class="ss-date">' + esc(it.received) + '</span></button>';
+    }).join('');
+    if (items.length > 600) html += '<div class="ss-empty">' + (items.length - 600) + ' more: refine the search.</div>';
+    if (!items.length) html = '<div class="ss-empty">No matching TimTec ID.</div>';
+    $('ss-list').innerHTML = html;
+  }
+  $('ss-q').addEventListener('input', function (e) { SS.q = e.target.value.trim().toUpperCase(); if (SS.index) renderList(); });
+  document.querySelectorAll('[data-ssf]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      SS.filter = b.getAttribute('data-ssf');
+      document.querySelectorAll('[data-ssf]').forEach(function (x) { x.classList.toggle('on', x === b); });
+      if (SS.index) renderList();
+    });
+  });
+  $('ss-list').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-ssfile]'); if (b) openTrace(b.getAttribute('data-ssfile'));
+  });
+  function openTrace(f) {
+    SS.cur = f;
+    document.querySelectorAll('.ss-item').forEach(function (x) { x.classList.toggle('on', x.getAttribute('data-ssfile') === f); });
+    Promise.all([fetch('scanned/traces/' + f).then(function (r) { return r.json(); }), loadPlotly()]).then(function (res) {
+      var d = res[0]; if (SS.cur !== f) return;
+      var x = new Array(d.n);
+      for (var i = 0; i < d.n; i++) x[i] = +(d.x0 + i * d.dx).toFixed(4);
+      var nmr = d.type.indexOf('NMR') >= 0;
+      $('ss-ptitle').textContent = d.id;
+      $('ss-pmeta').textContent = d.type + ' \u00b7 received ' + d.received;
+      var el = $('ss-plot'); el.innerHTML = '';
+      Plotly.newPlot(el, [{ x: x, y: d.y, type: 'scatter', mode: 'lines', line: { color: '#0f766e', width: 1.2 }, hovertemplate: '%{x:.3f} ' + d.x_unit + '<br>rel. %{y:.3f}<extra></extra>' }], {
+        margin: { l: 56, r: 16, t: 10, b: 48 },
+        xaxis: { title: { text: nmr ? 'Chemical shift (ppm)' : d.x_unit }, autorange: nmr ? 'reversed' : true, zeroline: false, gridcolor: '#f3f4f6', linecolor: '#9ca3af', ticks: 'outside' },
+        yaxis: { title: { text: 'Relative intensity' }, range: [-0.02, 1.05], zeroline: false, gridcolor: '#f3f4f6', linecolor: '#9ca3af', ticks: 'outside' },
+        font: { family: 'Inter, sans-serif', size: 12, color: '#111827' }, dragmode: 'zoom', plot_bgcolor: '#fff', paper_bgcolor: '#fff'
+      }, { responsive: true, displaylogo: false, scrollZoom: true, modeBarButtonsToRemove: ['select2d', 'lasso2d'] });
+    });
+  }
+  // Deep link: #scanned or #scanned=<TimTecID>_<NMR|LCMS>
+  function fromHash() {
+    var h = location.hash || '';
+    if (h.indexOf('#scanned') !== 0) return;
+    if (typeof setView === 'function') setView('scanned');
+    show(true);
+    var m = h.match(/^#scanned=([A-Za-z0-9_]+)/);
+    if (m) init().then(function () { var f = m[1] + '.json'; if (SS.index.some(function (it) { return it.f === f; })) openTrace(f); });
+  }
+  window.addEventListener('hashchange', fromHash);
+  window.addEventListener('load', function () { setTimeout(fromHash, 30); });
+})();
+
+</script>
 </body></html>
