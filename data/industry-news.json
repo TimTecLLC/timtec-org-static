@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T05:31:58Z",
+  "updated": "2026-12-17T12:47:21Z",
   "max_items": 40,
   "feeds": [
     {
@@ -63,6 +63,22 @@
   ],
   "items": [
     {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Retinas, robots and rainforests: experts explain a year of remarkable science",
+      "url": "https://www.nature.com/articles/d41586-026-03860-z",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-news",
+      "source": "Nature",
+      "title": "Science in 2027: the discoveries to watch for in the coming year",
+      "url": "https://www.nature.com/articles/d41586-026-03975-3",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": "AI advances, groundbreaking drugs and another solar eclipse are among the developments set to shape research in the year ahead."
+    },
+    {
       "feed_id": "nature-news",
       "source": "Nature",
       "title": "Gene-editing animal study retracted following death of child",
@@ -71,10 +87,66 @@
       "excerpt": "Authors of animal study failed to mention that they gave the therapy to a girl in China who died."
     },
     {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Polyols regulate colloidal electrolytes to enhance high temperature performance of aqueous zinc metal batteries",
+      "url": "https://www.nature.com/articles/s41467-026-79955-y",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Designing charge carrier and exciton dynamics for efficient organic long-persistent luminescence",
+      "url": "https://www.nature.com/articles/s41467-026-80034-5",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Facet-associated bidirectional lattice-oxygen redox at Cu/CeO2 interfaces",
+      "url": "https://www.nature.com/articles/s41467-026-80967-x",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
       "title": "TRF2 mediates force-resistant bridging of distal telomeric DNA repeats",
       "url": "https://www.nature.com/articles/s41467-026-81119-x",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Substitution-Based Analysis of Structural Novelty for Generative Models of Materials",
+      "url": "https://www.nature.com/articles/s41524-026-02417-y",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Construction of an efficient electrode with ionomer binding sites for stable water electrolysis",
+      "url": "https://www.nature.com/articles/s41565-026-02343-6",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Multimodal large language model enables protein function prediction",
+      "url": "https://www.nature.com/articles/s41594-026-01943-z",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Parahydrogen cools the nuclear spin chain [U- $$^{13}$$ C, $$^{15}$$ N]-butyronitrile at hypogeomagnetic fields",
+      "url": "https://www.nature.com/articles/s41598-026-83429-y",
       "published": "2026-12-17T00:00:00Z",
       "excerpt": ""
     },
@@ -89,8 +161,72 @@
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
+      "title": "A Ca2+-selective triazole-crown ether enhances CaI2-catalyzed CO2/epoxide cycloaddition at substoichiometric ligand loading",
+      "url": "https://www.nature.com/articles/s41598-026-84463-6",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Genome-guided computational profiling of selected antibiotics for repurposing against multiple resistance proteins in multidrug-resistant Stenotrophomonas maltophilia",
+      "url": "https://www.nature.com/articles/s41598-026-84475-2",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
       "title": "A combined computational and machine learning study of functionalized fullerenes for docking-score-based prioritization of cancer-related protein targets",
       "url": "https://www.nature.com/articles/s41598-026-84753-z",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Exploring the role of lactate in early embryogenesis and neurodevelopment",
+      "url": "https://www.nature.com/articles/s42003-026-11575-0",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Deep eutectic solvents in circular metallurgy",
+      "url": "https://www.nature.com/articles/s43586-026-00547-7",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Intelligent structure prediction and generative design toward the AlphaFold moment for metal–organic frameworks",
+      "url": "https://www.nature.com/articles/s43588-026-01093-8",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Transferable machine learning interatomic potential for Pd-catalyzed cross-coupling reactions",
+      "url": "https://www.nature.com/articles/s43588-026-01106-6",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Mechanoradical benzylation of polycyclic aromatic hydrocarbons",
+      "url": "https://www.nature.com/articles/s44160-026-01237-8",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Lignocellulosic biomass pretreatment needs a paradigm shift",
+      "url": "https://www.nature.com/articles/s44296-026-00136-5",
       "published": "2026-12-17T00:00:00Z",
       "excerpt": ""
     },
@@ -101,14 +237,6 @@
       "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
       "published": "2026-12-16T11:12:40Z",
       "excerpt": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could…"
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "How the oil crisis is reshaping the electric-vehicle transition",
-      "url": "https://www.nature.com/articles/d41586-026-04032-9",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
     },
     {
       "feed_id": "nature-news",
@@ -175,14 +303,6 @@
       "excerpt": "Our annual feast of games, songs and hearing about the people who helped shape science this year."
     },
     {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Author Correction: Mesoporous ruthenium titanium oxide solid solution with efficient three phase reaction interface for water electrolysis",
-      "url": "https://www.nature.com/articles/s41467-026-79626-y",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
       "title": "Mapping allosteric rewiring in related protein structures from collections of crystallographic multiconformer models",
@@ -195,14 +315,6 @@
       "source": "Nature (Chemistry)",
       "title": "Time-resolved spectroscopic observation of energy transfer from chlorophyll Soret to carotenoid S2 state in photosystem-I",
       "url": "https://www.nature.com/articles/s41467-026-79892-w",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Interlocked Ru–Si glass heterointerface enables ampere-level acidic nitrate-to-ammonia electroreduction with unity Faradaic efficiency",
-      "url": "https://www.nature.com/articles/s41467-026-80174-8",
       "published": "2026-12-16T00:00:00Z",
       "excerpt": ""
     },
@@ -225,14 +337,6 @@
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
-      "title": "Geometry-entropy-interaction coupling enables halide homogenization of bromide-rich wide-bandgap perovskites for high-performance tandem solar cells",
-      "url": "https://www.nature.com/articles/s41467-026-80470-3",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
       "title": "Synthesis of molecular 3-ravel and Solomon cage",
       "url": "https://www.nature.com/articles/s41467-026-80625-2",
       "published": "2026-12-16T00:00:00Z",
@@ -243,14 +347,6 @@
       "source": "Nature (Biochemistry)",
       "title": "Improved UsnRNP assembly compensates for Spinal Muscular Atrophy-causing SMNE134K loss-of-function",
       "url": "https://www.nature.com/articles/s41467-026-80755-7",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Alloy-engineered 2D untwisted moiré ferroelectrics",
-      "url": "https://www.nature.com/articles/s41467-026-80885-y",
       "published": "2026-12-16T00:00:00Z",
       "excerpt": ""
     },
@@ -271,14 +367,6 @@
       "excerpt": ""
     },
     {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Cryo-EM structures of apo-actin:CARP complexes reveal a C-terminal insertion mechanism for rapid nucleotide exchange",
-      "url": "https://www.nature.com/articles/s41467-026-81143-x",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
       "title": "A stepwise thiol dioxygenation mechanism in mercaptosuccinate dioxygenase revealed by combined experimental and computational studies",
@@ -291,94 +379,6 @@
       "source": "Nature (Chemistry)",
       "title": "Rapid hydrogen generation from undiluted hydrous hydrazine using PtNi-decorated rhenium catalysts for on-demand supply",
       "url": "https://www.nature.com/articles/s41467-026-81172-6",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Three compartment protein quality control surveillance for mitochondrial β-barrel membrane protein biogenesis",
-      "url": "https://www.nature.com/articles/s41467-026-81177-1",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Potential-induced in situ restructuring of high-entropy single atoms into multimetallic clusters boosts nitrate reduction",
-      "url": "https://www.nature.com/articles/s41467-026-81192-2",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Cascaded machine learning framework enables one-dimensional prediction of battery lifetime",
-      "url": "https://www.nature.com/articles/s41467-026-81194-0",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Green tea polyphenol EGCG alleviates intestinal infection by inhibiting glucuronidase mediated glucuronic acid metabolism",
-      "url": "https://www.nature.com/articles/s41538-026-01291-8",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Physicochemical and flavoromics profiles of different hot-boned beef cuts for Cantonese-style hotpot",
-      "url": "https://www.nature.com/articles/s41538-026-01307-3",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Neuroprotection by cinnamon extends beyond its volatile constituents",
-      "url": "https://www.nature.com/articles/s41538-026-01364-8",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Tailoring texture in a mycelium yogurt alternative using oat bran fractions",
-      "url": "https://www.nature.com/articles/s41538-026-01365-7",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Sensitive radio observations detect aromatic chemistry in an accreting prestellar core",
-      "url": "https://www.nature.com/articles/s41550-026-03022-1",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Scalable enantioselective oxidation of aliphatic N-heterocycles via catalytic hydride abstraction",
-      "url": "https://www.nature.com/articles/s41557-026-02296-2",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Desymmetrization of N-heterocycles enabled by N-oxoammoniums",
-      "url": "https://www.nature.com/articles/s41557-026-02305-4",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Access to alkylthianthrenium salts for challenging O-, N- and C-alkylation",
-      "url": "https://www.nature.com/articles/s41557-026-02323-2",
       "published": "2026-12-16T00:00:00Z",
       "excerpt": ""
     }
