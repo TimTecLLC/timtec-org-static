@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T20:57:38Z",
+  "updated": "2026-12-17T05:31:58Z",
   "max_items": 40,
   "feeds": [
     {
@@ -62,6 +62,38 @@
     }
   ],
   "items": [
+    {
+      "feed_id": "nature-news",
+      "source": "Nature",
+      "title": "Gene-editing animal study retracted following death of child",
+      "url": "https://www.nature.com/articles/d41586-026-04134-4",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": "Authors of animal study failed to mention that they gave the therapy to a girl in China who died."
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "TRF2 mediates force-resistant bridging of distal telomeric DNA repeats",
+      "url": "https://www.nature.com/articles/s41467-026-81119-x",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "EG-FETs equipped with selected aptamers as specificity determinants for sensitive quantification of the WHO priority pathogenic yeast Cryptococcus neoformans",
+      "url": "https://www.nature.com/articles/s41598-026-83808-5",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "A combined computational and machine learning study of functionalized fullerenes for docking-score-based prioritization of cancer-related protein targets",
+      "url": "https://www.nature.com/articles/s41598-026-84753-z",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
     {
       "feed_id": "sciencedaily-pharmacology",
       "source": "ScienceDaily",
@@ -233,16 +265,16 @@
     {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
-      "title": "DNA-induced conformational changes in SPRTN relieve its auto-inhibitory effect on protease activity",
-      "url": "https://www.nature.com/articles/s41467-026-81127-x",
+      "title": "Switching P450 C–C cleavage modes enables a simplified pathway for steroid hormone biosynthesis",
+      "url": "https://www.nature.com/articles/s41467-026-81137-9",
       "published": "2026-12-16T00:00:00Z",
       "excerpt": ""
     },
     {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
-      "title": "Switching P450 C–C cleavage modes enables a simplified pathway for steroid hormone biosynthesis",
-      "url": "https://www.nature.com/articles/s41467-026-81137-9",
+      "title": "Cryo-EM structures of apo-actin:CARP complexes reveal a C-terminal insertion mechanism for rapid nucleotide exchange",
+      "url": "https://www.nature.com/articles/s41467-026-81143-x",
       "published": "2026-12-16T00:00:00Z",
       "excerpt": ""
     },
@@ -349,38 +381,6 @@
       "url": "https://www.nature.com/articles/s41557-026-02323-2",
       "published": "2026-12-16T00:00:00Z",
       "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Reversible lignin stabilization during aqueous alkaline pulping",
-      "url": "https://www.nature.com/articles/s41586-026-11372-z",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Autoantibody-bound extracellular MDA5 filaments on LINE RNA drive autoimmunity",
-      "url": "https://www.nature.com/articles/s41586-026-11405-7",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Mechanism of WAPL-driven cohesin release and regulation by cellular ligands",
-      "url": "https://www.nature.com/articles/s41586-026-11416-4",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemical-biology",
-      "source": "Nature Chemical Biology",
-      "title": "Twisting covalent protein modifications into neoantigen prodrugs",
-      "url": "https://www.nature.com/articles/s41589-026-02414-8",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": "Nature Chemical Biology, Published online: 16 December 2026; doi:10.1038/s41589-026-02414-8 Cysteine reactive probes generate proteome-wide protein modifications that can produce neoantigens. The…"
     }
   ]
 }
