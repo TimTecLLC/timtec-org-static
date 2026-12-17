@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:47:21Z",
+  "updated": "2026-12-17T21:57:20Z",
   "max_items": 40,
   "feeds": [
     {
@@ -63,6 +63,14 @@
   ],
   "items": [
     {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
+      "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215075914.htm",
+      "published": "2026-12-17T12:58:10Z",
+      "excerpt": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough…"
+    },
+    {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
       "title": "Retinas, robots and rainforests: experts explain a year of remarkable science",
@@ -79,12 +87,52 @@
       "excerpt": "AI advances, groundbreaking drugs and another solar eclipse are among the developments set to shape research in the year ahead."
     },
     {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "No oxygen? No problem! Simplifying the synthesis of anaerobic proteins",
+      "url": "https://www.nature.com/articles/d41586-026-04022-x",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-news",
+      "source": "Nature",
+      "title": "Scientists vow to protect academic freedom after far-right win in Germany",
+      "url": "https://www.nature.com/articles/d41586-026-04053-4",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": "Researchers warn that the Alternative for Germany party’s plans for universities and research could threaten academic freedom, although it remains unclear which policies will be implemented."
+    },
+    {
+      "feed_id": "nature-news",
+      "source": "Nature",
+      "title": "AI flags hundreds of papers with data seemingly created by random number generators",
+      "url": "https://www.nature.com/articles/d41586-026-04116-6",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": "Large-scale, AI-powered searches have raised concerns about both the integrity of research and the investigations themselves."
+    },
+    {
       "feed_id": "nature-news",
       "source": "Nature",
       "title": "Gene-editing animal study retracted following death of child",
       "url": "https://www.nature.com/articles/d41586-026-04134-4",
       "published": "2026-12-17T00:00:00Z",
-      "excerpt": "Authors of animal study failed to mention that they gave the therapy to a girl in China who died."
+      "excerpt": "The researchers failed to mention that they had given the therapy to a girl in China, who subsequently died."
+    },
+    {
+      "feed_id": "nature-news",
+      "source": "Nature",
+      "title": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
+      "url": "https://www.nature.com/articles/d41586-026-04156-y",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": "Conjectures are AI-generated insights supported by computational evidence but not yet confirmed experimentally."
+    },
+    {
+      "feed_id": "nature-news",
+      "source": "Nature",
+      "title": "This Moon rock could be long-sought piece of lunar mantle",
+      "url": "https://www.nature.com/articles/d41586-026-04158-w",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": "The rock, observed by a Japanese lander, could help scientists to determine how the Moon formed."
     },
     {
       "feed_id": "nature-chemistry",
@@ -99,6 +147,38 @@
       "source": "Nature (Chemistry)",
       "title": "Designing charge carrier and exciton dynamics for efficient organic long-persistent luminescence",
       "url": "https://www.nature.com/articles/s41467-026-80034-5",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "The structure-function of Best4 and its regulation by glutamate dehydrogenase",
+      "url": "https://www.nature.com/articles/s41467-026-80324-y",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Structural basis for glutaminase-enabled function of Best3 as a Ca2+-activated anion channel",
+      "url": "https://www.nature.com/articles/s41467-026-80352-8",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Author Correction: Regulating adsorption selectivity by charge-polarized Auδ−-Cuδ+ site for stable glucose electrooxidation",
+      "url": "https://www.nature.com/articles/s41467-026-80455-2",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "In situ manganese deposition-mediated interfacial reconstruction promotes electrochemical chlorine oxidation for water purification",
+      "url": "https://www.nature.com/articles/s41467-026-80481-0",
       "published": "2026-12-17T00:00:00Z",
       "excerpt": ""
     },
@@ -121,8 +201,24 @@
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
+      "title": "Polaron transport in TiO2 from machine learning molecular dynamics",
+      "url": "https://www.nature.com/articles/s41524-026-02415-0",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
       "title": "Substitution-Based Analysis of Structural Novelty for Generative Models of Materials",
       "url": "https://www.nature.com/articles/s41524-026-02417-y",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "A sustainable extraction strategy for recovering bioactive phenolics with in vitro potential antidiabetic activity from mango leaves agro-industrial waste",
+      "url": "https://www.nature.com/articles/s41538-026-01366-6",
       "published": "2026-12-17T00:00:00Z",
       "excerpt": ""
     },
@@ -131,6 +227,22 @@
       "source": "Nature (Chemistry)",
       "title": "Construction of an efficient electrode with ionomer binding sites for stable water electrolysis",
       "url": "https://www.nature.com/articles/s41565-026-02343-6",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Fluorophore–drug conjugates as mechanistic tools for advanced therapeutics",
+      "url": "https://www.nature.com/articles/s41570-026-00899-4",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Descriptor-guided coordination engineering for perovskite–CIGS tandems",
+      "url": "https://www.nature.com/articles/s41586-026-11536-x",
       "published": "2026-12-17T00:00:00Z",
       "excerpt": ""
     },
@@ -145,8 +257,40 @@
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
+      "title": "First application of self-deconvolution assisted spectrophotometry for simultaneous determination of amlodipine, hydrochlorothiazide, and olmesartan, with greenness assessment.",
+      "url": "https://www.nature.com/articles/s41598-026-76897-9",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Green and ultra-sensitive synchronous spectrofluorimetric determination of curcumin and carvedilol in spiked human plasma",
+      "url": "https://www.nature.com/articles/s41598-026-76929-4",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Optimization of bloodstain removal from cotton using a protease–lipase formulation from Yarrowia lipolytica",
+      "url": "https://www.nature.com/articles/s41598-026-80745-1",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
       "title": "Parahydrogen cools the nuclear spin chain [U- $$^{13}$$ C, $$^{15}$$ N]-butyronitrile at hypogeomagnetic fields",
       "url": "https://www.nature.com/articles/s41598-026-83429-y",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "A turn-on fluorescent probe for Fe3+ detection with applications in marine steel corrosion analysis and smartphone-assisted colorimetry",
+      "url": "https://www.nature.com/articles/s41598-026-83587-z",
       "published": "2026-12-17T00:00:00Z",
       "excerpt": ""
     },
@@ -177,8 +321,32 @@
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
+      "title": "Immobilization of manganese porphyrin onto chitosan: an efficient and recyclable biomimetic heterogeneous catalyst for aerobic epoxidation",
+      "url": "https://www.nature.com/articles/s41598-026-84627-4",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
       "title": "A combined computational and machine learning study of functionalized fullerenes for docking-score-based prioritization of cancer-related protein targets",
       "url": "https://www.nature.com/articles/s41598-026-84753-z",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Standardizing in vitro amyloid-β1–42 toxicity assessment: the impact of peptide aggregation, neuronal differentiation and viability readout",
+      "url": "https://www.nature.com/articles/s41598-026-84803-6",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Publisher Correction: Multicopper oxidase-mediated single-carbon insertion for skeletal editing of aromatic sulfonamides",
+      "url": "https://www.nature.com/articles/s41929-026-01666-w",
       "published": "2026-12-17T00:00:00Z",
       "excerpt": ""
     },
@@ -212,174 +380,6 @@
       "title": "Transferable machine learning interatomic potential for Pd-catalyzed cross-coupling reactions",
       "url": "https://www.nature.com/articles/s43588-026-01106-6",
       "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Mechanoradical benzylation of polycyclic aromatic hydrocarbons",
-      "url": "https://www.nature.com/articles/s44160-026-01237-8",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Lignocellulosic biomass pretreatment needs a paradigm shift",
-      "url": "https://www.nature.com/articles/s44296-026-00136-5",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "sciencedaily-pharmacology",
-      "source": "ScienceDaily",
-      "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
-      "published": "2026-12-16T11:12:40Z",
-      "excerpt": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could…"
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "The UN is in turmoil — here’s how that could harm science",
-      "url": "https://www.nature.com/articles/d41586-026-04035-6",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": "As the United Nations struggles to choose its next leader, researchers fear for the future of global scientific collaboration."
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Why we need a science of selection",
-      "url": "https://www.nature.com/articles/d41586-026-04043-6",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "Old blood stem cells act young again after a course of a natural peptide",
-      "url": "https://www.nature.com/articles/d41586-026-04074-z",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": "A molecule made by pain-sensing nerves restores youthful function in aged blood stem cells."
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "Superconductors achieve temperature milestone after decades",
-      "url": "https://www.nature.com/articles/d41586-026-04102-y",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": "Three groups report a material that carries resistance-free electrical currents around water’s freezing point — but only under extreme pressures."
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "Potent antibiotic that targets tuberculosis-causing bacteria found in farmer’s field",
-      "url": "https://www.nature.com/articles/d41586-026-04104-w",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": "The oddly shaped antimicrobial jams the protein-building machinery of deadly mycobacteria."
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "3D printing goes metal: the advance that could show up in your next smartphone or watch",
-      "url": "https://www.nature.com/articles/d41586-026-04111-x",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": "Research shows how it is now possible to manipulate the shape, size and atomic structure of metal objects at the microscopic level."
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "Europe embarks on human spaceflight programme in ‘historic’ move",
-      "url": "https://www.nature.com/articles/d41586-026-04137-1",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": "Europe depends heavily on NASA to fly astronauts to space — now it has decided to end reliance on partners."
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "The Nature Podcast festive spectacular 2026",
-      "url": "https://www.nature.com/articles/d41586-026-04138-0",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": "Our annual feast of games, songs and hearing about the people who helped shape science this year."
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Mapping allosteric rewiring in related protein structures from collections of crystallographic multiconformer models",
-      "url": "https://www.nature.com/articles/s41467-026-79790-1",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Time-resolved spectroscopic observation of energy transfer from chlorophyll Soret to carotenoid S2 state in photosystem-I",
-      "url": "https://www.nature.com/articles/s41467-026-79892-w",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Homologous recombination proteins RAD51 and RAD54 promote DNA-RNA hybrid formation",
-      "url": "https://www.nature.com/articles/s41467-026-80224-1",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "The GTPase-activating protein Gyp6 binds Retromer and inactivates Rab7/Ypt7 to coordinate the formation of endosomal carriers",
-      "url": "https://www.nature.com/articles/s41467-026-80408-9",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Synthesis of molecular 3-ravel and Solomon cage",
-      "url": "https://www.nature.com/articles/s41467-026-80625-2",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Improved UsnRNP assembly compensates for Spinal Muscular Atrophy-causing SMNE134K loss-of-function",
-      "url": "https://www.nature.com/articles/s41467-026-80755-7",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Convergent evolution of a metal-mediated membrane tension sensor",
-      "url": "https://www.nature.com/articles/s41467-026-81120-4",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Switching P450 C–C cleavage modes enables a simplified pathway for steroid hormone biosynthesis",
-      "url": "https://www.nature.com/articles/s41467-026-81137-9",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "A stepwise thiol dioxygenation mechanism in mercaptosuccinate dioxygenase revealed by combined experimental and computational studies",
-      "url": "https://www.nature.com/articles/s41467-026-81145-9",
-      "published": "2026-12-16T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Rapid hydrogen generation from undiluted hydrous hydrazine using PtNi-decorated rhenium catalysts for on-demand supply",
-      "url": "https://www.nature.com/articles/s41467-026-81172-6",
-      "published": "2026-12-16T00:00:00Z",
       "excerpt": ""
     }
   ]
