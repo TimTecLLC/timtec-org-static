@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:57:20Z",
+  "updated": "2026-12-18T04:56:59Z",
   "max_items": 40,
   "feeds": [
     {
@@ -62,6 +62,38 @@
     }
   ],
   "items": [
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Photoredox-catalyzed 18F/19F-arene deoxyfluorination via traceless nucleofuges",
+      "url": "https://www.nature.com/articles/s41467-026-80611-8",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Method of selective purification of refolded interferon in the liquid phase using polycationic flocculating agents",
+      "url": "https://www.nature.com/articles/s41598-026-84691-w",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Nano-propolis modulates aflatoxin B₁-associated cell death phenotypes and transcriptional responses of p53, caspase-3/9, NF-κB, miR-155, and TLR4 in A549 cells",
+      "url": "https://www.nature.com/articles/s41598-026-84759-7",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "The lectin-like protein HvAb1 is a key component in the underwater adhesion of Hydra",
+      "url": "https://www.nature.com/articles/s41598-026-84761-z",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
     {
       "feed_id": "sciencedaily-pharmacology",
       "source": "ScienceDaily",
@@ -151,6 +183,14 @@
       "excerpt": ""
     },
     {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Trap-stabilized SnO2/MXene heterostructure for low-cost, durable and industrial-scale formate electrosynthesis",
+      "url": "https://www.nature.com/articles/s41467-026-80106-6",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
       "title": "The structure-function of Best4 and its regulation by glutamate dehydrogenase",
@@ -175,6 +215,14 @@
       "excerpt": ""
     },
     {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "CHIP regulates Hsp70 and Hsp90 chaperone activity to promote conformation-selective client ubiquitylation",
+      "url": "https://www.nature.com/articles/s41467-026-80477-w",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
       "title": "In situ manganese deposition-mediated interfacial reconstruction promotes electrochemical chlorine oxidation for water purification",
@@ -195,6 +243,14 @@
       "source": "Nature (Biochemistry)",
       "title": "TRF2 mediates force-resistant bridging of distal telomeric DNA repeats",
       "url": "https://www.nature.com/articles/s41467-026-81119-x",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Decoupling ionic transfer kinetics via undercoordinated constraints for energy-efficient and high-quality zinc electrowinning",
+      "url": "https://www.nature.com/articles/s41467-026-81124-0",
       "published": "2026-12-17T00:00:00Z",
       "excerpt": ""
     },
@@ -281,6 +337,14 @@
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
+      "title": "Impact of surface modification through GITT and secondary phase on LiCrO2 synthesized via reactive flash: uncovering its capacity response",
+      "url": "https://www.nature.com/articles/s41598-026-82400-1",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
       "title": "Parahydrogen cools the nuclear spin chain [U- $$^{13}$$ C, $$^{15}$$ N]-butyronitrile at hypogeomagnetic fields",
       "url": "https://www.nature.com/articles/s41598-026-83429-y",
       "published": "2026-12-17T00:00:00Z",
@@ -315,70 +379,6 @@
       "source": "Nature (Biochemistry)",
       "title": "Genome-guided computational profiling of selected antibiotics for repurposing against multiple resistance proteins in multidrug-resistant Stenotrophomonas maltophilia",
       "url": "https://www.nature.com/articles/s41598-026-84475-2",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Immobilization of manganese porphyrin onto chitosan: an efficient and recyclable biomimetic heterogeneous catalyst for aerobic epoxidation",
-      "url": "https://www.nature.com/articles/s41598-026-84627-4",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "A combined computational and machine learning study of functionalized fullerenes for docking-score-based prioritization of cancer-related protein targets",
-      "url": "https://www.nature.com/articles/s41598-026-84753-z",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Standardizing in vitro amyloid-β1–42 toxicity assessment: the impact of peptide aggregation, neuronal differentiation and viability readout",
-      "url": "https://www.nature.com/articles/s41598-026-84803-6",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Publisher Correction: Multicopper oxidase-mediated single-carbon insertion for skeletal editing of aromatic sulfonamides",
-      "url": "https://www.nature.com/articles/s41929-026-01666-w",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Exploring the role of lactate in early embryogenesis and neurodevelopment",
-      "url": "https://www.nature.com/articles/s42003-026-11575-0",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Deep eutectic solvents in circular metallurgy",
-      "url": "https://www.nature.com/articles/s43586-026-00547-7",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Intelligent structure prediction and generative design toward the AlphaFold moment for metal–organic frameworks",
-      "url": "https://www.nature.com/articles/s43588-026-01093-8",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Transferable machine learning interatomic potential for Pd-catalyzed cross-coupling reactions",
-      "url": "https://www.nature.com/articles/s43588-026-01106-6",
       "published": "2026-12-17T00:00:00Z",
       "excerpt": ""
     }
