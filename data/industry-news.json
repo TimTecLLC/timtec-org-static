@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T04:56:59Z",
+  "updated": "2026-12-18T12:25:58Z",
   "max_items": 40,
   "feeds": [
     {
@@ -63,10 +63,154 @@
   ],
   "items": [
     {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "3D genome remodeling during in vitro human hematopoietic development is linked to disease trait genetics",
+      "url": "https://www.nature.com/articles/s41467-026-80088-5",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Structural basis for catalysis across the human N4BP2 polynucleotide kinase family",
+      "url": "https://www.nature.com/articles/s41467-026-80278-1",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
       "title": "Photoredox-catalyzed 18F/19F-arene deoxyfluorination via traceless nucleofuges",
       "url": "https://www.nature.com/articles/s41467-026-80611-8",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Polytetrafluoroethylene-inspired intrinsically moisture-resistant semiconductor for gas sensing",
+      "url": "https://www.nature.com/articles/s41467-026-80656-9",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "High-rate single-crystal Ni-rich positive electrodes via uniform lithium distribution for lithium-ion batteries",
+      "url": "https://www.nature.com/articles/s41467-026-80682-7",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Discovery of hALPL agonists for osteogenesis from a selenium-containing DNA-encoded natural product library with validation in male mice",
+      "url": "https://www.nature.com/articles/s41467-026-81212-1",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Time-ordered impact stiffening and energy dissipation enable superior impact-resistant elastomers",
+      "url": "https://www.nature.com/articles/s41467-026-81231-y",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Processing-sensitive antioxidant-associated metabolites reveal compositional divergence between virgin and refined camellia oils",
+      "url": "https://www.nature.com/articles/s41538-026-01281-w",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemical-biology",
+      "source": "Nature Chemical Biology",
+      "title": "Design of dual-function antibiotics using deep learning",
+      "url": "https://www.nature.com/articles/s41589-026-02400-0",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": "Nature Chemical Biology, Published online: 18 December 2026; doi:10.1038/s41589-026-02400-0 There is a need for antibiotics that can reach sufficient concentrations within host cells to eliminate…"
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Serum metabolite ratios identify candidate metabolic signatures associated with pancreatic cancer",
+      "url": "https://www.nature.com/articles/s41598-026-71612-0",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Modulating charge recombination in multifunctional ZnO-CoWO4-g-C3N4 heterostructures for dye degradation and hydrogen production",
+      "url": "https://www.nature.com/articles/s41598-026-81134-4",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "A first-principles investigation of metal-organic frameworks functionalized with novel D-π-A organic photosensitizers",
+      "url": "https://www.nature.com/articles/s41598-026-82184-4",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Profiling intracellular RNA-protein interactions by proximity biotinylation with PUFFER-FISH",
+      "url": "https://www.nature.com/articles/s41598-026-82676-3",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Comparative phytochemical characterization, biological activities and ex vivo skin permeation of Lathyrus latifolius extracts from parent plants and in vitro shoot cultures",
+      "url": "https://www.nature.com/articles/s41598-026-83560-w",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Quantitative depth profiling of oxygen in UV-degraded polystyrene by means of laser-induced breakdown spectroscopy",
+      "url": "https://www.nature.com/articles/s41598-026-84053-6",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Electrochemical cooperative adsorption of cadmium from wastewater by TiO₂/Fe₃O₄@C composite electrode and its selectivity",
+      "url": "https://www.nature.com/articles/s41598-026-84469-0",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Calcium bioaccessibility and Caco-2 transport diverge across calcium phosphate materials with distinct phase compositions and physicochemical properties",
+      "url": "https://www.nature.com/articles/s41598-026-84474-3",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Adenosine deamination by HPAMPD reveals structural constraints on adenosine accessibility in RNA",
+      "url": "https://www.nature.com/articles/s41598-026-84615-8",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Proteomic analysis reveals cold-tolerance mechanisms of Litopenaeus vannamei involved in cold stress",
+      "url": "https://www.nature.com/articles/s41598-026-84621-w",
       "published": "2026-12-18T00:00:00Z",
       "excerpt": ""
     },
@@ -95,6 +239,46 @@
       "excerpt": ""
     },
     {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "The pattern of mixed halogenation on benzotriazole affects ligand selectivity between the two catalytic subunits of human protein kinase CK2",
+      "url": "https://www.nature.com/articles/s41598-026-84920-2",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Molecular-feature-refined machine-learning classification of organosulfates and nitrooxy-organosulfates: revealing chemical fingerprints and sources in industrial atmospheres",
+      "url": "https://www.nature.com/articles/s41612-026-01683-3",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Microbiome-derived succinate promotes GLP-1 secretion from colonic enteroendocrine cells through SUCNR1",
+      "url": "https://www.nature.com/articles/s42255-026-01666-x",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Coexisting affinity-sensing regimes during biolayer-enabled single-molecule detection via surface plasmon resonance",
+      "url": "https://www.nature.com/articles/s43246-026-01461-x",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Welcome to the machine, a new era in enhanced sampling of rare events",
+      "url": "https://www.nature.com/articles/s43588-026-01098-3",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "sciencedaily-pharmacology",
       "source": "ScienceDaily",
       "title": "Vitamin B3 offers unexpected hope for children with a deadly genetic disease",
@@ -103,8 +287,8 @@
       "excerpt": "Researchers have discovered that high-dose vitamin B3 may help children with a devastating genetic disorder survive potentially deadly complications triggered by common illnesses. The breakthrough…"
     },
     {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
       "title": "Retinas, robots and rainforests: experts explain a year of remarkable science",
       "url": "https://www.nature.com/articles/d41586-026-03860-z",
       "published": "2026-12-17T00:00:00Z",
@@ -167,6 +351,14 @@
       "excerpt": "The rock, observed by a Japanese lander, could help scientists to determine how the Moon formed."
     },
     {
+      "feed_id": "nature-news",
+      "source": "Nature",
+      "title": "Daily briefing: The ‘unicorn’ antibiotic in a 20-year-old soil sample",
+      "url": "https://www.nature.com/articles/d41586-026-04168-8",
+      "published": "2026-12-17T00:00:00Z",
+      "excerpt": "An oddly shaped molecule targets the bacterium that causes tuberculosis. Plus, a milestone in superconductivity and the morality of creating ‘digital hells’."
+    },
+    {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
       "title": "Polyols regulate colloidal electrolytes to enhance high temperature performance of aqueous zinc metal batteries",
@@ -183,202 +375,10 @@
       "excerpt": ""
     },
     {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Trap-stabilized SnO2/MXene heterostructure for low-cost, durable and industrial-scale formate electrosynthesis",
-      "url": "https://www.nature.com/articles/s41467-026-80106-6",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
       "title": "The structure-function of Best4 and its regulation by glutamate dehydrogenase",
       "url": "https://www.nature.com/articles/s41467-026-80324-y",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Structural basis for glutaminase-enabled function of Best3 as a Ca2+-activated anion channel",
-      "url": "https://www.nature.com/articles/s41467-026-80352-8",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Author Correction: Regulating adsorption selectivity by charge-polarized Auδ−-Cuδ+ site for stable glucose electrooxidation",
-      "url": "https://www.nature.com/articles/s41467-026-80455-2",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "CHIP regulates Hsp70 and Hsp90 chaperone activity to promote conformation-selective client ubiquitylation",
-      "url": "https://www.nature.com/articles/s41467-026-80477-w",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "In situ manganese deposition-mediated interfacial reconstruction promotes electrochemical chlorine oxidation for water purification",
-      "url": "https://www.nature.com/articles/s41467-026-80481-0",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Facet-associated bidirectional lattice-oxygen redox at Cu/CeO2 interfaces",
-      "url": "https://www.nature.com/articles/s41467-026-80967-x",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "TRF2 mediates force-resistant bridging of distal telomeric DNA repeats",
-      "url": "https://www.nature.com/articles/s41467-026-81119-x",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Decoupling ionic transfer kinetics via undercoordinated constraints for energy-efficient and high-quality zinc electrowinning",
-      "url": "https://www.nature.com/articles/s41467-026-81124-0",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Polaron transport in TiO2 from machine learning molecular dynamics",
-      "url": "https://www.nature.com/articles/s41524-026-02415-0",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Substitution-Based Analysis of Structural Novelty for Generative Models of Materials",
-      "url": "https://www.nature.com/articles/s41524-026-02417-y",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "A sustainable extraction strategy for recovering bioactive phenolics with in vitro potential antidiabetic activity from mango leaves agro-industrial waste",
-      "url": "https://www.nature.com/articles/s41538-026-01366-6",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Construction of an efficient electrode with ionomer binding sites for stable water electrolysis",
-      "url": "https://www.nature.com/articles/s41565-026-02343-6",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Fluorophore–drug conjugates as mechanistic tools for advanced therapeutics",
-      "url": "https://www.nature.com/articles/s41570-026-00899-4",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Descriptor-guided coordination engineering for perovskite–CIGS tandems",
-      "url": "https://www.nature.com/articles/s41586-026-11536-x",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Multimodal large language model enables protein function prediction",
-      "url": "https://www.nature.com/articles/s41594-026-01943-z",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "First application of self-deconvolution assisted spectrophotometry for simultaneous determination of amlodipine, hydrochlorothiazide, and olmesartan, with greenness assessment.",
-      "url": "https://www.nature.com/articles/s41598-026-76897-9",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Green and ultra-sensitive synchronous spectrofluorimetric determination of curcumin and carvedilol in spiked human plasma",
-      "url": "https://www.nature.com/articles/s41598-026-76929-4",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Optimization of bloodstain removal from cotton using a protease–lipase formulation from Yarrowia lipolytica",
-      "url": "https://www.nature.com/articles/s41598-026-80745-1",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Impact of surface modification through GITT and secondary phase on LiCrO2 synthesized via reactive flash: uncovering its capacity response",
-      "url": "https://www.nature.com/articles/s41598-026-82400-1",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Parahydrogen cools the nuclear spin chain [U- $$^{13}$$ C, $$^{15}$$ N]-butyronitrile at hypogeomagnetic fields",
-      "url": "https://www.nature.com/articles/s41598-026-83429-y",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "A turn-on fluorescent probe for Fe3+ detection with applications in marine steel corrosion analysis and smartphone-assisted colorimetry",
-      "url": "https://www.nature.com/articles/s41598-026-83587-z",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "EG-FETs equipped with selected aptamers as specificity determinants for sensitive quantification of the WHO priority pathogenic yeast Cryptococcus neoformans",
-      "url": "https://www.nature.com/articles/s41598-026-83808-5",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "A Ca2+-selective triazole-crown ether enhances CaI2-catalyzed CO2/epoxide cycloaddition at substoichiometric ligand loading",
-      "url": "https://www.nature.com/articles/s41598-026-84463-6",
-      "published": "2026-12-17T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Genome-guided computational profiling of selected antibiotics for repurposing against multiple resistance proteins in multidrug-resistant Stenotrophomonas maltophilia",
-      "url": "https://www.nature.com/articles/s41598-026-84475-2",
       "published": "2026-12-17T00:00:00Z",
       "excerpt": ""
     }
