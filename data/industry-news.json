@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:49:15Z",
+  "updated": "2026-12-19T04:50:00Z",
   "max_items": 40,
   "feeds": [
     {
@@ -63,6 +63,22 @@
   ],
   "items": [
     {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination",
+      "url": "https://www.nature.com/articles/s41467-026-80998-4",
+      "published": "2026-12-19T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Proteomic analysis of otolith matrix complexity",
+      "url": "https://www.nature.com/articles/s41598-026-85005-w",
+      "published": "2026-12-19T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-news",
       "source": "Nature",
       "title": "European research funding under threat as ‘runner up’ schemes face budget cuts",
@@ -89,10 +105,26 @@
     {
       "feed_id": "nature-news",
       "source": "Nature",
+      "title": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
+      "url": "https://www.nature.com/articles/d41586-026-04162-0",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": "Stone tools indicate that a population lived in Arabia for a time — researchers are debating if they migrated from Africa."
+    },
+    {
+      "feed_id": "nature-news",
+      "source": "Nature",
       "title": "Briefing Chat: What's in store for AI in 2027?",
       "url": "https://www.nature.com/articles/d41586-026-04172-y",
       "published": "2026-12-18T00:00:00Z",
       "excerpt": "We hear what scientists at the NeurIPS AI conference think the next year holds."
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Machine learning the two-electron reduced density matrix in molecules and condensed phases",
+      "url": "https://www.nature.com/articles/s41467-026-79833-7",
+      "published": "2026-12-18T00:00:00Z",
+      "excerpt": ""
     },
     {
       "feed_id": "nature-biochemistry",
@@ -177,16 +209,16 @@
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
-      "title": "Discovery of hALPL agonists for osteogenesis from a selenium-containing DNA-encoded natural product library with validation in male mice",
-      "url": "https://www.nature.com/articles/s41467-026-81212-1",
+      "title": "Periodic zigzag Cu-O-Pd connectivity in CuPdO2 steers reactive hydrogen for selective acetonitrile hydrogenation",
+      "url": "https://www.nature.com/articles/s41467-026-81197-x",
       "published": "2026-12-18T00:00:00Z",
       "excerpt": ""
     },
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
-      "title": "Time-ordered impact stiffening and energy dissipation enable superior impact-resistant elastomers",
-      "url": "https://www.nature.com/articles/s41467-026-81231-y",
+      "title": "Discovery of hALPL agonists for osteogenesis from a selenium-containing DNA-encoded natural product library with validation in male mice",
+      "url": "https://www.nature.com/articles/s41467-026-81212-1",
       "published": "2026-12-18T00:00:00Z",
       "excerpt": ""
     },
@@ -303,8 +335,8 @@
       "excerpt": ""
     },
     {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
       "title": "Calcium bioaccessibility and Caco-2 transport diverge across calcium phosphate materials with distinct phase compositions and physicochemical properties",
       "url": "https://www.nature.com/articles/s41598-026-84474-3",
       "published": "2026-12-18T00:00:00Z",
@@ -347,38 +379,6 @@
       "source": "Nature (Biochemistry)",
       "title": "Functionalized magnetic bentonite nanocomposite as a support for diaphorase immobilization in biocatalytic applications",
       "url": "https://www.nature.com/articles/s41598-026-84675-w",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Method of selective purification of refolded interferon in the liquid phase using polycationic flocculating agents",
-      "url": "https://www.nature.com/articles/s41598-026-84691-w",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Nano-propolis modulates aflatoxin B₁-associated cell death phenotypes and transcriptional responses of p53, caspase-3/9, NF-κB, miR-155, and TLR4 in A549 cells",
-      "url": "https://www.nature.com/articles/s41598-026-84759-7",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "The lectin-like protein HvAb1 is a key component in the underwater adhesion of Hydra",
-      "url": "https://www.nature.com/articles/s41598-026-84761-z",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Nutritional composition, phenolic profile, antioxidant capacity, and antibacterial activity of Moringa oleifera seeds from contrasting Algerian origins",
-      "url": "https://www.nature.com/articles/s41598-026-84807-2",
       "published": "2026-12-18T00:00:00Z",
       "excerpt": ""
     }
