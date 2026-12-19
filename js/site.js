@@ -75,6 +75,152 @@
     });
   }
 
+  /* ---- Mobile menu & tool-button enhancements (shared by every page) ---- */
+  var MOBILE_NAV_MQ = "(max-width: 799px)";
+
+  function isMobileNav() {
+    return window.matchMedia && window.matchMedia(MOBILE_NAV_MQ).matches;
+  }
+
+  function svgIcon(paths, cls) {
+    return (
+      '<svg class="' + cls + '" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' +
+      paths +
+      "</svg>"
+    );
+  }
+
+  function setupMobileNav() {
+    var toggle = document.querySelector("[data-nav-toggle]");
+    var nav = document.querySelector("[data-site-nav]");
+    if (!toggle || !nav) return;
+
+    /* Menu button: crisp SVG bars that morph into an X, plus a "Menu" label. */
+    toggle.innerHTML =
+      '<span class="nav-toggle-icon" aria-hidden="true">' +
+      '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" focusable="false">' +
+      '<line class="bar bar-top" x1="4" y1="7" x2="20" y2="7"></line>' +
+      '<line class="bar bar-mid" x1="4" y1="12" x2="20" y2="12"></line>' +
+      '<line class="bar bar-bot" x1="4" y1="17" x2="20" y2="17"></line>' +
+      "</svg></span>" +
+      '<span class="nav-toggle-label" aria-hidden="true">Menu</span>';
+
+    /* Mark the action links so CSS can style them as buttons on phones. */
+    var portal = nav.querySelector('.nav-list > li > a[href*="timtec-customer-portal"]');
+    var bot = nav.querySelector('.nav-list > li > a[href*="timtec-catalog-bot"]');
+    if (portal) {
+      portal.parentNode.classList.add("nav-action", "nav-action-portal");
+      portal.insertAdjacentHTML(
+        "afterbegin",
+        svgIcon('<circle cx="12" cy="8" r="3.6"></circle><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"></path>', "nav-ico")
+      );
+    }
+    if (bot) {
+      bot.parentNode.classList.add("nav-action", "nav-action-bot");
+      bot.insertAdjacentHTML("beforeend", svgIcon('<path d="M7 17 17 7"></path><path d="M9 7h8v8"></path>', "nav-ico nav-ico-ext"));
+    }
+
+    var backdrop = document.createElement("div");
+    backdrop.className = "nav-backdrop";
+    backdrop.setAttribute("aria-hidden", "true");
+    backdrop.hidden = true;
+    document.body.appendChild(backdrop);
+
+    var label = toggle.querySelector(".nav-toggle-label");
+
+    function setOpen(open) {
+      nav.classList.toggle("is-open", open);
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      if (label) label.textContent = open ? "Close" : "Menu";
+      document.documentElement.classList.toggle("nav-menu-open", open && isMobileNav());
+      backdrop.hidden = !(open && isMobileNav());
+      if (!open) {
+        nav.querySelectorAll("[data-dropdown].is-open").forEach(function (item) {
+          item.classList.remove("is-open");
+          var b = item.querySelector("button.has-sub");
+          if (b) b.setAttribute("aria-expanded", "false");
+        });
+      }
+    }
+
+    function closeMenu(returnFocus) {
+      if (!nav.classList.contains("is-open")) return;
+      setOpen(false);
+      if (returnFocus) toggle.focus();
+    }
+
+    /* Runs after the original toggle handler, so read the resulting state. */
+    toggle.addEventListener("click", function () {
+      setOpen(nav.classList.contains("is-open"));
+    });
+
+    backdrop.addEventListener("click", function () {
+      closeMenu(false);
+    });
+
+    document.addEventListener("click", function (event) {
+      if (!isMobileNav() || !nav.classList.contains("is-open")) return;
+      if (nav.contains(event.target) || toggle.contains(event.target) || backdrop.contains(event.target)) return;
+      closeMenu(false);
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && isMobileNav() && nav.classList.contains("is-open")) {
+        closeMenu(true);
+      }
+    });
+
+    nav.addEventListener("click", function (event) {
+      var link = event.target.closest("a");
+      if (link && isMobileNav()) closeMenu(false);
+    });
+
+    if (window.matchMedia) {
+      var mq = window.matchMedia(MOBILE_NAV_MQ);
+      var onChange = function () {
+        if (!isMobileNav()) {
+          document.documentElement.classList.remove("nav-menu-open");
+          backdrop.hidden = true;
+        } else if (nav.classList.contains("is-open")) {
+          setOpen(true);
+        }
+      };
+      if (mq.addEventListener) mq.addEventListener("change", onChange);
+      else if (mq.addListener) mq.addListener(onChange);
+    }
+  }
+
+  var TOOL_ICONS = {
+    structure: '<path d="M12 3.2 19.4 7.5v8.9L12 20.8 4.6 16.4V7.5Z"></path><circle cx="12" cy="12" r="2.3"></circle>',
+    compound: '<rect x="3.5" y="4.5" width="17" height="15" rx="2.2"></rect><path d="M3.5 9.5h17M3.5 14.5h17M9.2 4.5v15M14.8 4.5v15"></path>',
+    idsearch: '<circle cx="10.5" cy="10.5" r="6"></circle><path d="m15 15 5 5"></path><path d="M8 10.5h5"></path>',
+    coa: '<path d="M14 3.5H7a1.8 1.8 0 0 0-1.8 1.8v13.4A1.8 1.8 0 0 0 7 20.5h10a1.8 1.8 0 0 0 1.8-1.8V8.3Z"></path><path d="M14 3.5v4.8h4.8"></path><path d="m8.8 14.2 2.2 2.2 4.2-4.4"></path>',
+    ttbot: '<rect x="4" y="7" width="16" height="12" rx="3"></rect><path d="M12 3.5V7"></path><circle cx="9" cy="13" r="1.1" fill="currentColor"></circle><circle cx="15" cy="13" r="1.1" fill="currentColor"></circle><path d="M9.5 16.2h5"></path>',
+    sds: '<path d="M12 3.2 19 6v5.4c0 4.3-2.9 7.6-7 9.4-4.1-1.8-7-5.1-7-9.4V6Z"></path><path d="M12 8.2v4.3"></path><circle cx="12" cy="15.6" r="0.9" fill="currentColor"></circle>',
+    spectra: '<path d="M3.5 17.5h3l2-9 2.5 12 2.5-8 1.8 5h5.2"></path>'
+  };
+
+  function setupToolIcons() {
+    document.querySelectorAll(".tool-btn").forEach(function (btn) {
+      if (btn.querySelector(".tool-ico")) return;
+      var key = null;
+      Object.keys(TOOL_ICONS).forEach(function (k) {
+        if (!key && btn.classList.contains(k)) key = k;
+      });
+      if (!key) return;
+      var badge = document.createElement("span");
+      badge.className = "tool-ico";
+      badge.setAttribute("aria-hidden", "true");
+      badge.innerHTML = svgIcon(TOOL_ICONS[key], "tool-ico-svg");
+      btn.insertBefore(badge, btn.firstChild);
+      var text = document.createElement("span");
+      text.className = "tool-label";
+      while (badge.nextSibling) text.appendChild(badge.nextSibling);
+      btn.appendChild(text);
+    });
+  }
+
   function setupNav() {
     var toggle = document.querySelector("[data-nav-toggle]");
     var nav = document.querySelector("[data-site-nav]");
@@ -579,6 +725,8 @@
   setupThemeChrome();
   setupCatalogNavLinks();
   setupNav();
+  setupMobileNav();
+  setupToolIcons();
   setupForms();
   preselectInquiryTopic();
   setupCustomerStrip();
