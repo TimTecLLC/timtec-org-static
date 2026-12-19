@@ -46,6 +46,35 @@
     });
   }
 
+  function siteRootPrefix() {
+    var path = window.location.pathname || "/";
+    if (/\.html?$/i.test(path)) path = path.replace(/[^/]+$/, "");
+    if (path.slice(-1) !== "/") path += "/";
+    var parts = path.split("/").filter(Boolean);
+    return parts.length ? new Array(parts.length + 1).join("../") : "";
+  }
+
+  function setupCatalogNavLinks() {
+    var submenu = document.querySelector(".nav-list > li.has-dropdown .submenu");
+    if (!submenu || submenu.querySelector('a[href*="helix-spectra"]')) return;
+    var prefix = siteRootPrefix();
+    var extras = [
+      { href: prefix + "a01-a02-profile/", label: "A01/A02/A03 profile" },
+      { href: prefix + "helix-spectra/", label: "Helix Spectra" },
+    ];
+    var overview = submenu.querySelector("li");
+    extras.forEach(function (item) {
+      var li = document.createElement("li");
+      var a = document.createElement("a");
+      a.href = item.href;
+      a.textContent = item.label;
+      li.appendChild(a);
+      if (overview && overview.nextSibling) submenu.insertBefore(li, overview.nextSibling);
+      else submenu.appendChild(li);
+      overview = li;
+    });
+  }
+
   function setupNav() {
     var toggle = document.querySelector("[data-nav-toggle]");
     var nav = document.querySelector("[data-site-nav]");
@@ -548,6 +577,7 @@
   fillBindings();
   applySiteUrls();
   setupThemeChrome();
+  setupCatalogNavLinks();
   setupNav();
   setupForms();
   preselectInquiryTopic();
