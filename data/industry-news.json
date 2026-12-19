@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:52:49Z",
+  "updated": "2026-12-19T21:07:07Z",
   "max_items": 40,
   "feeds": [
     {
@@ -99,6 +99,14 @@
       "source": "Nature (Chemistry)",
       "title": "Ecodesigned soft pressure sensors for closed-loop recyclable and digitally traceable electronic-skin platforms",
       "url": "https://www.nature.com/articles/s41467-026-80566-w",
+      "published": "2026-12-19T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Polar groups and supramolecular order enable charge injection and long-range conductivity in organic materials without radical centers or extended π-systems",
+      "url": "https://www.nature.com/articles/s41467-026-80693-4",
       "published": "2026-12-19T00:00:00Z",
       "excerpt": ""
     },
@@ -241,8 +249,32 @@
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
+      "title": "Surface energetics, descriptor dependent lewis acid base modeling, and structural isomer selectivity of phbv by inverse gas chromatography",
+      "url": "https://www.nature.com/articles/s41598-026-85076-9",
+      "published": "2026-12-19T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
       "title": "Decoding shake-up satellites of ring-fused Porphyrins through large-scale ab initio simulations",
       "url": "https://www.nature.com/articles/s42004-026-02287-x",
+      "published": "2026-12-19T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Size distribution of nanoplastics and tyre wear particles in human tonsils",
+      "url": "https://www.nature.com/articles/s43856-026-02109-0",
+      "published": "2026-12-19T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Emerging sulfur deficiencies in soybean reduce seed protein in the US Midwest",
+      "url": "https://www.nature.com/articles/s44264-026-00218-w",
       "published": "2026-12-19T00:00:00Z",
       "excerpt": ""
     },
@@ -347,38 +379,6 @@
       "source": "Nature (Chemistry)",
       "title": "Polytetrafluoroethylene-inspired intrinsically moisture-resistant semiconductor for gas sensing",
       "url": "https://www.nature.com/articles/s41467-026-80656-9",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Quantifying competing lattice-oxygen and direct metal-site pathways in CO oxidation",
-      "url": "https://www.nature.com/articles/s41467-026-80734-y",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "pH-Responsive interfacial microenvironment switches proton-electron coupling and oxygen reduction pathways at carbon interfaces",
-      "url": "https://www.nature.com/articles/s41467-026-80821-0",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Energy-transfer-driven photopolymerization with transient-persistent radical pairs for high-precision 3D printing",
-      "url": "https://www.nature.com/articles/s41467-026-80920-y",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Processing-sensitive antioxidant-associated metabolites reveal compositional divergence between virgin and refined camellia oils",
-      "url": "https://www.nature.com/articles/s41538-026-01281-w",
       "published": "2026-12-18T00:00:00Z",
       "excerpt": ""
     }
