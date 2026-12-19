@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T11:48:54Z",
+  "updated": "2026-12-19T16:52:49Z",
   "max_items": 40,
   "feeds": [
     {
@@ -79,10 +79,58 @@
       "excerpt": ""
     },
     {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Selective small molecule Kv1.3 inhibitors stabilize the channel in a C-type inactive conformation",
+      "url": "https://www.nature.com/articles/s41467-026-80466-z",
+      "published": "2026-12-19T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Hidden mononuclear catalysis within dirhodium(II)/phosphine systems revealing mechanism, active species, and stereoselectivity",
+      "url": "https://www.nature.com/articles/s41467-026-80536-2",
+      "published": "2026-12-19T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Ecodesigned soft pressure sensors for closed-loop recyclable and digitally traceable electronic-skin platforms",
+      "url": "https://www.nature.com/articles/s41467-026-80566-w",
+      "published": "2026-12-19T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Reversible molecular zipper strategy for synergistic material adhesion, toughness, and strength",
+      "url": "https://www.nature.com/articles/s41467-026-80714-2",
+      "published": "2026-12-19T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Selective methanol amination to monomethylamine over cage-based small-pore zeolites",
+      "url": "https://www.nature.com/articles/s41467-026-80989-5",
+      "published": "2026-12-19T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
       "title": "Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination",
       "url": "https://www.nature.com/articles/s41467-026-80998-4",
+      "published": "2026-12-19T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Insight into α-synuclein pathogenicity by a human cell model lacking NatB-mediated N-terminal acetylation",
+      "url": "https://www.nature.com/articles/s41467-026-81149-5",
       "published": "2026-12-19T00:00:00Z",
       "excerpt": ""
     },
@@ -179,6 +227,30 @@
       "source": "Nature (Biochemistry)",
       "title": "Proteomic analysis of otolith matrix complexity",
       "url": "https://www.nature.com/articles/s41598-026-85005-w",
+      "published": "2026-12-19T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Uncovering closely spaced tryptophan residues in human proteins and revealing hidden rules in protein folding and function",
+      "url": "https://www.nature.com/articles/s41598-026-85061-2",
+      "published": "2026-12-19T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Decoding shake-up satellites of ring-fused Porphyrins through large-scale ab initio simulations",
+      "url": "https://www.nature.com/articles/s42004-026-02287-x",
+      "published": "2026-12-19T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Algorithm powered analyzer for continuous electrochemistry: a toolkit for real-time electrochemical data analysis",
+      "url": "https://www.nature.com/articles/s44328-026-00124-8",
       "published": "2026-12-19T00:00:00Z",
       "excerpt": ""
     },
@@ -303,82 +375,10 @@
       "excerpt": ""
     },
     {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Discovery of hALPL agonists for osteogenesis from a selenium-containing DNA-encoded natural product library with validation in male mice",
-      "url": "https://www.nature.com/articles/s41467-026-81212-1",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "UBR3 defines a distinct branch of the mammalian N-degron pathway",
-      "url": "https://www.nature.com/articles/s41467-026-81259-0",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
       "title": "Processing-sensitive antioxidant-associated metabolites reveal compositional divergence between virgin and refined camellia oils",
       "url": "https://www.nature.com/articles/s41538-026-01281-w",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Whey protein isolate binding attenuates the α-glucosidase inhibitory and postprandial glucose-lowering effects of tea polyphenols",
-      "url": "https://www.nature.com/articles/s41538-026-01294-5",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Diversity and relationships of agronomic traits, glucosinolate profiles, and nutritional quality in tuber mustard germplasm",
-      "url": "https://www.nature.com/articles/s41538-026-01337-x",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Killer lipids",
-      "url": "https://www.nature.com/articles/s41577-026-01389-w",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemical-biology",
-      "source": "Nature Chemical Biology",
-      "title": "Design of dual-function antibiotics using deep learning",
-      "url": "https://www.nature.com/articles/s41589-026-02400-0",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": "Nature Chemical Biology, Published online: 18 December 2026; doi:10.1038/s41589-026-02400-0 There is a need for antibiotics that can reach sufficient concentrations within host cells to eliminate…"
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Serum metabolite ratios identify candidate metabolic signatures associated with pancreatic cancer",
-      "url": "https://www.nature.com/articles/s41598-026-71612-0",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "A 3D fibrin-only model for non-plasmin fibrinolysis: the role of surface-to-volume ratio and dehydration",
-      "url": "https://www.nature.com/articles/s41598-026-78670-4",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Profiling intracellular RNA-protein interactions by proximity biotinylation with PUFFER-FISH",
-      "url": "https://www.nature.com/articles/s41598-026-82676-3",
       "published": "2026-12-18T00:00:00Z",
       "excerpt": ""
     }
