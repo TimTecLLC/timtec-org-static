@@ -2256,3 +2256,378 @@ body.has-compare-bar {
   margin: 0.75rem 0 0;
   font-weight: 600;
 }
+
+/* ==========================================================================
+   Mobile header, menu and tool buttons (phones & small tablets, < 800px)
+   Desktop (>= 800px) is unchanged: the toggle and backdrop stay hidden and
+   the tool buttons keep their original single-row styling.
+   ========================================================================== */
+.tool-ico {
+  display: none;
+}
+
+.nav-backdrop {
+  display: none;
+}
+
+@media (max-width: 799px) {
+  /* ---- Menu button: solid teal pill, 44px+ tap target ---- */
+  .nav-toggle {
+    width: auto;
+    min-width: 6.1rem;
+    height: 44px;
+    padding: 0 0.95rem 0 0.75rem;
+    gap: 0.4rem;
+    border: 1px solid var(--navy);
+    border-radius: 999px;
+    background: var(--navy);
+    color: #fff;
+    font: inherit;
+    box-shadow: 0 2px 6px rgba(13, 79, 75, 0.22);
+    transition: background-color 0.15s ease, box-shadow 0.15s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .nav-toggle:active {
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.18);
+  }
+
+  .nav-toggle:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+  }
+
+  /* Reset the legacy span-bar rules for the new SVG icon and label. */
+  .nav-toggle .nav-toggle-icon,
+  .nav-toggle .nav-toggle-label {
+    position: static;
+    width: auto;
+    height: auto;
+    background: none;
+  }
+
+  .nav-toggle .nav-toggle-icon::before,
+  .nav-toggle .nav-toggle-icon::after,
+  .nav-toggle .nav-toggle-label::before,
+  .nav-toggle .nav-toggle-label::after {
+    content: none;
+  }
+
+  .nav-toggle-icon {
+    display: inline-flex;
+    flex: 0 0 auto;
+    width: 22px;
+    height: 22px;
+  }
+
+  .nav-toggle-icon svg {
+    display: block;
+  }
+
+  .nav-toggle-icon .bar {
+    transform-box: view-box;
+    transform-origin: 12px 12px;
+    transition: transform 0.2s ease, opacity 0.15s ease;
+  }
+
+  .nav-toggle[aria-expanded="true"] .bar-top {
+    transform: translateY(5px) rotate(45deg);
+  }
+
+  .nav-toggle[aria-expanded="true"] .bar-mid {
+    opacity: 0;
+  }
+
+  .nav-toggle[aria-expanded="true"] .bar-bot {
+    transform: translateY(-5px) rotate(-45deg);
+  }
+
+  .nav-toggle-label {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    line-height: 1;
+  }
+
+  /* ---- Dropdown: floating sheet under the sticky header ---- */
+  .nav-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 45;
+    background: rgba(6, 32, 30, 0.38);
+    -webkit-backdrop-filter: blur(1.5px);
+    backdrop-filter: blur(1.5px);
+  }
+
+  .nav-backdrop[hidden] {
+    display: none;
+  }
+
+  .site-nav.is-open {
+    left: 0.6rem;
+    right: 0.6rem;
+    top: calc(100% + 0.5rem);
+    padding: 0.45rem;
+    background: var(--nav-bg);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: 0 22px 48px rgba(6, 46, 44, 0.26), 0 2px 6px rgba(6, 46, 44, 0.08);
+    max-height: calc(100dvh - 7rem);
+    overscroll-behavior: contain;
+    animation: nav-sheet-in 0.18s ease-out;
+  }
+
+  @keyframes nav-sheet-in {
+    from {
+      opacity: 0;
+      transform: translateY(-6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  html.nav-menu-open,
+  html.nav-menu-open body {
+    overflow: hidden;
+  }
+
+  /* ---- Rows: >= 48px touch targets, chevrons, tap tint ---- */
+  .site-nav .nav-list > li {
+    border-bottom: 0;
+  }
+
+  .site-nav .nav-list > li + li:not(.nav-action) {
+    border-top: 1px solid color-mix(in srgb, var(--line) 70%, transparent);
+  }
+
+  .site-nav .nav-list > li > a,
+  .site-nav .nav-list > li > button.has-sub {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    min-height: 50px;
+    padding: 0.7rem 0.85rem;
+    border-radius: 12px;
+    font-size: 1.06rem;
+    font-weight: 600;
+    line-height: 1.25;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .site-nav .nav-list > li > a:active,
+  .site-nav .nav-list > li > button.has-sub:active,
+  .site-nav .nav-item.has-dropdown.is-open > button.has-sub {
+    background: color-mix(in srgb, var(--teal) 12%, var(--nav-bg));
+    color: var(--nav-hover);
+  }
+
+  .site-nav .nav-list > li > a::after {
+    content: "";
+    flex: 0 0 auto;
+    width: 0.5rem;
+    height: 0.5rem;
+    margin-right: 0.2rem;
+    border-top: 2px solid currentColor;
+    border-right: 2px solid currentColor;
+    opacity: 0.45;
+    transform: rotate(45deg);
+  }
+
+  .site-nav .nav-list > li > button.has-sub::after {
+    content: "";
+    flex: 0 0 auto;
+    width: 0.5rem;
+    height: 0.5rem;
+    margin: -0.25rem 0.2rem 0 0;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    opacity: 0.55;
+    transform: rotate(45deg);
+    transition: transform 0.18s ease;
+  }
+
+  .site-nav .nav-item.has-dropdown.is-open > button.has-sub::after {
+    margin-top: 0.25rem;
+    transform: rotate(-135deg);
+  }
+
+  /* Submenu items */
+  .site-nav .submenu {
+    margin: 0.15rem 0 0.4rem 0.85rem;
+    padding: 0 0 0.1rem 0.55rem;
+    border-left: 2px solid color-mix(in srgb, var(--teal) 35%, transparent);
+  }
+
+  .site-nav .submenu a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.5rem 0.75rem;
+    border-radius: 10px;
+    font-size: 1rem;
+  }
+
+  .site-nav .submenu a:active {
+    background: color-mix(in srgb, var(--teal) 12%, var(--nav-bg));
+  }
+
+  /* ---- Bottom action area: Customer Portal + TT-BOT ---- */
+  .site-nav .nav-list > li.nav-action-portal {
+    margin-top: 0.5rem;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--line);
+  }
+
+  .site-nav .nav-list > li.nav-action + li.nav-action {
+    margin-top: 0.5rem;
+  }
+
+  .site-nav .nav-list > li.nav-action-portal > a {
+    justify-content: flex-start;
+    min-height: 50px;
+    padding: 0.65rem 0.95rem;
+    border: 1.5px solid color-mix(in srgb, var(--nav-ink) 70%, var(--nav-bg));
+    border-radius: 14px;
+    background: color-mix(in srgb, var(--nav-ink) 6%, var(--nav-bg));
+    color: var(--nav-ink);
+    font-weight: 700;
+  }
+
+  .site-nav .nav-list > li.nav-action-portal > a::after {
+    margin-left: auto;
+  }
+
+  .site-nav .nav-list > li.nav-action-bot > a,
+  .site-nav .nav-list > li.nav-action-bot > a:hover {
+    justify-content: center;
+    min-height: 52px;
+    padding: 0.7rem 1rem;
+    border-radius: 14px;
+    background: var(--tool-ttbot-accent, #ea580c);
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    box-shadow: 0 6px 14px rgba(234, 88, 12, 0.28);
+  }
+
+  .site-nav .nav-list > li.nav-action-bot > a::after {
+    display: none;
+  }
+
+  .site-nav .nav-list > li.nav-action-bot > a:active {
+    filter: brightness(0.94);
+    color: #fff;
+  }
+
+  .site-nav .nav-ico {
+    flex: 0 0 auto;
+    width: 20px;
+    height: 20px;
+  }
+
+  .site-nav .nav-action-bot .nav-ico-ext {
+    width: 18px;
+    height: 18px;
+    margin-left: 0.15rem;
+  }
+
+  /* ---- Tool buttons: crisp 2-across cards on phones ---- */
+  .tool-grid {
+    gap: 0.6rem;
+  }
+
+  .tool-btn,
+  .tool-grid.home-tools .tool-btn,
+  .tool-grid.home-tools .tool-btn.structure {
+    justify-content: flex-start;
+    gap: 0.6rem;
+    min-height: 3.6rem;
+    padding: 0.55rem 0.65rem 0.55rem 0.6rem;
+    text-align: left;
+    font-size: 1rem;
+    line-height: 1.2;
+    background-color: color-mix(in srgb, var(--tool-fill, #d7efe9) 26%, #fff);
+    background-image: none;
+    border: 1px solid color-mix(in srgb, var(--tool-ink, #0c2422) 16%, #fff);
+    border-radius: 14px;
+    box-shadow: 0 1px 2px rgba(13, 36, 34, 0.06), 0 4px 10px rgba(13, 79, 75, 0.07);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.1s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .tool-btn.structure {
+    min-height: 3.6rem;
+    padding: 0.55rem 0.65rem 0.55rem 0.6rem;
+    font-size: 1rem;
+  }
+
+  .tool-btn.spectra {
+    min-height: 3.4rem;
+  }
+
+  .tool-btn:hover {
+    transform: none;
+    box-shadow: 0 1px 2px rgba(13, 36, 34, 0.06), 0 4px 10px rgba(13, 79, 75, 0.07);
+  }
+
+  .tool-btn:active {
+    transform: scale(0.975);
+    background-color: color-mix(in srgb, var(--tool-fill, #d7efe9) 42%, #fff);
+    box-shadow: inset 0 1px 3px rgba(13, 36, 34, 0.12);
+  }
+
+  .tool-ico {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 2.15rem;
+    height: 2.15rem;
+    border-radius: 10px;
+    background: var(--tool-fill, #d7efe9);
+    color: var(--tool-ink, #0c2422);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.55);
+  }
+
+  .tool-ico-svg {
+    width: 1.2rem;
+    height: 1.2rem;
+  }
+
+  .tool-label {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 799px) and (prefers-reduced-motion: reduce) {
+  .site-nav.is-open {
+    animation: none;
+  }
+
+  .nav-toggle-icon .bar,
+  .tool-btn {
+    transition: none;
+  }
+}
+
+/* Desktop: keep the original Customer Portal and TT-BOT links exactly as before. */
+@media (min-width: 800px) {
+  .site-nav .nav-ico {
+    display: none;
+  }
+}
+
+@media (max-width: 799px) {
+  .site-nav .nav-action-bot .ext-mark {
+    display: none;
+  }
+}
