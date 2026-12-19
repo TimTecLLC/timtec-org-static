@@ -177,7 +177,7 @@ def render_industry_page(payload: dict) -> str:
     if sources:
         source_line = f'\n          <p class="news-meta">Sources in this list: {esc(", ".join(sources))}.</p>'
     main = f"""      <section class="page-hero">
-        <div class="wrap prose">
+        <div class="wrap">
           <p class="kicker">News</p>
           <h1>Industry News</h1>
           <p class="lede">Headlines from chemistry, chemical biology, and drug-discovery publishers. Each link opens the original article.</p>

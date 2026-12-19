@@ -190,7 +190,7 @@ def render_hub(entries: list[dict]) -> str:
             </article>"""
         lede = "Peer-reviewed papers that used TimTec compounds or screening libraries will be listed here after TimTec review."
     main = f"""      <section class="page-hero">
-        <div class="wrap prose">
+        <div class="wrap">
           <p class="kicker">News</p>
           <h1>Cited in Research</h1>
           <p class="lede">{esc(lede)}</p>
