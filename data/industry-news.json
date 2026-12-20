@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T04:39:08Z",
+  "updated": "2026-12-20T11:55:21Z",
   "max_items": 40,
   "feeds": [
     {
@@ -63,10 +63,114 @@
   ],
   "items": [
     {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Cryo-EM structure of native heterotetrameric vitellogenin from Bombyx mori reveals a glycosylated, cargo-loaded nanocage",
+      "url": "https://www.nature.com/articles/s41467-026-79585-4",
+      "published": "2026-12-20T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "MACE-MDP: a general dipole and polarizability model for organic molecules and materials",
+      "url": "https://www.nature.com/articles/s41467-026-80460-5",
+      "published": "2026-12-20T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Polymeric electron donor-acceptor complex-catalysis",
+      "url": "https://www.nature.com/articles/s41467-026-80604-7",
+      "published": "2026-12-20T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Catalytic Z-Selective Alkyne Semi-Hydrogenation Enabled by Scandium/Phosphorus Cooperation",
+      "url": "https://www.nature.com/articles/s41467-026-80847-4",
+      "published": "2026-12-20T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication",
+      "url": "https://www.nature.com/articles/s41467-026-80874-1",
+      "published": "2026-12-20T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Ultrasonically controlled hydrogen therapy of myocardial infarction via heterojunction-enhanced piezocatalysis",
+      "url": "https://www.nature.com/articles/s41467-026-81262-5",
+      "published": "2026-12-20T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
       "title": "Nitrogen trifluoride as an effective and broadly applicable reaction gas for in situ beta-decay geochronology",
       "url": "https://www.nature.com/articles/s41467-026-81268-z",
+      "published": "2026-12-20T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Lewis acidity engineering on catalyst surfaces promotes electrochemical hydrogenation of α-H-free aromatic aldehydes",
+      "url": "https://www.nature.com/articles/s41467-026-81307-9",
+      "published": "2026-12-20T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Positional-isomer engineering for high-temperature capacitive energy storage in polyimides at 250 °C.",
+      "url": "https://www.nature.com/articles/s41467-026-81329-3",
+      "published": "2026-12-20T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "A ferulic acid-quercetin pair from Amaranthus tricolor undergoes direct microbial biotransformation yielding transferable butyrogenic function",
+      "url": "https://www.nature.com/articles/s41522-026-01251-w",
+      "published": "2026-12-20T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Comprehensive phytochemical profiling and bioactivities of Delphinium vestitum: An unexplored high-altitude Himalayan herb",
+      "url": "https://www.nature.com/articles/s41598-026-68173-7",
+      "published": "2026-12-20T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Identification of 1,3-benzodioxole and benzoquinone derivatives from fermented Antrodia camphorata as effective cholinesterase inhibitors",
+      "url": "https://www.nature.com/articles/s41598-026-81155-z",
+      "published": "2026-12-20T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Synthesis and preliminary biological and computational evaluation of tryptamine-derived indole-imidazole hybrids",
+      "url": "https://www.nature.com/articles/s41598-026-82651-y",
+      "published": "2026-12-20T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Melatonin alleviates PEG-induced osmotic stress in Linum album cell culture through activation of antioxidant system and accumulation of metabolites",
+      "url": "https://www.nature.com/articles/s41598-026-84994-y",
       "published": "2026-12-20T00:00:00Z",
       "excerpt": ""
     },
@@ -276,110 +380,6 @@
       "title": "Rheology and oil binding of sodium caseinate oleogels containing Pistacia atlantica gum depend on formulation and template processing",
       "url": "https://www.nature.com/articles/s41598-026-85220-5",
       "published": "2026-12-19T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Decoding shake-up satellites of ring-fused Porphyrins through large-scale ab initio simulations",
-      "url": "https://www.nature.com/articles/s42004-026-02287-x",
-      "published": "2026-12-19T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Size distribution of nanoplastics and tyre wear particles in human tonsils",
-      "url": "https://www.nature.com/articles/s43856-026-02109-0",
-      "published": "2026-12-19T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Emerging sulfur deficiencies in soybean reduce seed protein in the US Midwest",
-      "url": "https://www.nature.com/articles/s44264-026-00218-w",
-      "published": "2026-12-19T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Algorithm powered analyzer for continuous electrochemistry: a toolkit for real-time electrochemical data analysis",
-      "url": "https://www.nature.com/articles/s44328-026-00124-8",
-      "published": "2026-12-19T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Solution NMR spectroscopy in drug discovery from molecules to living cells",
-      "url": "https://www.nature.com/articles/s44386-026-00104-y",
-      "published": "2026-12-19T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "European research funding under threat as ‘runner up’ schemes face budget cuts",
-      "url": "https://www.nature.com/articles/d41586-026-03912-4",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": "Funding programmes designed to rescue excellent research that misses out on grants from the European Research Council are under pressure."
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "The super El Niño is spurring an ‘unprecedented’ surge of CO2 in Earth’s atmosphere",
-      "url": "https://www.nature.com/articles/d41586-026-04094-9",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": "Hot and dry conditions are weakening ecosystems’ ability to take up the greenhouse gas — a pattern that could worsen as temperatures rise."
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "Five AI discoveries from the world’s biggest machine-learning conference",
-      "url": "https://www.nature.com/articles/d41586-026-04106-8",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": "The inclusion of watermarking or random characters can change the accuracy of model outputs."
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "A mystery people lived in Arabia 100,000 years ago — new clues hint at an African origin",
-      "url": "https://www.nature.com/articles/d41586-026-04162-0",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": "Stone tools indicate that a population lived in Arabia for a time — researchers are debating if they migrated from Africa."
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "Briefing Chat: What's in store for AI in 2027?",
-      "url": "https://www.nature.com/articles/d41586-026-04172-y",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": "We hear what scientists at the NeurIPS AI conference think the next year holds."
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Machine learning the two-electron reduced density matrix in molecules and condensed phases",
-      "url": "https://www.nature.com/articles/s41467-026-79833-7",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "3D genome remodeling during in vitro human hematopoietic development is linked to disease trait genetics",
-      "url": "https://www.nature.com/articles/s41467-026-80088-5",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Structural basis for catalysis across the human N4BP2 polynucleotide kinase family",
-      "url": "https://www.nature.com/articles/s41467-026-80278-1",
-      "published": "2026-12-18T00:00:00Z",
       "excerpt": ""
     }
   ]
