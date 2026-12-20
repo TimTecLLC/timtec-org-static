@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:07:07Z",
+  "updated": "2026-12-20T04:39:08Z",
   "max_items": 40,
   "feeds": [
     {
@@ -65,6 +65,14 @@
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
+      "title": "Nitrogen trifluoride as an effective and broadly applicable reaction gas for in situ beta-decay geochronology",
+      "url": "https://www.nature.com/articles/s41467-026-81268-z",
+      "published": "2026-12-20T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
       "title": "Polarizable atomic multipoles for learning long-range electrostatics",
       "url": "https://www.nature.com/articles/s41467-026-79891-x",
       "published": "2026-12-19T00:00:00Z",
@@ -115,6 +123,14 @@
       "source": "Nature (Chemistry)",
       "title": "Reversible molecular zipper strategy for synergistic material adhesion, toughness, and strength",
       "url": "https://www.nature.com/articles/s41467-026-80714-2",
+      "published": "2026-12-19T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Scalable and cost-effective crystal violet lactam mechanophores with tunable mechanochromism and reversibility",
+      "url": "https://www.nature.com/articles/s41467-026-80814-z",
       "published": "2026-12-19T00:00:00Z",
       "excerpt": ""
     },
@@ -257,6 +273,14 @@
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
+      "title": "Rheology and oil binding of sodium caseinate oleogels containing Pistacia atlantica gum depend on formulation and template processing",
+      "url": "https://www.nature.com/articles/s41598-026-85220-5",
+      "published": "2026-12-19T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
       "title": "Decoding shake-up satellites of ring-fused Porphyrins through large-scale ab initio simulations",
       "url": "https://www.nature.com/articles/s42004-026-02287-x",
       "published": "2026-12-19T00:00:00Z",
@@ -355,30 +379,6 @@
       "source": "Nature (Biochemistry)",
       "title": "Structural basis for catalysis across the human N4BP2 polynucleotide kinase family",
       "url": "https://www.nature.com/articles/s41467-026-80278-1",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Photocatalyzed tail-to-tail olefin cross-coupling",
-      "url": "https://www.nature.com/articles/s41467-026-80605-6",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Photoredox-catalyzed 18F/19F-arene deoxyfluorination via traceless nucleofuges",
-      "url": "https://www.nature.com/articles/s41467-026-80611-8",
-      "published": "2026-12-18T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Polytetrafluoroethylene-inspired intrinsically moisture-resistant semiconductor for gas sensing",
-      "url": "https://www.nature.com/articles/s41467-026-80656-9",
       "published": "2026-12-18T00:00:00Z",
       "excerpt": ""
     }
