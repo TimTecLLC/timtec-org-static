@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T11:55:21Z",
+  "updated": "2026-12-20T17:08:05Z",
   "max_items": 40,
   "feeds": [
     {
@@ -143,6 +143,22 @@
       "excerpt": ""
     },
     {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Distinct roles of Gardenia floral parts in aroma formation and quality improvement of scented tea",
+      "url": "https://www.nature.com/articles/s41538-026-01270-z",
+      "published": "2026-12-20T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "n-3 PUFAs reprogram macrophage mechanosensitivity by modulating membrane lipid order to suppress inflammation",
+      "url": "https://www.nature.com/articles/s41538-026-01332-2",
+      "published": "2026-12-20T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
       "title": "Comprehensive phytochemical profiling and bioactivities of Delphinium vestitum: An unexplored high-altitude Himalayan herb",
@@ -171,6 +187,14 @@
       "source": "Nature (Biochemistry)",
       "title": "Melatonin alleviates PEG-induced osmotic stress in Linum album cell culture through activation of antioxidant system and accumulation of metabolites",
       "url": "https://www.nature.com/articles/s41598-026-84994-y",
+      "published": "2026-12-20T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Multiplexed hormone immunoassays for women’s health on a regenerable silicon photonic chip",
+      "url": "https://www.nature.com/articles/s44328-026-00123-9",
       "published": "2026-12-20T00:00:00Z",
       "excerpt": ""
     },
@@ -355,30 +379,6 @@
       "source": "Nature (Biochemistry)",
       "title": "Proteomic analysis of otolith matrix complexity",
       "url": "https://www.nature.com/articles/s41598-026-85005-w",
-      "published": "2026-12-19T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Uncovering closely spaced tryptophan residues in human proteins and revealing hidden rules in protein folding and function",
-      "url": "https://www.nature.com/articles/s41598-026-85061-2",
-      "published": "2026-12-19T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Surface energetics, descriptor dependent lewis acid base modeling, and structural isomer selectivity of phbv by inverse gas chromatography",
-      "url": "https://www.nature.com/articles/s41598-026-85076-9",
-      "published": "2026-12-19T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Rheology and oil binding of sodium caseinate oleogels containing Pistacia atlantica gum depend on formulation and template processing",
-      "url": "https://www.nature.com/articles/s41598-026-85220-5",
       "published": "2026-12-19T00:00:00Z",
       "excerpt": ""
     }
