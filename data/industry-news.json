@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:08:05Z",
+  "updated": "2026-12-21T05:07:04Z",
   "max_items": 40,
   "feeds": [
     {
@@ -62,6 +62,22 @@
     }
   ],
   "items": [
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Halogen-additive-free cosolvent electrolyte design for six-electron aqueous Zn | |I2 batteries",
+      "url": "https://www.nature.com/articles/s41467-026-81318-6",
+      "published": "2026-12-21T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Au@Ag alloy containing interior hotspots galvanically prepared on an in-vitro diagnostic material for ultrasensitive and rapid detection of plasticizers",
+      "url": "https://www.nature.com/articles/s41598-026-84741-3",
+      "published": "2026-12-21T00:00:00Z",
+      "excerpt": ""
+    },
     {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
@@ -241,14 +257,6 @@
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
-      "title": "Polar groups and supramolecular order enable charge injection and long-range conductivity in organic materials without radical centers or extended π-systems",
-      "url": "https://www.nature.com/articles/s41467-026-80693-4",
-      "published": "2026-12-19T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
       "title": "Reversible molecular zipper strategy for synergistic material adhesion, toughness, and strength",
       "url": "https://www.nature.com/articles/s41467-026-80714-2",
       "published": "2026-12-19T00:00:00Z",
@@ -343,8 +351,8 @@
       "excerpt": ""
     },
     {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
       "title": "Physicochemical and biological evaluation of rhenium(I) tricarbonyl complexes with 2-pyrazoline-1-carbothioamide derivative",
       "url": "https://www.nature.com/articles/s41598-026-84608-7",
       "published": "2026-12-19T00:00:00Z",
@@ -371,14 +379,6 @@
       "source": "Nature (Chemistry)",
       "title": "Modified pea protein-iota carrageenan interactions for developing pea protein-based emulsion gels",
       "url": "https://www.nature.com/articles/s41598-026-84956-4",
-      "published": "2026-12-19T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Proteomic analysis of otolith matrix complexity",
-      "url": "https://www.nature.com/articles/s41598-026-85005-w",
       "published": "2026-12-19T00:00:00Z",
       "excerpt": ""
     }
