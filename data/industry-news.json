@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T00:20:34Z",
+  "updated": "2026-12-22T13:49:30Z",
   "max_items": 40,
   "feeds": [
     {
@@ -63,6 +63,142 @@
   ],
   "items": [
     {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Direct carbon quantification and multielemental profiling of nanoplastics and their environmental interactions",
+      "url": "https://www.nature.com/articles/s41467-026-80365-3",
+      "published": "2026-12-22T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Gene-targeted inducers of proximity that engage CBP/EP300 utilize their protein scaffolding and catalytic functions",
+      "url": "https://www.nature.com/articles/s41467-026-81224-x",
+      "published": "2026-12-22T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Genomic and biochemical analyses identify BAHD acyltransferases involved in alkylamide biosynthesis in Echinacea purpurea",
+      "url": "https://www.nature.com/articles/s41467-026-81227-8",
+      "published": "2026-12-22T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Dissecting the PARP11 interaction network reveals ADP-ribosylation-linked ubiquitylation",
+      "url": "https://www.nature.com/articles/s41467-026-81254-5",
+      "published": "2026-12-22T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Heterophase tungsten oxide supports regulate interfacial oxygen reactivity for stable acidic oxygen evolution",
+      "url": "https://www.nature.com/articles/s41467-026-81345-3",
+      "published": "2026-12-22T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Tailoring functionalized Ti3C2Tx MXene-integrated high performance electronegative hybrid ultrafiltration membranes for NOM removal and seawater pretreatment",
+      "url": "https://www.nature.com/articles/s41545-026-00675-3",
+      "published": "2026-12-22T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "A multiple-resonance-effect-inspired strategy to enhance the brightness of near-infrared fluorophores",
+      "url": "https://www.nature.com/articles/s41557-026-02289-1",
+      "published": "2026-12-22T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Boosting near-infrared emission by strategic donor placement",
+      "url": "https://www.nature.com/articles/s41557-026-02309-0",
+      "published": "2026-12-22T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemical-biology",
+      "source": "Nature Chemical Biology",
+      "title": "Lymphoma-selective small molecules disrupt mitochondrial structure by targeting MIMS1",
+      "url": "https://www.nature.com/articles/s41589-026-02408-6",
+      "published": "2026-12-22T00:00:00Z",
+      "excerpt": "Nature Chemical Biology, Published online: 22 December 2026; doi:10.1038/s41589-026-02408-6 Pyrazolo-thiazoles were identified that directly target the mitochondrial protein MIMS1 while sparing its…"
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Ultrasound extraction and microencapsulation of periwinkle leaf phenolic compounds using maltodextrin and guar gum followed by LCMS profiling",
+      "url": "https://www.nature.com/articles/s41598-026-79523-w",
+      "published": "2026-12-22T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Antifungal potential of Trichoderma asperellum INH-YS 004 extract in the management of banana fruit rot disease",
+      "url": "https://www.nature.com/articles/s41598-026-81375-3",
+      "published": "2026-12-22T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Diet-dependent hydrogen dynamics modulate the combined effects of 3-nitrooxypropanol, nitrate, and monensin on in vitro methanogenesis",
+      "url": "https://www.nature.com/articles/s41598-026-84643-4",
+      "published": "2026-12-22T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "L-glutamine-enriched diet remodels the renal proteome without ameliorating kidney injury in humanized sickle cell mice",
+      "url": "https://www.nature.com/articles/s41598-026-84963-5",
+      "published": "2026-12-22T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Structures of actin-bound Myosin-7a uncouple nucleotide-pocket rearrangement from ADP release rate",
+      "url": "https://www.nature.com/articles/s41598-026-85166-8",
+      "published": "2026-12-22T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Selective and sensitive detection of picric acid in aqueous media using an AIE-active isatin–hydrazone fluorescent probe",
+      "url": "https://www.nature.com/articles/s41598-026-85334-w",
+      "published": "2026-12-22T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Distal chemical shift perturbations reveal that ligand-induced reshaping of protein conformational landscapes is ubiquitous",
+      "url": "https://www.nature.com/articles/s42003-026-11681-z",
+      "published": "2026-12-22T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "A molecular sieve reshapes its guest",
+      "url": "https://www.nature.com/articles/s44286-026-00495-9",
+      "published": "2026-12-22T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-news",
       "source": "Nature",
       "title": "US NSF pushes for fast-track PhDs for science students",
@@ -77,14 +213,6 @@
       "url": "https://www.nature.com/articles/d41586-026-04177-7",
       "published": "2026-12-21T00:00:00Z",
       "excerpt": "The company has already filed patent applications related to some of its early findings from the initiative."
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Size and ligand–engineered synthesis unlocks bright infrared luminescence in Yb/Er co-doped perovskite nanocrystals",
-      "url": "https://www.nature.com/articles/s41467-026-79391-y",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
     },
     {
       "feed_id": "nature-chemistry",
@@ -145,22 +273,14 @@
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
-      "title": "Halogen-additive-free cosolvent electrolyte design for six-electron aqueous Zn | |I2 batteries",
-      "url": "https://www.nature.com/articles/s41467-026-81318-6",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
       "title": "Computing binary alloy phase diagrams with explicit configurational and vibrational entropy",
       "url": "https://www.nature.com/articles/s41524-026-02427-w",
       "published": "2026-12-21T00:00:00Z",
       "excerpt": ""
     },
     {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
       "title": "Unraveling the molecular basis of flavor differences across grades of Hehong black tea via metabolomics and molecular docking",
       "url": "https://www.nature.com/articles/s41538-026-01305-5",
       "published": "2026-12-21T00:00:00Z",
@@ -183,8 +303,8 @@
       "excerpt": ""
     },
     {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
       "title": "Structure guided valorization of insoluble dietary fiber from food processing byproducts beyond solubilization",
       "url": "https://www.nature.com/articles/s41538-026-01367-5",
       "published": "2026-12-21T00:00:00Z",
@@ -195,14 +315,6 @@
       "source": "Nature (Chemistry)",
       "title": "Unlocking rechargeable fluorinated carbon",
       "url": "https://www.nature.com/articles/s41563-026-02791-4",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Reversible fluorine chemistry in graphitic cathode for all-solid-state lithium metal batteries",
-      "url": "https://www.nature.com/articles/s41563-026-02814-0",
       "published": "2026-12-21T00:00:00Z",
       "excerpt": ""
     },
@@ -267,118 +379,6 @@
       "source": "Nature (Biochemistry)",
       "title": "Unveiling the anticancer potential of new ciprofloxacin/thiazole chalcone hybrids: design, synthesis​, and mechanistic study",
       "url": "https://www.nature.com/articles/s41598-026-79349-6",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Fluoride release, surface microhardness, and roughness of resin-modified glass hybrid compared to four ion-releasing restorative materials: an in vitro study",
-      "url": "https://www.nature.com/articles/s41598-026-82689-y",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Microwave assisted synthesis of oxadiazole based bioactive analogs supported by In Vitro, in silico and DFT studies",
-      "url": "https://www.nature.com/articles/s41598-026-83318-4",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Interfacial interactions and property enhancement in poly(vinyl alcohol) composites reinforced with Borassus flabellifer L. flower cellulose ash",
-      "url": "https://www.nature.com/articles/s41598-026-84235-2",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Au@Ag alloy containing interior hotspots galvanically prepared on an in-vitro diagnostic material for ultrasensitive and rapid detection of plasticizers",
-      "url": "https://www.nature.com/articles/s41598-026-84741-3",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Sustainable utilization of red mud for iron carbonate binder production: effects of oxalic acid and CO2 curing on strength and carbon uptake",
-      "url": "https://www.nature.com/articles/s41598-026-84763-x",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Integrated hydrochemical, geochemical modelling, compositional data analysis and machine-learning assessment of groundwater fluoride in the East Mamprusi Municipality, Ghana",
-      "url": "https://www.nature.com/articles/s41598-026-84968-0",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Effect of Ag/ZnO bimetallic nanocomposite synthesized using Aloe vera gel in inhibiting HT-29 colon cancer cell proliferation",
-      "url": "https://www.nature.com/articles/s41598-026-85029-2",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Highly efficient alkaline methylene blue removal by a novel synthesized Ru(III) nano metal–organic framework",
-      "url": "https://www.nature.com/articles/s41598-026-85139-x",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Surface engineering of magnetic nanoparticles by acidic-basic polymer brushes for sustainable HMF synthesis",
-      "url": "https://www.nature.com/articles/s41598-026-85273-6",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Mining Chimeric Mass Spectra for Co-eluting Peptides and Proteoforms",
-      "url": "https://www.nature.com/articles/s42004-026-02319-6",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Selective radical reactions on metal surfaces",
-      "url": "https://www.nature.com/articles/s42004-026-02321-y",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Phonon-driven non-equilibrium triggers for thermal runaway in battery electrodes",
-      "url": "https://www.nature.com/articles/s43246-026-01449-7",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "An emergent shield for seawater electrolysis",
-      "url": "https://www.nature.com/articles/s44160-026-01239-6",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Turning up the heat on process integration",
-      "url": "https://www.nature.com/articles/s44286-026-00493-x",
       "published": "2026-12-21T00:00:00Z",
       "excerpt": ""
     }
