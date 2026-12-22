@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T14:50:57Z",
+  "updated": "2026-12-22T00:20:34Z",
   "max_items": 40,
   "feeds": [
     {
@@ -62,6 +62,22 @@
     }
   ],
   "items": [
+    {
+      "feed_id": "nature-news",
+      "source": "Nature",
+      "title": "US NSF pushes for fast-track PhDs for science students",
+      "url": "https://www.nature.com/articles/d41586-026-04133-5",
+      "published": "2026-12-21T00:00:00Z",
+      "excerpt": "The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability."
+    },
+    {
+      "feed_id": "nature-news",
+      "source": "Nature",
+      "title": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
+      "url": "https://www.nature.com/articles/d41586-026-04177-7",
+      "published": "2026-12-21T00:00:00Z",
+      "excerpt": "The company has already filed patent applications related to some of its early findings from the initiative."
+    },
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
@@ -155,6 +171,14 @@
       "source": "Nature (Chemistry)",
       "title": "Integrated screening of Lycium barbarum polyphenols as functional food ingredients for alleviating obesity-related lipid accumulation",
       "url": "https://www.nature.com/articles/s41538-026-01321-5",
+      "published": "2026-12-21T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Miscanthus lutarioriparius-derived xylo-oligosaccharides ameliorate T-2 toxin-induced lipid metabolism disorders and remodel the gut microbiota",
+      "url": "https://www.nature.com/articles/s41538-026-01326-0",
       "published": "2026-12-21T00:00:00Z",
       "excerpt": ""
     },
@@ -257,6 +281,22 @@
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
+      "title": "Microwave assisted synthesis of oxadiazole based bioactive analogs supported by In Vitro, in silico and DFT studies",
+      "url": "https://www.nature.com/articles/s41598-026-83318-4",
+      "published": "2026-12-21T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Interfacial interactions and property enhancement in poly(vinyl alcohol) composites reinforced with Borassus flabellifer L. flower cellulose ash",
+      "url": "https://www.nature.com/articles/s41598-026-84235-2",
+      "published": "2026-12-21T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
       "title": "Au@Ag alloy containing interior hotspots galvanically prepared on an in-vitro diagnostic material for ultrasensitive and rapid detection of plasticizers",
       "url": "https://www.nature.com/articles/s41598-026-84741-3",
       "published": "2026-12-21T00:00:00Z",
@@ -305,8 +345,24 @@
     {
       "feed_id": "nature-chemistry",
       "source": "Nature (Chemistry)",
+      "title": "Mining Chimeric Mass Spectra for Co-eluting Peptides and Proteoforms",
+      "url": "https://www.nature.com/articles/s42004-026-02319-6",
+      "published": "2026-12-21T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
       "title": "Selective radical reactions on metal surfaces",
       "url": "https://www.nature.com/articles/s42004-026-02321-y",
+      "published": "2026-12-21T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Phonon-driven non-equilibrium triggers for thermal runaway in battery electrodes",
+      "url": "https://www.nature.com/articles/s43246-026-01449-7",
       "published": "2026-12-21T00:00:00Z",
       "excerpt": ""
     },
@@ -324,62 +380,6 @@
       "title": "Turning up the heat on process integration",
       "url": "https://www.nature.com/articles/s44286-026-00493-x",
       "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Intramolecular loops control SARS-CoV-2 nucleocapsid protein self-association and nucleic acid binding dependent on phosphorylation",
-      "url": "https://www.nature.com/articles/s44298-026-00258-6",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "X-ray crystallographic fragment screening reveals novel and conformationally dynamic ligand-binding sites in Mycobacterium tuberculosis FtsZ",
-      "url": "https://www.nature.com/articles/s44511-026-00009-5",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "sciencedaily-pharmacology",
-      "source": "ScienceDaily",
-      "title": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261218015846.htm",
-      "published": "2026-12-20T13:24:00Z",
-      "excerpt": "A daily beetroot juice supplement may help protect pregnant women with chronic kidney disease and their babies from serious health complications. An early clinical trial found around 70% fewer…"
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Cryo-EM structure of native heterotetrameric vitellogenin from Bombyx mori reveals a glycosylated, cargo-loaded nanocage",
-      "url": "https://www.nature.com/articles/s41467-026-79585-4",
-      "published": "2026-12-20T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "MACE-MDP: a general dipole and polarizability model for organic molecules and materials",
-      "url": "https://www.nature.com/articles/s41467-026-80460-5",
-      "published": "2026-12-20T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Polymeric electron donor-acceptor complex-catalysis",
-      "url": "https://www.nature.com/articles/s41467-026-80604-7",
-      "published": "2026-12-20T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Catalytic Z-Selective Alkyne Semi-Hydrogenation Enabled by Scandium/Phosphorus Cooperation",
-      "url": "https://www.nature.com/articles/s41467-026-80847-4",
-      "published": "2026-12-20T00:00:00Z",
       "excerpt": ""
     }
   ]
