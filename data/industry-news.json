@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:54:39Z",
+  "updated": "2026-12-23T05:44:04Z",
   "max_items": 40,
   "feeds": [
     {
@@ -62,6 +62,54 @@
     }
   ],
   "items": [
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "IRE1 and PERK form multiple distinct complexes that interact with OST component RPN1 to regulate IRE1 RNase activity",
+      "url": "https://www.nature.com/articles/s41467-026-81251-8",
+      "published": "2026-12-23T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "A nanographene-like hydrogen-bonded organic framework for direct atomic visualization of molecular adsorption",
+      "url": "https://www.nature.com/articles/s41467-026-81315-9",
+      "published": "2026-12-23T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Sustainable spectrophotometric resolution of overlapped amlodipine–metoprolol spectra using mathematical signal processing: analytical performance and comprehensive sustainability assessment",
+      "url": "https://www.nature.com/articles/s41598-026-79532-9",
+      "published": "2026-12-23T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "A generalized q-deformed Eckart model for the spectroscopic and thermodynamic properties of diatomic molecules",
+      "url": "https://www.nature.com/articles/s41598-026-85285-2",
+      "published": "2026-12-23T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Competitive calcium and regulatory peptide binding suggest that the ETR1 GAF domain possibly acts as a regulatory node upstream of the key ethylene regulator EIN2",
+      "url": "https://www.nature.com/articles/s42003-026-11530-z",
+      "published": "2026-12-23T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Programmable reconfiguration of coacervates toward hierarchical synthetic cells",
+      "url": "https://www.nature.com/articles/s44431-026-00061-6",
+      "published": "2026-12-23T00:00:00Z",
+      "excerpt": ""
+    },
     {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
@@ -332,54 +380,6 @@
       "title": "Genetic perturbation-guided generation of bioactive compounds using scaffold-constrained deep generative models",
       "url": "https://www.nature.com/articles/s42004-026-02299-7",
       "published": "2026-12-22T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Copper-catalyzed reductive carbonylation with CO2 for aromatic esters and amides",
-      "url": "https://www.nature.com/articles/s42004-026-02327-6",
-      "published": "2026-12-22T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "A molecular sieve reshapes its guest",
-      "url": "https://www.nature.com/articles/s44286-026-00495-9",
-      "published": "2026-12-22T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Mitochondrial quality control in cardiomyopathy associated with obesity from dynamics to translational challenges",
-      "url": "https://www.nature.com/articles/s44325-026-00165-y",
-      "published": "2026-12-22T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "US NSF pushes for fast-track PhDs for science students",
-      "url": "https://www.nature.com/articles/d41586-026-04133-5",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": "The National Science Foundation wants students to enter the workforce faster — but critics question the plan’s viability."
-    },
-    {
-      "feed_id": "nature-news",
-      "source": "Nature",
-      "title": "Anthropic’s call for biological ‘conjecture’ collaborations comes under scrutiny",
-      "url": "https://www.nature.com/articles/d41586-026-04177-7",
-      "published": "2026-12-21T00:00:00Z",
-      "excerpt": "The company has already filed patent applications related to some of its early findings from the initiative."
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Structural basis of RNA polymerase III backtracking, intrinsic RNA cleavage and reactivation",
-      "url": "https://www.nature.com/articles/s41467-026-80479-8",
-      "published": "2026-12-21T00:00:00Z",
       "excerpt": ""
     }
   ]
