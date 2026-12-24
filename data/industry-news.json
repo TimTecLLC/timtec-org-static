@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T13:38:51Z",
+  "updated": "2026-12-24T22:42:07Z",
   "max_items": 40,
   "feeds": [
     {
@@ -14,17 +14,17 @@
       "id": "nature-news",
       "name": "Nature",
       "url": "https://www.nature.com/latest-news.rss",
-      "ok": true,
-      "items": 25,
-      "error": ""
+      "ok": false,
+      "items": 0,
+      "error": "HTTP Error 503: Backend is unhealthy"
     },
     {
       "id": "nature-chemical-biology",
       "name": "Nature Chemical Biology",
       "url": "https://www.nature.com/nchembio.rss",
-      "ok": true,
-      "items": 8,
-      "error": ""
+      "ok": false,
+      "items": 0,
+      "error": "HTTP Error 503: Backend is unhealthy"
     },
     {
       "id": "nature-chemistry",
@@ -38,9 +38,9 @@
       "id": "nature-biochemistry",
       "name": "Nature (Biochemistry)",
       "url": "https://www.nature.com/subjects/biochemistry.rss",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP Error 503: Backend is unhealthy"
+      "ok": true,
+      "items": 30,
+      "error": ""
     },
     {
       "id": "sciencedaily-pharmacology",
@@ -62,6 +62,22 @@
     }
   ],
   "items": [
+    {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
+      "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
+      "published": "2026-12-24T14:22:59Z",
+      "excerpt": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure. This…"
+    },
+    {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
+      "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+      "published": "2026-12-24T05:33:48Z",
+      "excerpt": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably…"
+    },
     {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
@@ -271,16 +287,16 @@
       "excerpt": ""
     },
     {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
       "title": "Effect of raw-milk fat reduction on the lipid composition and volatile compounds of yak-milk Qula",
       "url": "https://www.nature.com/articles/s41538-026-01315-3",
       "published": "2026-12-23T00:00:00Z",
       "excerpt": ""
     },
     {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
       "title": "Aroma evolution and sensory validation identify key contributors to cooked off-flavor in thermally treated pomegranate juice",
       "url": "https://www.nature.com/articles/s41538-026-01340-2",
       "published": "2026-12-23T00:00:00Z",
@@ -363,22 +379,6 @@
       "source": "Nature (Chemistry)",
       "title": "Synthesis of a new thiazole derivative and its exploratory fluorescence and electrochemical studies of selected nitroaromatics",
       "url": "https://www.nature.com/articles/s41598-026-84598-6",
-      "published": "2026-12-23T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "A generalized q-deformed Eckart model for the spectroscopic and thermodynamic properties of diatomic molecules",
-      "url": "https://www.nature.com/articles/s41598-026-85285-2",
-      "published": "2026-12-23T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Molecular dynamics study of wettability on nonpolar and polar ZnO surfaces modified by oxygen vacancies, hydrogenation, and water monolayer",
-      "url": "https://www.nature.com/articles/s41598-026-85344-8",
       "published": "2026-12-23T00:00:00Z",
       "excerpt": ""
     }
