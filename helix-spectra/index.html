@@ -152,7 +152,7 @@
             LC-MS Portfolio (4)
           </button>
           <button type="button" data-view="scanned" class="tab-btn px-3 py-1.5 text-xs sm:text-sm font-medium rounded-lg border border-gray-200 text-gray-700 hover:bg-gray-50">
-            Scanned Spectra (471)
+            Scanned Spectra (2,582)
           </button>
         </nav>
       </div>
@@ -204,7 +204,7 @@
             <p class="text-xs text-gray-600">1H NMR (DMSO-d6) · C<sub>29</sub>H<sub>28</sub>N<sub>6</sub>O · MW 476.59</p>
           </div>
           <div class="w-full relative">
-            <canvas id="canvas-ST50350428" class="spec-canvas" style="height: 455px;" width="347" height="455"></canvas>
+            <canvas id="canvas-ST50350428" class="spec-canvas" style="height: 520px;" width="347" height="455"></canvas>
           </div>
           <div class="mt-2 pt-2 border-t border-gray-100 w-full flex flex-col items-center text-xs text-gray-600">
             <div class="flex items-center gap-1.5 font-medium text-gray-800">
@@ -299,7 +299,7 @@
               </div>
               <span id="insp-badge" class="mono text-xs px-2.5 py-1 rounded-full bg-teal-50 text-teal-800 border border-teal-200"></span>
             </div>
-            <canvas id="canvas-inspector-main" class="spec-canvas" style="height: 460px;"></canvas>
+            <canvas id="canvas-inspector-main" class="spec-canvas" style="height: 540px;"></canvas>
           </div>
 
           <div class="bg-white rounded-xl border border-gray-200 p-4">
@@ -424,6 +424,63 @@
       .ss-plot { height: 520px; margin: 4px 8px 8px; }
       .ss-empty { padding: 60px 20px; text-align: center; color: #6b7280; font-size: 14px; }
       .ss-hint { font-size: 11px; color: #6b7280; padding: 0 16px 12px; }
+      /* Scanned Spectra: peaks & integrals redesign */
+      .ss-card { min-width: 0; }
+      .ss-controls { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; padding: 10px 16px 0; }
+      .ss-controls[hidden], .ss-table[hidden] { display: none; }
+      .ss-seg { display: inline-flex; border: 1px solid #d1d5db; border-radius: 8px; overflow: hidden; background: #fff; }
+      .ss-seg button { border: 0; background: #fff; padding: 5px 11px; font-size: 12px; font-weight: 600; color: #374151; cursor: pointer; }
+      .ss-seg button + button { border-left: 1px solid #d1d5db; }
+      .ss-seg button.on { background: #0f766e; color: #fff; }
+      .ss-tog { border: 1px solid #d1d5db; border-radius: 8px; background: #fff; padding: 5px 11px; font-size: 12px; font-weight: 600; color: #6b7280; cursor: pointer; }
+      .ss-tog.on { border-color: #0f766e; background: #f0fdfa; color: #115e59; }
+      .ss-tog.on::before { content: "\2713 "; }
+      .ss-cal { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; color: #4b5563; margin-left: 2px; }
+      .ss-cal button { border: 1px solid #d1d5db; border-radius: 6px; background: #fff; padding: 4px 8px; font: 600 12px 'JetBrains Mono', ui-monospace, monospace; color: #374151; cursor: pointer; }
+      .ss-cal button.on { border-color: #b45309; background: #fffbeb; color: #92400e; }
+      .ss-table { padding: 4px 16px 14px; }
+      .ss-table-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; margin: 6px 0 6px; }
+      .ss-table-head h3 { margin: 0; font-size: 14px; font-weight: 700; color: #111827; font-family: 'Source Sans 3', sans-serif; }
+      .ss-table-head span { font-size: 12px; color: #4b5563; }
+      .ss-tscroll { overflow-x: auto; border: 1px solid #e5e7eb; border-radius: 10px; }
+      .ss-tbl { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+      .ss-tbl th { text-align: left; font-weight: 600; color: #4b5563; background: #f9fafb; padding: 7px 10px; border-bottom: 1px solid #e5e7eb; white-space: nowrap; }
+      .ss-tbl td { padding: 6px 10px; border-bottom: 1px solid #f3f4f6; color: #111827; vertical-align: top; }
+      .ss-tbl th.num, .ss-tbl td.num { text-align: right; }
+      .ss-tbl tbody tr { cursor: pointer; }
+      .ss-tbl tbody tr:hover { background: #f9fafb; }
+      .ss-tbl tbody tr.sel { background: #fffbeb; box-shadow: inset 3px 0 0 #d97706; }
+      .ss-tbl tbody tr:focus-visible { outline: 3px solid #0f766e; outline-offset: -3px; }
+      .ss-refbadge { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 8px; border-radius: 999px; background: #fffbeb; color: #92400e; border: 1px solid #fde68a; white-space: nowrap; }
+      .ss-setref { font-size: 11.5px; color: #0f766e; text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
+      .ss-table-note { font-size: 11.5px; color: #6b7280; margin: 6px 0 0; }
+      @media (max-width: 900px) {
+        .ss-list { max-height: 250px; }
+        .ss-plot { height: 440px; }
+        #ss-plot-card { scroll-margin-top: 8px; }
+      }
+      @media (max-width: 640px) {
+        .ss-plot { height: 400px; margin: 4px 2px 6px; }
+        .ss-controls { padding: 8px 10px 0; }
+        .ss-table { padding: 4px 8px 12px; }
+        .ss-tbl th, .ss-tbl td { padding: 6px 7px; }
+        .ss-tbl { font-size: 11.5px; }
+        .ss-tbl .mono { white-space: nowrap; }
+        .ss-tscroll { overflow-x: hidden; }
+        .ss-tbl { table-layout: fixed; }
+        .ss-tbl th, .ss-tbl td { padding: 6px 4px; }
+        .ss-tbl th { white-space: normal; }
+        .ss-tbl th:first-child, .ss-tbl td:first-child { width: 26px; }
+        .ss-tbl th:nth-child(2), .ss-tbl td:nth-child(2) { width: 84px; }
+        .ss-tbl th:nth-child(4), .ss-tbl td:nth-child(4) { width: 58px; }
+        .ss-tbl th:nth-child(5), .ss-tbl td:nth-child(5) { width: 42px; }
+        .ss-tbl td.peaks { white-space: normal; min-width: 0; }
+        .ss-tbl th:last-child, .ss-tbl td:last-child { display: none; }
+        .ss-tbl tbody tr.ref td:first-child::after { content: "ref"; display: block; font: 600 9.5px 'Source Sans 3', sans-serif; color: #92400e; }
+        .ss-plot .modebar-container { display: none !important; }
+        .ss-table-head span { font-size: 11px; }
+        .ss-item { padding: 7px 12px; }
+      }
     </style>
     <section id="view-scanned" class="mt-5 hidden" aria-labelledby="ss-title">
       <div class="ss-wrap">
@@ -443,14 +500,16 @@
           </div>
           <div id="ss-list" class="ss-list" role="listbox" aria-label="Scanned spectra"></div>
         </div>
-        <div class="ss-card">
+        <div class="ss-card" id="ss-plot-card">
           <div class="ss-plot-head">
             <h2 id="ss-ptitle" class="mono">Select a spectrum</h2>
             <span id="ss-pmeta" class="ss-meta"></span>
           </div>
-          <div class="ss-note">Digitized from scanned spectrum; for reference only.</div>
+          <div class="ss-note" id="ss-note">Digitized from scanned spectrum; for reference only.</div>
+          <div id="ss-controls" class="ss-controls" hidden></div>
           <div id="ss-plot" class="ss-plot"><div class="ss-empty">Pick a TimTec ID on the left to open its digitized trace.</div></div>
           <div class="ss-hint">Drag to zoom, double-click to reset, shift-drag or use the toolbar to pan. Y axis is relative intensity (0–1).</div>
+          <div id="ss-table" class="ss-table" hidden></div>
         </div>
       </div>
     </section>
@@ -831,8 +890,9 @@ function renderHelixSpectraPanel(canvas, compoundId, rotKey, opts = {}) {
   const scale = molMaxSpan / (MOL_EXTENTS[compoundId] * 1.08);
 
   const padL = 24, padR = 24;
-  const specBaseY = H - 36;
-  const specTopY = H * 0.65;
+  const nmrView = comp.mode === 'NMR' && !isChrom;
+  const specBaseY = H - (nmrView ? 76 : 36);
+  const specTopY = H * (nmrView ? (rotKey === 'inspector' ? 0.55 : 0.57) : 0.65);
   const specH = specBaseY - specTopY;
   const xToPx = (val) => padL + ((val - xMin) / (xMax - xMin)) * (W - padL - padR);
 
@@ -1020,6 +1080,12 @@ function renderHelixSpectraPanel(canvas, compoundId, rotKey, opts = {}) {
   ctx.restore();
 
   // -----------------------------------------------------------------------
+  // LAYER 3b: 1H NMR integral intervals (brackets + stepped integral curve)
+  // -----------------------------------------------------------------------
+  const nmrRegions = nmrView ? nmrIntegralRegions(comp) : [];
+  if (nmrRegions.length) drawNmrIntegrals(ctx, comp, nmrRegions, xToPx, specBaseY, specH, padL, W - padR, activeTag);
+
+  // -----------------------------------------------------------------------
   // LAYER 4: Helix Spectra Diamond Signal Markers + Hit Targets
   // -----------------------------------------------------------------------
   const hits = [];
@@ -1045,6 +1111,7 @@ function renderHelixSpectraPanel(canvas, compoundId, rotKey, opts = {}) {
     }
   }
   state.hitTargets[rotKey] = hits;
+  if (nmrView) drawNmrPpmLabels(ctx, comp, visiblePeaks, xToPx, specBaseY, specH, padL, W - padR, activePeakId);
 
   // -----------------------------------------------------------------------
   // LAYER 5: X-Axis & Ticks (Clean Publication Styling)
@@ -1071,9 +1138,136 @@ function renderHelixSpectraPanel(canvas, compoundId, rotKey, opts = {}) {
   }
   ctx.font = '500 11px Inter, sans-serif';
   ctx.fillStyle = '#374151';
-  ctx.fillText(xLabel, W * 0.5, H - 5);
+  if (nmrView) { ctx.textAlign = 'right'; ctx.fillText(xLabel, W - padR, H - 4); }
+  else ctx.fillText(xLabel, W * 0.5, H - 5);
   ctx.restore();
 
+  ctx.restore();
+}
+
+// =========================================================================
+// 4b. 1H NMR PEAK LABELS & INTEGRAL INTERVALS (featured Helix Spectra views)
+// =========================================================================
+// Integral regions come from the assignment table: a peak whose integral reads
+// "in X" belongs to the region opened by the preceding peak with integral X.
+function nmrIntegralRegions(comp) {
+  if (comp._nmrRegions) return comp._nmrRegions;
+  const regions = [];
+  let cur = null;
+  for (const p of comp.peaks) {
+    const s = String(p.integral || '');
+    if (/^in\s/i.test(s)) { if (cur) cur.peaks.push(p); continue; }
+    const m = s.match(/^(\d+(?:\.\d+)?)/);
+    if (!m || /solvent|excluded|overlapped|not resolved/i.test(s)) { cur = null; continue; }
+    cur = { value: parseFloat(m[1]), text: m[1], peaks: [p] };
+    regions.push(cur);
+  }
+  for (const r of regions) {
+    const xs = r.peaks.map(p => p.x);
+    const w = Math.max(...r.peaks.map(p => p.w || 0.04));
+    r.hi = Math.max(...xs) + 2.2 * w;
+    r.lo = Math.min(...xs) - 2.2 * w;
+  }
+  comp._nmrRegions = regions;
+  return regions;
+}
+
+function drawNmrIntegrals(ctx, comp, regions, xToPx, baseY, specH, xL, xR, activeTag) {
+  const curveBase = baseY - specH - 14;
+  const curveH = Math.max(14, specH * 0.20);
+  const xMin = comp.xMin, xMax = comp.xMax;
+  const weights = regions.map(r => r.peaks.reduce((q, z) => q + z.h, 0) || 1);
+  const F = (x, p) => 0.5 + Math.atan((x - p.x) / (p.w || 0.04)) / Math.PI;
+  const N = 480;
+  const vals = [];
+  for (let s = 0; s <= N; s++) {
+    const xv = xMin + (s / N) * (xMax - xMin); // left (downfield) to right
+    let acc = 0;
+    regions.forEach((r, k) => {
+      for (const p of r.peaks) {
+        const frac = (F(xMin, p) - F(xv, p)) / Math.max(1e-9, F(xMin, p) - F(xMax, p));
+        acc += r.value * (p.h / weights[k]) * Math.min(1, Math.max(0, frac));
+      }
+    });
+    vals.push([xToPx(xv), acc]);
+  }
+  const maxAcc = Math.max(...vals.map(q => q[1])) || 1;
+  ctx.save();
+  ctx.beginPath();
+  vals.forEach((q, i) => {
+    const y = curveBase - curveH * (q[1] / maxAcc);
+    if (i === 0) ctx.moveTo(q[0], y); else ctx.lineTo(q[0], y);
+  });
+  ctx.strokeStyle = 'rgba(180, 83, 9, 0.75)';
+  ctx.lineWidth = 1.1;
+  ctx.stroke();
+  ctx.restore();
+
+  // Interval brackets under the baseline (axis ticks sit at baseY + 18)
+  const by = baseY + 31;
+  ctx.save();
+  ctx.font = '600 9.5px JetBrains Mono, monospace';
+  ctx.textAlign = 'center';
+  const placed = [];
+  for (const r of regions) {
+    const xa = xToPx(r.hi), xb = xToPx(r.lo);
+    const linked = activeTag && r.peaks.some(p => p.tag === activeTag);
+    const col = linked ? '#0f766e' : '#0d9488';
+    ctx.strokeStyle = col;
+    ctx.lineWidth = linked ? 1.8 : 1.1;
+    ctx.beginPath();
+    ctx.moveTo(xa, by - 3.5); ctx.lineTo(xa, by); ctx.lineTo(xb, by); ctx.lineTo(xb, by - 3.5);
+    ctx.stroke();
+    const label = r.value.toFixed(2);
+    const cx = (xa + xb) / 2, tw = ctx.measureText(label).width;
+    let ly = by + 11;
+    if (placed.some(q => Math.abs(q.cx - cx) < (q.tw + tw) / 2 + 3 && q.ly === ly)) ly += 10;
+    placed.push({ cx, tw, ly });
+    ctx.fillStyle = linked ? '#0f766e' : '#115e59';
+    ctx.fillText(label, cx, ly);
+  }
+  ctx.restore();
+}
+
+function drawNmrPpmLabels(ctx, comp, peaks, xToPx, baseY, specH, xL, xR, activePeakId) {
+  ctx.save();
+  const fs = 9.5;
+  ctx.font = '500 ' + fs + 'px JetBrains Mono, monospace';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  const placed = [];
+  const diamonds = peaks.map(p => ({ x: xToPx(p.x), y: baseY - p.h * specH - 7 }));
+  if (activePeakId) {
+    const ap = peaks.find(p => p.id === activePeakId);
+    if (ap) { const ax = xToPx(ap.x); const ay = baseY - ap.h * specH - 7 - 8; placed.push({ x0: ax - 15, x1: ax + 15, y0: ay - 10, y1: ay + 2 }); }
+  }
+  const order = peaks.filter(p => p.id !== activePeakId && p.h >= 0.08).sort((a, b) => b.h - a.h);
+  for (const p of order) {
+    const px = xToPx(p.x);
+    if (px < xL || px > xR) continue;
+    const dTop = baseY - p.h * specH - 7 - 5.5;
+    const txt = p.x.toFixed(2);
+    const len = ctx.measureText(txt).width;
+    let ok = false, cy = 0;
+    for (let lv = 0; lv < 7 && !ok; lv++) {
+      const bottom = dTop - 4 - lv * 7;
+      const c = bottom - len / 2;
+      const box = { x0: px - fs * 0.55, x1: px + fs * 0.55, y0: c - len / 2 - 1, y1: bottom + 1 };
+      const clashLabel = placed.some(q => !(box.x1 + 1.5 < q.x0 || box.x0 - 1.5 > q.x1 || box.y1 < q.y0 || box.y0 > q.y1));
+      const clashDiamond = diamonds.some(d => d.x > box.x0 - 4 && d.x < box.x1 + 4 && d.y > box.y0 - 4 && d.y < box.y1 + 4);
+      if (!clashLabel && !clashDiamond) { cy = c; placed.push(box); ok = true; }
+    }
+    if (!ok) continue;
+    ctx.save();
+    ctx.translate(px, cy);
+    ctx.rotate(-Math.PI / 2);
+    ctx.lineWidth = 3;
+    ctx.strokeStyle = 'rgba(255,255,255,0.92)';
+    ctx.strokeText(txt, 0, 0);
+    ctx.fillStyle = p.cls === 'nonanalyte' ? '#b91c1c' : '#374151';
+    ctx.fillText(txt, 0, 0);
+    ctx.restore();
+  }
   ctx.restore();
 }
 
@@ -1619,8 +1813,13 @@ window.addEventListener('load', () => {
 
 <script>
 // ===== Scanned Spectra tab (digitized traces, lazy-loaded per file) =====
+// Peak picks, relative integrals and the smoothed display curve are computed in the
+// browser from the digitized trace; they are estimates for reference only.
 (function () {
-  var SS = { index: null, filter: 'all', q: '', cur: null, plotly: null, loading: null };
+  var SS = { index: null, filter: 'all', q: '', cur: null, plotly: null, loading: null,
+             trace: null, analysis: null, sel: -1, refIdx: -1, refVal: 1,
+             smooth: true, labels: true, integrals: true, drawn: false };
+  var MONO = 'JetBrains Mono, ui-monospace, monospace';
   function $(id) { return document.getElementById(id); }
   function loadPlotly() {
     if (window.Plotly) return Promise.resolve();
@@ -1628,6 +1827,11 @@ window.addEventListener('load', () => {
       var s = document.createElement('script'); s.src = 'vendor/plotly-basic.min.js'; s.onload = res; s.onerror = rej; document.head.appendChild(s);
     });
     return SS.plotly;
+  }
+  function fmtCount(n) { return Number(n).toLocaleString('en-US'); }
+  function setTabCount(n) {
+    var b = document.querySelector('.tab-btn[data-view="scanned"]');
+    if (b && isFinite(n) && n > 0) b.textContent = 'Scanned Spectra (' + fmtCount(n) + ')';
   }
   function show(on) {
     $('view-scanned').classList.toggle('hidden', !on);
@@ -1638,9 +1842,15 @@ window.addEventListener('load', () => {
   });
   function init() {
     if (SS.loading) return SS.loading;
-    SS.loading = fetch('scanned/traces/index.json').then(function (r) { return r.json(); }).then(function (ix) { SS.index = ix; renderList(); });
+    SS.loading = fetch('scanned/traces/index.json').then(function (r) { return r.json(); }).then(function (ix) {
+      SS.index = ix; setTabCount(ix.length); renderList();
+    }).catch(function () { SS.loading = null; });
     return SS.loading;
   }
+  // Keep the tab count in sync with the archive manifest on every page load.
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { init(); });
+  else init();
+
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function matches(it) {
     if (SS.filter === 'NMR' && it.type.indexOf('NMR') < 0) return false;
@@ -1649,14 +1859,14 @@ window.addEventListener('load', () => {
   }
   function renderList() {
     var items = SS.index.filter(matches);
-    $('ss-count').textContent = items.length + ' of ' + SS.index.length;
+    $('ss-count').textContent = fmtCount(items.length) + ' of ' + fmtCount(SS.index.length);
     var html = items.slice(0, 600).map(function (it) {
       var lc = it.type.indexOf('LC') === 0;
-      return '<button type="button" role="option" class="ss-item' + (SS.cur === it.f ? ' on' : '') + '" data-ssfile="' + esc(it.f) + '">' +
+      return '<button type="button" role="option" aria-selected="' + (SS.cur === it.f ? 'true' : 'false') + '" class="ss-item' + (SS.cur === it.f ? ' on' : '') + '" data-ssfile="' + esc(it.f) + '">' +
         '<span class="ss-id">' + esc(it.id) + '</span><span class="ss-badge' + (lc ? ' lc' : '') + '">' + esc(it.type) + '</span>' +
         '<span class="ss-date">' + esc(it.received) + '</span></button>';
     }).join('');
-    if (items.length > 600) html += '<div class="ss-empty">' + (items.length - 600) + ' more: refine the search.</div>';
+    if (items.length > 600) html += '<div class="ss-empty">' + fmtCount(items.length - 600) + ' more: refine the search.</div>';
     if (!items.length) html = '<div class="ss-empty">No matching TimTec ID.</div>';
     $('ss-list').innerHTML = html;
   }
@@ -1669,27 +1879,498 @@ window.addEventListener('load', () => {
     });
   });
   $('ss-list').addEventListener('click', function (e) {
-    var b = e.target.closest('[data-ssfile]'); if (b) openTrace(b.getAttribute('data-ssfile'));
+    var b = e.target.closest('[data-ssfile]'); if (b) openTrace(b.getAttribute('data-ssfile'), true);
   });
-  function openTrace(f) {
+
+  // ---------------------------------------------------------------- analysis
+  function median(arr) {
+    var a = Array.prototype.slice.call(arr).sort(function (p, q) { return p - q; });
+    var m = a.length >> 1;
+    return a.length ? (a.length % 2 ? a[m] : (a[m - 1] + a[m]) / 2) : 0;
+  }
+  function gauss(y, sigmaPts) {
+    var n = y.length, r = Math.max(1, Math.ceil(3 * sigmaPts)), k = [], s = 0, i, j;
+    for (i = -r; i <= r; i++) { var v = Math.exp(-0.5 * (i / sigmaPts) * (i / sigmaPts)); k.push(v); s += v; }
+    for (i = 0; i < k.length; i++) k[i] /= s;
+    var out = new Float64Array(n);
+    for (i = 0; i < n; i++) {
+      var acc = 0;
+      for (j = -r; j <= r; j++) { var q = i + j; if (q < 0) q = 0; else if (q >= n) q = n - 1; acc += y[q] * k[j + r]; }
+      out[i] = acc;
+    }
+    return out;
+  }
+  // Display-only smoothing: light Gaussian (sigma in x-units), with peak heights restored
+  // toward the digitized plateau tops and capped by the local digitized envelope.
+  function smoothTrace(x, y, sigmaX) {
+    var n = y.length, d = Math.abs(x[1] - x[0]) || 1, sp = Math.max(0.8, sigmaX / d);
+    var s = gauss(y, sp), i, j;
+    var tops = [];
+    i = 0;
+    while (i < n) {
+      j = i;
+      while (j + 1 < n && y[j + 1] === y[i]) j++;
+      var left = i > 0 ? y[i - 1] : -Infinity, right = j + 1 < n ? y[j + 1] : -Infinity;
+      if (y[i] >= left && y[i] >= right && (y[i] > left || y[i] > right)) tops.push([i, j, y[i]]);
+      i = j + 1;
+    }
+    var g = new Float64Array(n); for (i = 0; i < n; i++) g[i] = 1;
+    tops.forEach(function (t) {
+      var a = t[0], b = t[1], h = t[2], seg = 0, q;
+      for (q = a; q <= b; q++) if (s[q] > seg) seg = s[q];
+      if (seg <= 1e-9 || h <= seg) return;
+      var kk = Math.min(h / seg, 1.6), c = (a + b) / 2, half = (b - a) / 2, sigp = Math.max(half, 1.2 * sp);
+      var lo = Math.max(0, Math.floor(c - 4 * sigp)), hi = Math.min(n - 1, Math.ceil(c + 4 * sigp));
+      for (q = lo; q <= hi; q++) {
+        var dist = Math.max(0, Math.abs(q - c) - half);
+        var gv = 1 + (kk - 1) * Math.exp(-0.5 * (dist / sigp) * (dist / sigp));
+        if (gv > g[q]) g[q] = gv;
+      }
+    });
+    var w = 2, out = new Float64Array(n);
+    for (i = 0; i < n; i++) {
+      var env = -Infinity;
+      for (j = Math.max(0, i - w); j <= Math.min(n - 1, i + w); j++) if (y[j] > env) env = y[j];
+      var v = s[i] * g[i];
+      out[i] = Math.min(v, Math.max(env, s[i]));
+    }
+    return out;
+  }
+  // Local maxima with prominence filtering. Returns [{ i, x, h, prom }]
+  function pickPeaks(x, y, s, minProm, minHeight, minDistX) {
+    var n = s.length, d = Math.abs(x[1] - x[0]) || 1, cand = [], i;
+    for (i = 1; i < n - 1; i++) {
+      if (s[i] > s[i - 1] && s[i] >= s[i + 1]) {
+        var j = i; while (j + 1 < n - 1 && s[j + 1] === s[i]) j++;
+        cand.push(Math.round((i + j) / 2)); i = j;
+      }
+    }
+    var res = [];
+    cand.forEach(function (p) {
+      if (s[p] < minHeight) return;
+      var lmin = s[p], rmin = s[p], q;
+      for (q = p - 1; q >= 0; q--) { if (s[q] > s[p]) break; if (s[q] < lmin) lmin = s[q]; }
+      for (q = p + 1; q < n; q++) { if (s[q] > s[p]) break; if (s[q] < rmin) rmin = s[q]; }
+      var prom = s[p] - Math.max(lmin, rmin);
+      if (prom < minProm) return;
+      var h = y[p];
+      for (q = Math.max(0, p - 2); q <= Math.min(n - 1, p + 2); q++) if (y[q] > h) h = y[q];
+      res.push({ i: p, x: x[p], h: h, hs: s[p], prom: prom });
+    });
+    // distance filter: keep the more prominent of close pairs
+    var dist = Math.max(1, Math.round(minDistX / d));
+    res.sort(function (a, b) { return b.prom - a.prom; });
+    var keep = [];
+    res.forEach(function (p) { if (keep.every(function (k) { return Math.abs(k.i - p.i) >= dist; })) keep.push(p); });
+    keep.sort(function (a, b) { return a.i - b.i; });
+    return keep;
+  }
+  function trapz(x, y, a, b) {
+    var s = 0; for (var i = a; i < b; i++) s += 0.5 * (y[i] + y[i + 1]) * Math.abs(x[i + 1] - x[i]);
+    return s;
+  }
+  function analyzeNMR(x, y) {
+    var n = y.length, d = Math.abs(x[1] - x[0]) || 1;
+    var base = median(y), noise = 1.4826 * median(Array.prototype.map.call(y, function (v) { return Math.abs(v - base); }));
+    var yc = new Float64Array(n), i;
+    for (i = 0; i < n; i++) yc[i] = Math.max(0, y[i] - base);
+    var s = gauss(yc, Math.max(0.8, 0.008 / d));
+    var thr = Math.max(0.02, 8 * noise);
+    var peaks = pickPeaks(x, yc, s, Math.max(0.015, 8 * noise), thr, 0.012);
+    var low = Math.max(0.006, 3 * noise), gap = Math.max(1, Math.round(0.06 / d));
+    var regs = [], inR = false, a = 0;
+    for (i = 0; i < n; i++) {
+      if (s[i] > low) { if (!inR) { inR = true; a = i; } }
+      else if (inR) { inR = false; pushReg(a, i - 1); }
+    }
+    if (inR) pushReg(a, n - 1);
+    function pushReg(a, b) {
+      if (regs.length && a - regs[regs.length - 1][1] <= gap) regs[regs.length - 1][1] = b;
+      else regs.push([a, b]);
+    }
+    var regions = [];
+    regs.forEach(function (r) {
+      var inside = peaks.filter(function (p) { return p.i >= r[0] && p.i <= r[1]; });
+      if (!inside.length) return;
+      var a2 = Math.max(0, r[0] - 1), b2 = Math.min(n - 1, r[1] + 1);
+      var tops = inside.slice().sort(function (p, q) { return q.prom - p.prom; }).slice(0, 6).map(function (p) { return p.x; }).sort(function (p, q) { return q - p; });
+      regions.push({ a: a2, b: b2, lo: Math.min(x[a2], x[b2]), hi: Math.max(x[a2], x[b2]), area: trapz(x, yc, a2, b2),
+                     peaks: tops, allPeaks: inside, h: Math.max.apply(null, inside.map(function (p) { return p.h; })) });
+    });
+    var tot = regions.reduce(function (s, r) { return s + r.area; }, 0) || 1;
+    regions = regions.filter(function (r) { return r.area / tot >= 0.008 && isFinite(r.area); });
+    tot = regions.reduce(function (s, r) { return s + r.area; }, 0) || 1;
+    regions.forEach(function (r) { r.pct = 100 * r.area / tot; });
+    // display order: high ppm (left) to low ppm (right)
+    regions.sort(function (p, q) { return q.hi - p.hi; });
+    // default reference: smallest region that is not a minor signal (< 25% of the median area)
+    var refIdx = 0;
+    if (regions.length) {
+      var med = median(regions.map(function (r) { return r.area; }));
+      var pool = regions.map(function (r, k) { return k; }).filter(function (k) { return regions[k].area >= 0.25 * med; });
+      if (!pool.length) pool = regions.map(function (r, k) { return k; });
+      refIdx = pool.reduce(function (best, k) { return regions[k].area < regions[best].area ? k : best; }, pool[0]);
+    }
+    // stepped integral curve: cumulative integral from high ppm to low ppm
+    var cum = new Float64Array(n), acc = 0;
+    for (i = n - 1; i >= 0; i--) {
+      var inc = 0;
+      for (var k = 0; k < regions.length; k++) {
+        var r = regions[k];
+        if (i >= r.a && i < r.b) { inc = 0.5 * (yc[i] + yc[i + 1]) * Math.abs(x[i + 1] - x[i]); break; }
+      }
+      acc += inc; cum[i] = acc;
+    }
+    cum[n - 1] = regions.length ? cum[n - 2] : 0;
+    return { base: base, yc: yc, peaks: peaks, regions: regions, refIdx: refIdx, cum: cum, total: acc };
+  }
+  function analyzeMS(x, y) {
+    var n = y.length, d = Math.abs(x[1] - x[0]) || 1;
+    var base = median(y);
+    var yc = new Float64Array(n); for (var i = 0; i < n; i++) yc[i] = Math.max(0, y[i] - base);
+    var s = gauss(yc, 1.0);
+    var peaks = pickPeaks(x, yc, s, 0.02, 0.02, Math.max(0.3, 2 * d));
+    var mx = Math.max.apply(null, Array.prototype.slice.call(yc)) || 1;
+    peaks.forEach(function (p) { p.rel = 100 * p.h / mx; });
+    var top = peaks.slice().sort(function (a, b) { return b.h - a.h; }).slice(0, 12).sort(function (a, b) { return a.x - b.x; });
+    var basePeak = peaks.reduce(function (b, p) { return !b || p.h > b.h ? p : b; }, null);
+    return { base: base, yc: yc, peaks: peaks, top: top, basePeak: basePeak };
+  }
+
+  // ---------------------------------------------------------------- plotting
+  function isMobile() { return window.innerWidth < 640; }
+  // Places labels without overlap using axis-aligned boxes in pixels (x from the left of the plot area).
+  function labelPlacer(pxOf) {
+    var placed = [];
+    function hits(b) {
+      return placed.some(function (p) { return !(b.x1 + 2 < p.x0 || b.x0 - 2 > p.x1 || b.y1 + 1 < p.y0 || b.y0 - 1 > p.y1); });
+    }
+    return {
+      // Vertical (rotated) label whose bottom sits at data-y y0; tries `levels` upward steps.
+      vertical: function (xv, y0, w, h, step, levels, yMax, yOf) {
+        var cx = pxOf(xv);
+        for (var lv = 0; lv < levels; lv++) {
+          var yb = y0 + lv * step;
+          var top = yb + h;
+          if (top > yMax) return null;
+          var b = { x0: cx - w / 2, x1: cx + w / 2, y0: yOf(yb), y1: yOf(top) };
+          if (b.y0 > b.y1) { var t = b.y0; b.y0 = b.y1; b.y1 = t; }
+          if (!hits(b)) { placed.push(b); return yb; }
+        }
+        return null;
+      },
+      // Horizontal label hanging below data-y y0; tries `levels` downward steps.
+      below: function (xv, y0, w, h, step, levels, yOf) {
+        var cx = pxOf(xv);
+        for (var lv = 0; lv < levels; lv++) {
+          var yt = y0 - lv * step;
+          var b = { x0: cx - w / 2, x1: cx + w / 2, y0: yOf(yt), y1: yOf(yt - h) };
+          if (b.y0 > b.y1) { var t = b.y0; b.y0 = b.y1; b.y1 = t; }
+          if (!hits(b)) { placed.push(b); return yt; }
+        }
+        return null;
+      },
+      reserve: function (xv, w, ya, yb, yOf) {
+        var cx = pxOf(xv);
+        var b = { x0: cx - w / 2, x1: cx + w / 2, y0: yOf(ya), y1: yOf(yb) };
+        if (b.y0 > b.y1) { var t = b.y0; b.y0 = b.y1; b.y1 = t; }
+        placed.push(b);
+      }
+    };
+  }
+  function pxPerUnitY(el, ml, yRange) {
+    var h = (el.clientHeight || 480) - 10 - 46;
+    return h / (Math.abs(yRange[1] - yRange[0]) || 1);
+  }
+  function currentXRange(el, fallback, reversed) {
+    var r = el._fullLayout && el._fullLayout.xaxis && el._fullLayout.xaxis.range;
+    if (r && isFinite(r[0]) && isFinite(r[1])) return [r[0], r[1]];
+    return reversed ? [fallback[1], fallback[0]] : [fallback[0], fallback[1]];
+  }
+  function plotWidth(el, ml, mr) { return Math.max(50, (el.clientWidth || 600) - ml - mr); }
+
+  function relIntegral(r) {
+    var ref = SS.analysis.regions[SS.refIdx];
+    if (!ref || !(ref.area > 0)) return NaN;
+    return SS.refVal * r.area / ref.area;
+  }
+  function fmtInt(v) { return isFinite(v) ? v.toFixed(2) : '\u2013'; }
+
+  function drawNMR(keepView) {
+    var el = $('ss-plot'), T = SS.trace, A = SS.analysis, mob = isMobile();
+    var x = T.x, n = x.length;
+    var xmin = Math.min(x[0], x[n - 1]), xmax = Math.max(x[0], x[n - 1]);
+    var ml = mob ? 40 : 56, mr = mob ? 10 : 16;
+    var yTop = SS.labels ? (SS.integrals ? 1.86 : 1.50) : (SS.integrals ? 1.46 : 1.08);
+    var yBot = SS.integrals ? -0.21 : -0.03;
+    var traces = [];
+    var yDisp = SS.smooth ? T.ys : T.y;
+    traces.push({ x: x, y: yDisp, type: 'scatter', mode: 'lines', name: SS.smooth ? 'Smoothed' : 'Raw',
+      line: { color: '#0f766e', width: 1.3, shape: 'linear' },
+      hovertemplate: '%{x:.3f} ppm<br>rel. %{y:.3f}<extra></extra>' });
+    var shapes = [], ann = [];
+    var xr = keepView ? currentXRange(el, [xmin, xmax], true) : [xmax, xmin];
+    var pw = plotWidth(el, ml, mr);
+    // visible subset for labels
+    var vLo = Math.min(xr[0], xr[1]), vHi = Math.max(xr[0], xr[1]);
+    var frac = Math.min(1, (vHi - vLo) / (xmax - xmin || 1));
+    var pwVis = pw / (frac || 1); // px per full span equivalent
+    if (SS.integrals && A.regions.length) {
+      // tinted bands + brackets
+      A.regions.forEach(function (r, k) {
+        var sel = k === SS.sel;
+        shapes.push({ type: 'rect', xref: 'x', yref: 'paper', x0: r.lo, x1: r.hi, y0: 0, y1: 1,
+          fillcolor: sel ? 'rgba(217,119,6,0.13)' : (k % 2 ? 'rgba(13,148,136,0.045)' : 'rgba(13,148,136,0.085)'), line: { width: 0 }, layer: 'below' });
+        var yb = -0.085;
+        shapes.push({ type: 'line', xref: 'x', yref: 'y', x0: r.lo, x1: r.hi, y0: yb, y1: yb, line: { color: sel ? '#b45309' : '#0f766e', width: sel ? 2 : 1.3 } });
+        shapes.push({ type: 'line', xref: 'x', yref: 'y', x0: r.lo, x1: r.lo, y0: yb, y1: yb + 0.035, line: { color: sel ? '#b45309' : '#0f766e', width: sel ? 2 : 1.3 } });
+        shapes.push({ type: 'line', xref: 'x', yref: 'y', x0: r.hi, x1: r.hi, y0: yb, y1: yb + 0.035, line: { color: sel ? '#b45309' : '#0f766e', width: sel ? 2 : 1.3 } });
+      });
+      // stepped integral curve, drawn in the band above the spectrum
+      // cumulative value at the right edge of the reference region ~ its area; scale by total instead
+      var scaleTo = 0.28; // height of full integral in y-units
+      var intBase = SS.labels ? 1.52 : 1.10;
+      var tot = A.cum.reduce(function (m, v) { return v > m ? v : m; }, 0) || 1;
+      var ix = [], iy = [];
+      for (var i = n - 1; i >= 0; i--) { ix.push(x[i]); iy.push(intBase + scaleTo * A.cum[i] / tot); }
+      traces.push({ x: ix, y: iy, type: 'scatter', mode: 'lines', name: 'Integral', line: { color: '#b45309', width: 1.2 },
+        hovertemplate: '%{x:.2f} ppm<extra>integral curve</extra>' });
+      // integral values under brackets, with collision avoidance (levels downward)
+      var yOfI = function (v) { return -v; };
+      var pl = labelPlacer(function (xv) { return (xr[0] - xv) / ((xr[0] - xr[1]) || 1) * pw; });
+      var ppuY = pxPerUnitY(el, ml, [yBot, yTop]);
+      var fsI = mob ? 9.5 : 10.5;
+      A.regions.forEach(function (r, k) {
+        var c = (r.lo + r.hi) / 2;
+        if (c < vLo || c > vHi) return;
+        var txt = fmtInt(relIntegral(r));
+        var yt = pl.below(c, -0.105, txt.length * fsI * 0.62 + 4, fsI * 1.25 / ppuY, 0.052, 2, yOfI);
+        if (yt === null) return;
+        ann.push({ x: c, y: yt, xref: 'x', yref: 'y', text: '<b>' + txt + '</b>', showarrow: false,
+          font: { family: MONO, size: fsI, color: k === SS.sel ? '#b45309' : '#0f766e' }, yanchor: 'top' });
+      });
+    }
+    if (SS.labels) {
+      var pl2 = labelPlacer(function (xv) { return (xr[0] - xv) / ((xr[0] - xr[1]) || 1) * pw; });
+      var ppuY2 = pxPerUnitY(el, ml, [yBot, yTop]);
+      var yOf2 = function (v) { return -v * ppuY2; };
+      var fs = mob ? 9 : 10.5;
+      var pks = A.peaks.filter(function (p) { return p.x >= vLo && p.x <= vHi; }).sort(function (a, b) { return b.prom - a.prom; });
+      var maxLab = mob ? 16 : 34, cnt = 0;
+      var labMax = SS.integrals ? 1.50 : yTop - 0.01;
+      pks.forEach(function (p) {
+        if (cnt >= maxLab) return;
+        var txt = p.x.toFixed(2);
+        var yTopP = Math.max(p.h, p.hs) + 0.02;
+        var yb = pl2.vertical(p.x, yTopP + 0.035, fs * 1.15, (txt.length * fs * 0.62 + 2) / ppuY2, 0.045, 6, labMax, yOf2);
+        if (yb === null) return;
+        cnt++;
+        shapes.push({ type: 'line', xref: 'x', yref: 'y', x0: p.x, x1: p.x, y0: yTopP, y1: yb - 0.008, line: { color: '#94a3b8', width: 1 } });
+        ann.push({ x: p.x, y: yb, xref: 'x', yref: 'y', text: txt, showarrow: false, textangle: -90,
+          font: { family: MONO, size: fs, color: '#1f2937' }, xanchor: 'center', yanchor: 'bottom' });
+      });
+    }
+    var layout = {
+      margin: { l: ml, r: mr, t: 10, b: 46 },
+      xaxis: { title: { text: 'Chemical shift (ppm)' }, range: xr.slice(), zeroline: false, gridcolor: '#f3f4f6', linecolor: '#9ca3af', ticks: 'outside', fixedrange: false },
+      yaxis: { title: { text: mob ? 'Rel. intensity' : 'Relative intensity' }, range: [yBot, yTop], zeroline: false, gridcolor: '#f3f4f6', linecolor: '#9ca3af', ticks: 'outside',
+               tickvals: [0, 0.2, 0.4, 0.6, 0.8, 1.0], fixedrange: true },
+      shapes: shapes, annotations: ann, showlegend: false,
+      font: { family: 'Inter, sans-serif', size: 12, color: '#111827' }, dragmode: 'zoom', plot_bgcolor: '#fff', paper_bgcolor: '#fff'
+    };
+    var p = SS.drawn ? Plotly.react(el, traces, layout, plotCfg()) : Plotly.newPlot(el, traces, layout, plotCfg());
+    SS.drawn = true;
+    return p;
+  }
+  function drawMS(keepView) {
+    var el = $('ss-plot'), T = SS.trace, A = SS.analysis, mob = isMobile();
+    var x = T.x, n = x.length;
+    var xmin = Math.min(x[0], x[n - 1]), xmax = Math.max(x[0], x[n - 1]);
+    var ml = mob ? 40 : 56, mr = mob ? 10 : 16;
+    var traces = [{ x: x, y: SS.smooth ? T.ys : T.y, type: 'scatter', mode: 'lines', line: { color: '#0f766e', width: 1.2 },
+      hovertemplate: 'm/z %{x:.1f}<br>rel. %{y:.3f}<extra></extra>' }];
+    var shapes = [], ann = [];
+    var xr = keepView ? currentXRange(el, [xmin, xmax], false) : [xmin, xmax];
+    var pw = plotWidth(el, ml, mr);
+    var vLo = Math.min(xr[0], xr[1]), vHi = Math.max(xr[0], xr[1]);
+    if (SS.labels) {
+      var pl = labelPlacer(function (xv) { return (xv - xr[0]) / ((xr[1] - xr[0]) || 1) * pw; });
+      var ppuYm = pxPerUnitY(el, ml, [-0.02, SS.labels ? 1.5 : 1.06]);
+      var yOfm = function (v) { return -v * ppuYm; };
+      var fsm = mob ? 9 : 10.5;
+      A.top.filter(function (p) { return p.x >= vLo && p.x <= vHi; }).sort(function (a, b) { return b.h - a.h; }).forEach(function (p) {
+        var isBase = A.basePeak && p.i === A.basePeak.i;
+        var txt = p.x.toFixed(1) + (isBase ? ' (100%)' : '');
+        var yTopP = p.h + 0.02;
+        // start the label above any taller neighbouring peak within the label's width
+        var halfW = (fsm * 1.15 / 2 + 2) / pw * Math.abs(xr[1] - xr[0]);
+        for (var q = 0; q < n; q++) { if (Math.abs(x[q] - p.x) <= halfW && T.y[q] + 0.02 > yTopP) yTopP = T.y[q] + 0.02; }
+        var yb = pl.vertical(p.x, yTopP + 0.035, fsm * 1.15, (txt.length * fsm * 0.62 + 2) / ppuYm, 0.045, 6, 1.49, yOfm);
+        if (yb === null) return;
+        shapes.push({ type: 'line', xref: 'x', yref: 'y', x0: p.x, x1: p.x, y0: yTopP, y1: yb - 0.008, line: { color: isBase ? '#b91c1c' : '#94a3b8', width: 1 } });
+        ann.push({ x: p.x, y: yb, xref: 'x', yref: 'y', text: isBase ? '<b>' + txt + '</b>' : txt, showarrow: false, textangle: -90,
+          font: { family: MONO, size: fsm, color: isBase ? '#b91c1c' : '#1f2937' }, xanchor: 'center', yanchor: 'bottom' });
+      });
+    }
+    if (SS.sel >= 0 && A.top[SS.sel]) {
+      var sp = A.top[SS.sel];
+      shapes.push({ type: 'rect', xref: 'x', yref: 'paper', x0: sp.x - 1.2, x1: sp.x + 1.2, y0: 0, y1: 1, fillcolor: 'rgba(217,119,6,0.14)', line: { width: 0 }, layer: 'below' });
+    }
+    var layout = {
+      margin: { l: ml, r: mr, t: 10, b: 46 },
+      xaxis: { title: { text: 'm/z' }, range: xr.slice(), zeroline: false, gridcolor: '#f3f4f6', linecolor: '#9ca3af', ticks: 'outside' },
+      yaxis: { title: { text: mob ? 'Rel. intensity' : 'Relative intensity' }, range: [-0.02, SS.labels ? 1.5 : 1.06], zeroline: false, gridcolor: '#f3f4f6', linecolor: '#9ca3af', ticks: 'outside',
+               tickvals: [0, 0.2, 0.4, 0.6, 0.8, 1.0], fixedrange: true },
+      shapes: shapes, annotations: ann, showlegend: false,
+      font: { family: 'Inter, sans-serif', size: 12, color: '#111827' }, dragmode: 'zoom', plot_bgcolor: '#fff', paper_bgcolor: '#fff'
+    };
+    var p = SS.drawn ? Plotly.react(el, traces, layout, plotCfg()) : Plotly.newPlot(el, traces, layout, plotCfg());
+    SS.drawn = true;
+    return p;
+  }
+  function plotCfg() { return { responsive: true, displaylogo: false, scrollZoom: false, modeBarButtonsToRemove: ['select2d', 'lasso2d'] }; }
+  function redraw(keepView) {
+    if (!SS.trace) return;
+    return SS.trace.nmr ? drawNMR(keepView) : drawMS(keepView);
+  }
+
+  // ---------------------------------------------------------------- table + controls
+  function renderControls() {
+    var T = SS.trace, box = $('ss-controls');
+    if (!T) { box.hidden = true; return; }
+    box.hidden = false;
+    var h = '<div class="ss-seg" role="group" aria-label="Trace display">' +
+      '<button type="button" data-sssmooth="1" class="' + (SS.smooth ? 'on' : '') + '" aria-pressed="' + SS.smooth + '">Smoothed</button>' +
+      '<button type="button" data-sssmooth="0" class="' + (!SS.smooth ? 'on' : '') + '" aria-pressed="' + (!SS.smooth) + '">Raw</button></div>';
+    h += '<button type="button" class="ss-tog' + (SS.labels ? ' on' : '') + '" data-sstog="labels" aria-pressed="' + SS.labels + '">Peak labels</button>';
+    if (T.nmr) {
+      h += '<button type="button" class="ss-tog' + (SS.integrals ? ' on' : '') + '" data-sstog="integrals" aria-pressed="' + SS.integrals + '">Integrals</button>';
+      h += '<span class="ss-cal" role="group" aria-label="Set selected interval to"><span>Set selected to</span>' +
+        [1, 2, 3].map(function (v) { return '<button type="button" data-sscal="' + v + '"' + (SS.refVal === v ? ' class="on"' : '') + '>' + v + 'H</button>'; }).join('') + '</span>';
+      h += '<button type="button" class="ss-tog" data-ssreset="1">Reset view</button>';
+    } else {
+      h += '<button type="button" class="ss-tog" data-ssreset="1">Reset view</button>';
+    }
+    box.innerHTML = h;
+  }
+  function renderTable() {
+    var T = SS.trace, A = SS.analysis, box = $('ss-table');
+    if (!T || !A) { box.hidden = true; return; }
+    box.hidden = false;
+    var h = '';
+    if (T.nmr) {
+      h += '<div class="ss-table-head"><h3>Peak &amp; integral intervals</h3><span>' + A.regions.length + ' intervals \u00b7 ' + A.peaks.length + ' peaks picked \u00b7 click a row to make it the reference</span></div>';
+      h += '<div class="ss-tscroll"><table class="ss-tbl"><thead><tr><th>#</th><th>Range (ppm)</th><th>Peak(s) (ppm)</th><th class="num">Relative integral</th><th class="num">% area</th><th>Reference</th></tr></thead><tbody>';
+      A.regions.forEach(function (r, k) {
+        var isRef = k === SS.refIdx;
+        h += '<tr tabindex="0" data-ssrow="' + k + '" class="' + (k === SS.sel ? 'sel ' : '') + (isRef ? 'ref' : '') + '" aria-label="Interval ' + (k + 1) + ', ' + r.hi.toFixed(2) + ' to ' + r.lo.toFixed(2) + ' ppm">' +
+          '<td>' + (k + 1) + '</td>' +
+          '<td class="mono">' + r.hi.toFixed(2) + ' \u2013 ' + r.lo.toFixed(2) + '</td>' +
+          '<td class="mono peaks">' + r.peaks.map(function (p) { return p.toFixed(2); }).join(', ') + '</td>' +
+          '<td class="num mono">' + fmtInt(relIntegral(r)) + '</td>' +
+          '<td class="num mono">' + r.pct.toFixed(1) + '</td>' +
+          '<td>' + (isRef ? '<span class="ss-refbadge">Reference (' + SS.refVal + '.00)</span>' : '<span class="ss-setref">Set as reference</span>') + '</td></tr>';
+      });
+      if (!A.regions.length) h += '<tr><td colspan="6" class="ss-empty">No intervals detected above the noise threshold.</td></tr>';
+      h += '</tbody></table></div>';
+      h += '<p class="ss-table-note">Peak picks and relative integrals are estimated from the digitized trace (trapezoidal area above the baseline) and may include solvent or impurity signals. Set any interval to 1H, 2H or 3H with the buttons above.</p>';
+    } else {
+      h += '<div class="ss-table-head"><h3>Top m/z peaks</h3><span>' + A.top.length + ' of ' + A.peaks.length + ' peaks \u00b7 click a row to highlight it</span></div>';
+      h += '<div class="ss-tscroll"><table class="ss-tbl"><thead><tr><th>#</th><th>m/z</th><th class="num">Relative intensity (%)</th><th></th></tr></thead><tbody>';
+      A.top.forEach(function (p, k) {
+        var isBase = A.basePeak && p.i === A.basePeak.i;
+        h += '<tr tabindex="0" data-ssrow="' + k + '" class="' + (k === SS.sel ? 'sel ' : '') + (isBase ? 'ref' : '') + '">' +
+          '<td>' + (k + 1) + '</td><td class="mono">' + p.x.toFixed(1) + '</td><td class="num mono">' + p.rel.toFixed(1) + '</td>' +
+          '<td>' + (isBase ? '<span class="ss-refbadge">Base peak</span>' : '') + '</td></tr>';
+      });
+      h += '</tbody></table></div>';
+      h += '<p class="ss-table-note">Peak picks are estimated from the digitized trace; m/z values reflect the scan calibration.</p>';
+    }
+    box.innerHTML = h;
+  }
+  function selectRow(k, zoom) {
+    var T = SS.trace, A = SS.analysis; if (!T) return;
+    SS.sel = k;
+    if (T.nmr) { SS.refIdx = k; }
+    renderControls(); renderTable();
+    var el = $('ss-plot');
+    redraw(false);
+    if (zoom !== false && T.nmr && A.regions[k]) {
+      var r = A.regions[k], pad = Math.max(0.25, (r.hi - r.lo) * 1.2);
+      Plotly.relayout(el, { 'xaxis.range': [r.hi + pad, r.lo - pad] }).then(function () { redraw(true); });
+    }
+  }
+  $('ss-controls').addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b || !SS.trace) return;
+    if (b.hasAttribute('data-sssmooth')) SS.smooth = b.getAttribute('data-sssmooth') === '1';
+    else if (b.hasAttribute('data-sstog')) { var t = b.getAttribute('data-sstog'); SS[t] = !SS[t]; }
+    else if (b.hasAttribute('data-sscal')) {
+      SS.refVal = +b.getAttribute('data-sscal');
+      if (SS.sel >= 0) SS.refIdx = SS.sel;
+    } else if (b.hasAttribute('data-ssreset')) {
+      SS.sel = -1; renderTable();
+      var T = SS.trace, n = T.x.length, xmin = Math.min(T.x[0], T.x[n - 1]), xmax = Math.max(T.x[0], T.x[n - 1]);
+      Plotly.relayout($('ss-plot'), { 'xaxis.range': T.nmr ? [xmax, xmin] : [xmin, xmax] }).then(function () { redraw(true); });
+      renderControls();
+      return;
+    }
+    renderControls(); renderTable(); redraw(true);
+  });
+  function rowFromEvent(e) { var tr = e.target.closest('tr[data-ssrow]'); return tr ? +tr.getAttribute('data-ssrow') : -1; }
+  $('ss-table').addEventListener('click', function (e) { var k = rowFromEvent(e); if (k >= 0) selectRow(k); });
+  $('ss-table').addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    var k = rowFromEvent(e); if (k >= 0) { e.preventDefault(); selectRow(k); var again = $('ss-table').querySelector('tr[data-ssrow="' + k + '"]'); if (again) again.focus(); }
+  });
+
+  function openTrace(f, fromUser) {
     SS.cur = f;
-    document.querySelectorAll('.ss-item').forEach(function (x) { x.classList.toggle('on', x.getAttribute('data-ssfile') === f); });
+    document.querySelectorAll('.ss-item').forEach(function (x) { var on = x.getAttribute('data-ssfile') === f; x.classList.toggle('on', on); x.setAttribute('aria-selected', on ? 'true' : 'false'); });
     Promise.all([fetch('scanned/traces/' + f).then(function (r) { return r.json(); }), loadPlotly()]).then(function (res) {
       var d = res[0]; if (SS.cur !== f) return;
-      var x = new Array(d.n);
-      for (var i = 0; i < d.n; i++) x[i] = +(d.x0 + i * d.dx).toFixed(4);
+      var n = d.n, x = new Array(n), y = new Array(n), i;
+      for (i = 0; i < n; i++) { x[i] = +(d.x0 + i * d.dx).toFixed(4); y[i] = +d.y[i]; }
+      // ascending x for analysis
+      if (x[0] > x[n - 1]) { x.reverse(); y.reverse(); }
       var nmr = d.type.indexOf('NMR') >= 0;
+      var ys = smoothTrace(x, y, nmr ? 0.009 : Math.abs(d.dx) * 0.9);
+      SS.trace = { x: x, y: y, ys: ys, nmr: nmr, id: d.id };
+      SS.analysis = nmr ? analyzeNMR(x, y) : analyzeMS(x, y);
+      SS.sel = -1; SS.refVal = 1;
+      SS.refIdx = nmr ? SS.analysis.refIdx : -1;
+      SS.drawn = false;
       $('ss-ptitle').textContent = d.id;
       $('ss-pmeta').textContent = d.type + ' \u00b7 received ' + d.received;
-      var el = $('ss-plot'); el.innerHTML = '';
-      Plotly.newPlot(el, [{ x: x, y: d.y, type: 'scatter', mode: 'lines', line: { color: '#0f766e', width: 1.2 }, hovertemplate: '%{x:.3f} ' + d.x_unit + '<br>rel. %{y:.3f}<extra></extra>' }], {
-        margin: { l: 56, r: 16, t: 10, b: 48 },
-        xaxis: { title: { text: nmr ? 'Chemical shift (ppm)' : d.x_unit }, autorange: nmr ? 'reversed' : true, zeroline: false, gridcolor: '#f3f4f6', linecolor: '#9ca3af', ticks: 'outside' },
-        yaxis: { title: { text: 'Relative intensity' }, range: [-0.02, 1.05], zeroline: false, gridcolor: '#f3f4f6', linecolor: '#9ca3af', ticks: 'outside' },
-        font: { family: 'Inter, sans-serif', size: 12, color: '#111827' }, dragmode: 'zoom', plot_bgcolor: '#fff', paper_bgcolor: '#fff'
-      }, { responsive: true, displaylogo: false, scrollZoom: true, modeBarButtonsToRemove: ['select2d', 'lasso2d'] });
-    });
+      $('ss-note').textContent = nmr
+        ? 'Digitized from scanned spectrum; for reference only. Peak picks and relative integrals are estimated from the digitized trace.'
+        : 'Digitized from scanned spectrum; for reference only. Peak picks are estimated from the digitized trace.';
+      var el = $('ss-plot');
+      if (el.data) { try { Plotly.purge(el); } catch (e) {} }
+      el.innerHTML = '';
+      renderControls();
+      Promise.resolve(redraw(false)).then(function () {
+        if (!el._ssRelayoutBound) {
+          el._ssRelayoutBound = true;
+          el.on('plotly_relayout', function (ev) {
+            if (!SS.trace) return;
+            var keys = Object.keys(ev || {});
+            if (keys.some(function (k) { return k.indexOf('xaxis.range') === 0 || k === 'xaxis.autorange'; })) {
+              clearTimeout(el._ssRelayoutT);
+              el._ssRelayoutT = setTimeout(function () { redraw(true); }, 30);
+            }
+          });
+        }
+      });
+      renderTable();
+      if (fromUser && window.innerWidth <= 900) {
+        var card = $('ss-plot-card');
+        if (card) card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }).catch(function (err) { if (window.console) console.warn('Scanned spectrum failed to load', err); });
   }
+  var rt;
+  window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { if (SS.trace && !$('view-scanned').classList.contains('hidden')) redraw(true); }, 150); });
+
   // Deep link: #scanned or #scanned=<TimTecID>_<NMR|LCMS>
   function fromHash() {
     var h = location.hash || '';
@@ -1697,10 +2378,11 @@ window.addEventListener('load', () => {
     if (typeof setView === 'function') setView('scanned');
     show(true);
     var m = h.match(/^#scanned=([A-Za-z0-9_]+)/);
-    if (m) init().then(function () { var f = m[1] + '.json'; if (SS.index.some(function (it) { return it.f === f; })) openTrace(f); });
+    if (m) init().then(function () { var f = m[1] + '.json'; if (SS.index && SS.index.some(function (it) { return it.f === f; })) openTrace(f); });
   }
   window.addEventListener('hashchange', fromHash);
   window.addEventListener('load', function () { setTimeout(fromHash, 30); });
+  window.TimTecScannedSpectra = SS; // exposed for verification only
 })();
 
 </script>
