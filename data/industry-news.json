@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:46:13Z",
+  "updated": "2026-12-24T05:46:19Z",
   "max_items": 40,
   "feeds": [
     {
@@ -62,6 +62,62 @@
     }
   ],
   "items": [
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Structural insights into molecular mechanisms underlying the functional activity of protease-activated receptor 4",
+      "url": "https://www.nature.com/articles/s41467-026-80076-9",
+      "published": "2026-12-24T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Hydrogen-spillover-mediated electrochemical reductive extraction of uranium from seawater at low voltage",
+      "url": "https://www.nature.com/articles/s41467-026-80595-5",
+      "published": "2026-12-24T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Mcm10 and RecQL4 activate the eukaryotic replicative helicase CMG in metazoa",
+      "url": "https://www.nature.com/articles/s41467-026-80804-1",
+      "published": "2026-12-24T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-biochemistry",
+      "source": "Nature (Biochemistry)",
+      "title": "Cholesterol and ether phospholipid metabolism as axes of vulnerability in ALS and FTLD",
+      "url": "https://www.nature.com/articles/s41514-026-00581-5",
+      "published": "2026-12-24T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Chitosan-PVA/ZnO/CuO nanocomposite as a visible-light-driven photocatalyst: optimization, kinetic modeling, and a proposed mechanism for Tartrazine degradation",
+      "url": "https://www.nature.com/articles/s41598-026-85373-3",
+      "published": "2026-12-24T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "A functional-group-rich guanidinium-based cationic covalent organic polymer for Pb(II) adsorption from aqueous solutions",
+      "url": "https://www.nature.com/articles/s41598-026-85545-1",
+      "published": "2026-12-24T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Selective ion flotation of multi-ion solutions using Trien: influence of ionic interference",
+      "url": "https://www.nature.com/articles/s41598-026-85566-w",
+      "published": "2026-12-24T00:00:00Z",
+      "excerpt": ""
+    },
     {
       "feed_id": "nature-news",
       "source": "Nature",
@@ -323,62 +379,6 @@
       "source": "Nature (Chemistry)",
       "title": "Molecular dynamics study of wettability on nonpolar and polar ZnO surfaces modified by oxygen vacancies, hydrogenation, and water monolayer",
       "url": "https://www.nature.com/articles/s41598-026-85344-8",
-      "published": "2026-12-23T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "iE3UbL: domain-free end-to-end sequence learning uncovers the hidden landscape of E3 ubiquitin ligases",
-      "url": "https://www.nature.com/articles/s41698-026-01842-y",
-      "published": "2026-12-23T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Competitive calcium and regulatory peptide binding suggest that the ETR1 GAF domain possibly acts as a regulatory node upstream of the key ethylene regulator EIN2",
-      "url": "https://www.nature.com/articles/s42003-026-11530-z",
-      "published": "2026-12-23T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Ganoderic acid A ameliorates cognitive impairment and neuroinflammation in APP/PS1 mice",
-      "url": "https://www.nature.com/articles/s42003-026-11593-y",
-      "published": "2026-12-23T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Synergistic effect of In doping and heterojunction in InOOH/Sn1-xInxO2-x/2 for efficient photothermocatalytic CO2 reduction",
-      "url": "https://www.nature.com/articles/s42004-026-02306-x",
-      "published": "2026-12-23T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Outer-surface processes dominate the overall mass transfer resistance in small crystals and ultra-thin membranes of nanoporous materials",
-      "url": "https://www.nature.com/articles/s43246-026-01464-8",
-      "published": "2026-12-23T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Iminophosphoranes simplify the Mitsunobu reaction",
-      "url": "https://www.nature.com/articles/s44160-026-01234-x",
-      "published": "2026-12-23T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Scaffold-guided peptide carrier engineering and functional carrier prioritization for antisense peptide nucleic acid antibacterials",
-      "url": "https://www.nature.com/articles/s44259-026-00312-6",
       "published": "2026-12-23T00:00:00Z",
       "excerpt": ""
     }
