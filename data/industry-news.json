@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:46:19Z",
+  "updated": "2026-12-24T13:38:51Z",
   "max_items": 40,
   "feeds": [
     {
@@ -30,17 +30,17 @@
       "id": "nature-chemistry",
       "name": "Nature (Chemistry)",
       "url": "https://www.nature.com/subjects/chemistry.rss",
-      "ok": true,
-      "items": 30,
-      "error": ""
+      "ok": false,
+      "items": 0,
+      "error": "HTTP Error 503: Backend is unhealthy"
     },
     {
       "id": "nature-biochemistry",
       "name": "Nature (Biochemistry)",
       "url": "https://www.nature.com/subjects/biochemistry.rss",
-      "ok": true,
-      "items": 30,
-      "error": ""
+      "ok": false,
+      "items": 0,
+      "error": "HTTP Error 503: Backend is unhealthy"
     },
     {
       "id": "sciencedaily-pharmacology",
