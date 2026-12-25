@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:37:33Z",
+  "updated": "2026-12-25T22:42:14Z",
   "max_items": 40,
   "feeds": [
     {
@@ -62,6 +62,14 @@
     }
   ],
   "items": [
+    {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
+      "title": "Ozempic may become less effective every time you stop and restart it",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
+      "published": "2026-12-25T08:56:25Z",
+      "excerpt": "A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that…"
+    },
     {
       "feed_id": "sciencedaily-pharmacology",
       "source": "ScienceDaily",
@@ -371,14 +379,6 @@
       "source": "Nature (Biochemistry)",
       "title": "Combined treatment with exogenous ascorbic acid and salicylic acid to mitigate salt stress in Citrus aurantium L.",
       "url": "https://www.nature.com/articles/s41598-026-84112-y",
-      "published": "2026-12-23T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Synthesis of a new thiazole derivative and its exploratory fluorescence and electrochemical studies of selected nitroaromatics",
-      "url": "https://www.nature.com/articles/s41598-026-84598-6",
       "published": "2026-12-23T00:00:00Z",
       "excerpt": ""
     }
