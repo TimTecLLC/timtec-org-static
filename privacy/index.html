@@ -158,12 +158,13 @@
       </section>
       <section class="section">
         <div class="wrap prose">
-          <p>TimTec LLC (“TimTec”) supplies research chemicals, screening collections, and related laboratory services. The company office is at 1950 East Irlo Bronson Memorial Highway, Suite 301, Kissimmee, FL 34744, United States. This notice covers <a href="https://www.timtec.org/">www.timtec.org</a> and the <a href="https://timtec-customer-portal.onrender.com">Customer Portal</a>. It does not describe separately hosted catalog and search tools linked from the site.</p>
+          <p>TimTec LLC (“TimTec”) supplies research chemicals, screening collections, and related laboratory services. The company office is at 1950 East Irlo Bronson Memorial Highway, Suite 301, Kissimmee, FL 34744, United States. This notice covers <a href="https://www.timtec.org/">www.timtec.org</a>, the <a href="https://timtec-customer-portal.onrender.com">Customer Portal</a>, and TimTec’s hosted catalog and search applications on <a href="https://structure.timtec.org/">structure.timtec.org</a> (Structure Search, ID / SMILES list search, SDS, and CoA) and <a href="https://timtec-catalog-bot.onrender.com/" target="_blank" rel="noopener noreferrer">TT-BOT</a>.</p>
           <p>TimTec products are for research and development use only and are not for human or animal consumption.</p>
 
           <h2>Information We Collect</h2>
           <p>TimTec receives the contact details, quote files, and order information that you choose to send. That correspondence arrives by email at <a href="mailto:timtec@timtec.org">timtec@timtec.org</a>, <a href="mailto:orders@timtec.org">orders@timtec.org</a>, and <a href="mailto:ledger@timtec.org">ledger@timtec.org</a>.</p>
           <p>The inquiry form on this website sends the message to TimTec. If that send fails, the form offers the same message as a mailto link to <a href="mailto:timtec@timtec.org">timtec@timtec.org</a>.</p>
+          <p>The inquiry form on the homepage and Contact page can include one attached file (.sdf, .mol, .smi, .csv, or .xlsx, up to 10&nbsp;MB). The form sends the submission to TimTec’s application server at structure.timtec.org, which stores the inquiry and the attached file so TimTec staff can review it, and emails TimTec a notice with the file name. No automatic deletion period is set for these stored inquiries.</p>
           <p>The Customer Portal stores an organization account: contact name, legal organization name, business address, email, phone, password, and tax, VAT, or EIN if you provide one. Approved accounts can view that organization’s order history, which is stored on the portal.</p>
 
           <h2>How We Use Information</h2>
@@ -177,8 +178,19 @@
           <p>TimTec may log technical visit data (IP address, approximate country, pages viewed, searches, and compound inquiries) on www.timtec.org and structure.timtec.org to operate and improve services. This information is not sold to third parties.</p>
           <p>The marketing site does not embed third-party analytics, maps, or translation widgets.</p>
 
+          <h2>Catalog and Search Applications</h2>
+          <p>Structure Search, ID / SMILES list search, SDS, and CoA run on TimTec’s own server at structure.timtec.org.</p>
+          <ul>
+            <li><strong>Uploaded files.</strong> In ID / SMILES list search, an uploaded CSV, TXT, SDF, XLSX, XLS, or JSON file is sent to the structure.timtec.org server and read in memory to extract the IDs and SMILES to search. The upload is not written to disk and is not added to the catalog. In Structure Search, an SDF or MOL file is read by your browser, and the structure is then sent to the server as part of the search request.</li>
+            <li><strong>Search logs.</strong> Searches are recorded in a technical log on the structure.timtec.org server together with the IP address, approximate country, browser type, and time. The log can include the TimTec IDs searched and the query structure as SMILES (shortened to 200 characters), for up to 80 compounds per search. No automatic deletion period is set for this log. The web server also keeps an access log of requests, with URL query strings removed.</li>
+            <li><strong>Structure matching.</strong> Exact structure searches are matched on the structure.timtec.org server. Substructure and similarity searches send the query structure (SMILES, and the molfile when one was provided) to TimTec’s chemistry search server.</li>
+            <li><strong>SDS and CoA.</strong> Looking up an SDS sends the TimTec ID or SMILES you entered to structure.timtec.org, which queries NIH PubChem for published compound data. When a catalog record has no TimTec ID, its catalog SMILES may be sent to PubChem to find a PubChem identifier.</li>
+            <li><strong>TT-BOT.</strong> TT-BOT has no file upload. It loads the catalog into your browser, and searches by TimTec ID, name, or SMILES run in your browser.</li>
+            <li><strong>Customer Portal.</strong> The Customer Portal handles organization accounts, orders, document downloads, and payments as described above. It has no structure upload.</li>
+          </ul>
+
           <h2>Third-Party and Linked Services</h2>
-          <p>The Customer Portal is covered above. The catalog and search tools below are separate systems. Review each host’s practices before uploading chemical structures or other data:</p>
+          <p>These TimTec applications are linked from the site:</p>
           <ul>
             <li><a href="https://structure.timtec.org/structure" target="_blank" rel="noopener noreferrer">Structure Search</a></li>
             <li><a href="https://structure.timtec.org/search" target="_blank" rel="noopener noreferrer">ID / SMILES</a></li>
