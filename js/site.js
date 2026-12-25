@@ -376,6 +376,91 @@
     }
   }
 
+  // Screening-collection pages link here as /contact/?topic=library&collection=<slug>.
+  // Show the collection name in the form and start the message with it, so the
+  // inquiry reaches TimTec naming the library even if the visitor edits nothing.
+  var COLLECTION_NAMES = {
+    "npl-800": "NPL-800 Natural Product Library",
+    "apexscreen": "ApexScreen",
+    "actiglobe-50k": "ActiGlobe-50K",
+    "actiprobe-10k": "ActiProbe-10K",
+    "ms-10000": "MS-10000",
+    "ndl-3040": "NDL-3040 Natural Derivatives Library",
+    "fl-500": "FL-500",
+    "fbl": "FBL (Fragment-Based Library)",
+    "mac-15000": "MAC-15000 Macrocycles",
+    "actitarg-g": "ActiTarg-G",
+    "actitarg-k": "ActiTarg-K",
+    "actitarg-p": "ActiTarg-P",
+    "actitarg-s": "ActiTarg-S",
+    "actitarg-i": "ActiTarg-I",
+    "actitarg-n": "ActiTarg-N",
+    "actitarg-h": "ActiTarg-H",
+    "actitarg-cns": "ActiTarg-CNS",
+  };
+  var COLLECTION_ALIASES = {
+    "natural-compound-library-npl-800": "npl-800",
+    "apexscreen-5040": "apexscreen",
+    "acti-globe-50-k": "actiglobe-50k",
+    "myriascreen": "ms-10000",
+    "fbl-3200": "fbl",
+  };
+
+  function collectionFromLocation() {
+    var params = new URLSearchParams(window.location.search || "");
+    var value = params.get("collection") || params.get("library") || "";
+    var hash = window.location.hash || "";
+    if (!value && hash.indexOf("?") !== -1) {
+      var hashParams = new URLSearchParams(hash.slice(hash.indexOf("?") + 1));
+      value = hashParams.get("collection") || hashParams.get("library") || "";
+    }
+    return String(value).trim();
+  }
+
+  function collectionKey(value) {
+    var key = String(value || "")
+      .trim()
+      .toLowerCase()
+      .replace(/[\s_]+/g, "-");
+    if (COLLECTION_ALIASES[key]) key = COLLECTION_ALIASES[key];
+    return COLLECTION_NAMES[key] ? key : "";
+  }
+
+  function preselectInquiryCollection() {
+    var key = collectionKey(collectionFromLocation());
+    if (!key) return;
+    var name = COLLECTION_NAMES[key];
+    var forms = document.querySelectorAll("[data-mailto-form]");
+    forms.forEach(function (form) {
+      var select = form.querySelector("select[name='topic']");
+      if (select && !topicFromLocation()) {
+        Array.prototype.forEach.call(select.options, function (opt) {
+          if (normalizeTopic(opt.text) === "screening library") select.value = opt.value;
+        });
+      }
+      var note = form.querySelector("[data-collection-context]");
+      if (!note) {
+        note = document.createElement("p");
+        note.className = "note";
+        note.setAttribute("data-collection-context", "");
+        var anchorEl = select ? select.nextSibling : null;
+        if (select && select.parentNode) {
+          select.parentNode.insertBefore(note, anchorEl);
+          select.parentNode.insertBefore(document.createTextNode("\n"), anchorEl);
+        } else {
+          form.appendChild(note);
+        }
+      }
+      note.textContent = "Collection: " + name;
+      note.hidden = false;
+
+      var message = form.querySelector("textarea[name='message']");
+      if (message && !String(message.value || "").trim()) {
+        message.value = "Collection: " + name + "\n\n";
+      }
+    });
+  }
+
   function setupForms() {
     document.querySelectorAll("[data-mailto-form]").forEach(function (form) {
       form.addEventListener("submit", function (event) {
@@ -729,6 +814,7 @@
   setupToolIcons();
   setupForms();
   preselectInquiryTopic();
+  preselectInquiryCollection();
   setupCustomerStrip();
   loadHeroParticles();
   loadSiteStatus();
