@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:42:07Z",
+  "updated": "2026-12-25T05:37:33Z",
   "max_items": 40,
   "feeds": [
     {
@@ -38,9 +38,9 @@
       "id": "nature-biochemistry",
       "name": "Nature (Biochemistry)",
       "url": "https://www.nature.com/subjects/biochemistry.rss",
-      "ok": true,
-      "items": 30,
-      "error": ""
+      "ok": false,
+      "items": 0,
+      "error": "HTTP Error 503: Backend is unhealthy"
     },
     {
       "id": "sciencedaily-pharmacology",
