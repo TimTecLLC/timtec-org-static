@@ -2,7 +2,7 @@
 
 Live check: `https://www.timtec.org/` is this repository on GitHub Pages (`server: GitHub.com`, HTTP 200). `https://timtecllc.github.io/timtec-org-static/` redirects to www while the Pages custom domain is attached.
 
-Related hosts checked the same day (HTTP 200): `structure.timtec.org` structure search, ID/SMILES, CoA, SDS, and `/api/site-status`; TT-BOT at `bot.timtec.org`; Customer Portal at `timtec-customer-portal.onrender.com`. TT-BOT is an outbound link, not an inline chat embed. There is no Grok Bot embed in this site.
+Related hosts checked the same day (HTTP 200): `structure.timtec.org` structure search, ID/SMILES, CoA, SDS, and `/api/site-status`; TT-BOT at `bot.timtec.org`; Customer Portal at `portal.timtec.org`. TT-BOT is an outbound link, not an inline chat embed. There is no Grok Bot embed in this site.
 
 ## Fixed
 
