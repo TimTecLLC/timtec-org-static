@@ -627,7 +627,7 @@ $("btn-export").addEventListener("click",function(){
 
 /* ---------- init ---------- */
 $("hdr-n").textContent=fmt(CAT_US)+" U.S. in-stock (A01 "+fmt(CAT_A01)+" \u00b7 A02 "+fmt(CAT_A02)+") \u00b7 "+fmt(NC)+" overseas stock (A03)";$("lg-a01").textContent="("+fmt(CAT_A01)+")";$("lg-a02").textContent="("+fmt(CAT_A02)+")";$("lg-a03").textContent="("+fmt(NC)+")";
-$("foot-main").textContent="U.S. in-stock catalog records: "+fmt(CAT_US)+" (A01 "+fmt(CAT_A01)+", A02 "+fmt(CAT_A02)+"), the same counts as the downloadable catalogs. A03 in this profile: "+fmt(NC)+" overseas-stock compounds with a valid structure. A03 is overseas stock and is not filtered by U.S. stock status. December 2026.";
+$("foot-main").textContent="U.S. in-stock catalog records: "+fmt(CAT_US)+" (A01 "+fmt(CAT_A01)+", A02 "+fmt(CAT_A02)+"), the same counts as the downloadable catalogs. A03 in this profile: "+fmt(NC)+" overseas-stock compounds with a valid structure. A03 is overseas stock and is not filtered by U.S. stock status. December 2026. The charts, rule percentages, and violation counts are calculated from the profile dataset: A01 "+fmt(NN.A01)+" ("+fmt(NT)+" U.S. in-stock with A02), which includes A01 records added after the December 8 downloadable catalog build.";
 renderAll();
 var rt;window.addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(renderCharts,80)});
 if(window.ResizeObserver){new ResizeObserver(function(){clearTimeout(rt);rt=setTimeout(renderCharts,60)}).observe(document.querySelector(".charts"))}
