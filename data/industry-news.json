@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:02:47Z",
+  "updated": "2026-12-29T01:42:51Z",
   "max_items": 40,
   "feeds": [
     {
@@ -62,6 +62,22 @@
     }
   ],
   "items": [
+    {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
+      "title": "A common mineral may hold the key to shutting down gut inflammation",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222065119.htm",
+      "published": "2026-12-28T15:23:23Z",
+      "excerpt": "Researchers have discovered that selenium helps activate a biological switch that enables the immune system to resolve inflammation and restore tissue health. The breakthrough could lead to more…"
+    },
+    {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
+      "title": "A common eye health supplement could supercharge cancer treatments",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+      "published": "2026-12-28T10:42:26Z",
+      "excerpt": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more…"
+    },
     {
       "feed_id": "sciencedaily-pharmacology",
       "source": "ScienceDaily",
@@ -363,22 +379,6 @@
       "source": "Nature (Chemistry)",
       "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
       "url": "https://www.nature.com/articles/s41586-026-11569-2",
-      "published": "2026-12-23T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Protective effects of high-intensity interval training and crocin on oxidative stress and apoptosis in doxorubicin-induced testicular toxicity in wistar rats",
-      "url": "https://www.nature.com/articles/s41598-026-70038-y",
-      "published": "2026-12-23T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Sustainable spectrophotometric resolution of overlapped amlodipine–metoprolol spectra using mathematical signal processing: analytical performance and comprehensive sustainability assessment",
-      "url": "https://www.nature.com/articles/s41598-026-79532-9",
       "published": "2026-12-23T00:00:00Z",
       "excerpt": ""
     }
