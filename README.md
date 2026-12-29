@@ -59,7 +59,7 @@ Edit the same fields in `js/config.js` if they change. Header has **no** social 
 | Tool | URL |
 | --- | --- |
 | Customer Portal | https://timtec-customer-portal.onrender.com |
-| TT-BOT | https://timtec-catalog-bot.onrender.com/ |
+| TT-BOT | https://bot.timtec.org/ |
 | Structure Search | https://structure.timtec.org/structure |
 | ID / SMILES | https://structure.timtec.org/search |
 | SDS | https://structure.timtec.org/msds |

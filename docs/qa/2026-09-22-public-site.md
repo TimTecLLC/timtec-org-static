@@ -2,7 +2,7 @@
 
 Live check: `https://www.timtec.org/` is this repository on GitHub Pages (`server: GitHub.com`, HTTP 200). `https://timtecllc.github.io/timtec-org-static/` redirects to www while the Pages custom domain is attached.
 
-Related hosts checked the same day (HTTP 200): `structure.timtec.org` structure search, ID/SMILES, CoA, SDS, and `/api/site-status`; TT-BOT at `timtec-catalog-bot.onrender.com`; Customer Portal at `timtec-customer-portal.onrender.com`. TT-BOT is an outbound link, not an inline chat embed. There is no Grok Bot embed in this site.
+Related hosts checked the same day (HTTP 200): `structure.timtec.org` structure search, ID/SMILES, CoA, SDS, and `/api/site-status`; TT-BOT at `bot.timtec.org`; Customer Portal at `timtec-customer-portal.onrender.com`. TT-BOT is an outbound link, not an inline chat embed. There is no Grok Bot embed in this site.
 
 ## Fixed
 
@@ -36,7 +36,7 @@ Related hosts checked the same day (HTTP 200): `structure.timtec.org` structure 
 | `https://www.timtec.org/` | HTTP 200, `server: GitHub.com`. |
 | CoA from the live homepage | `href` is `https://structure.timtec.org/coa`. HTTP 200, Caddy, title “Certificate of Analysis \| TimTec”. |
 | SDS from the live homepage | `href` is `https://structure.timtec.org/msds`. HTTP 200, Caddy, title “Safety Data Sheets \| TimTec”. |
-| TT-BOT from the live homepage | `href` is `https://timtec-catalog-bot.onrender.com/`. HTTP 200, title “TimTec Catalog Assistant v2”. |
+| TT-BOT from the live homepage | `href` is `https://bot.timtec.org/`. HTTP 200, title “TimTec Catalog Assistant v2”. |
 | Structure Search and ID/SMILES | `https://structure.timtec.org/structure` and `/search` both HTTP 200, title “Search our catalog \| TimTec”. |
 
 The public site does not link to `ledger.timtec.org`. Billing on the contact page is the mailto `ledger@timtec.org`.

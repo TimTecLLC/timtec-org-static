@@ -120,7 +120,7 @@ def header(depth: int, current: str | None) -> str:
             </ul>
           </li>
           <li><a href="https://timtec-customer-portal.onrender.com">Customer Portal</a></li>
-          <li><a href="https://timtec-catalog-bot.onrender.com/" target="_blank" rel="noopener noreferrer">TT-BOT <span class="ext-mark" aria-hidden="true">↗</span></a></li>
+          <li><a href="https://bot.timtec.org/" target="_blank" rel="noopener noreferrer">TT-BOT <span class="ext-mark" aria-hidden="true">↗</span></a></li>
         </ul>
       </nav>
       </div>
