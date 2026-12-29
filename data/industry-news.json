@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T01:42:51Z",
+  "updated": "2026-12-29T23:23:00Z",
   "max_items": 40,
   "feeds": [
     {
@@ -14,33 +14,33 @@
       "id": "nature-news",
       "name": "Nature",
       "url": "https://www.nature.com/latest-news.rss",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP Error 503: Backend is unhealthy"
+      "ok": true,
+      "items": 25,
+      "error": ""
     },
     {
       "id": "nature-chemical-biology",
       "name": "Nature Chemical Biology",
       "url": "https://www.nature.com/nchembio.rss",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP Error 503: Backend is unhealthy"
+      "ok": true,
+      "items": 8,
+      "error": ""
     },
     {
       "id": "nature-chemistry",
       "name": "Nature (Chemistry)",
       "url": "https://www.nature.com/subjects/chemistry.rss",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP Error 503: Backend is unhealthy"
+      "ok": true,
+      "items": 30,
+      "error": ""
     },
     {
       "id": "nature-biochemistry",
       "name": "Nature (Biochemistry)",
       "url": "https://www.nature.com/subjects/biochemistry.rss",
-      "ok": false,
-      "items": 0,
-      "error": "HTTP Error 503: Backend is unhealthy"
+      "ok": true,
+      "items": 30,
+      "error": ""
     },
     {
       "id": "sciencedaily-pharmacology",
@@ -127,6 +127,14 @@
       "excerpt": ""
     },
     {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Harnessing hidden van der Waals interactions between alkyl chains and oxide surfaces for discrimination of butylamine isomers",
+      "url": "https://www.nature.com/articles/s41467-026-80737-9",
+      "published": "2026-12-24T00:00:00Z",
+      "excerpt": ""
+    },
+    {
       "feed_id": "nature-biochemistry",
       "source": "Nature (Biochemistry)",
       "title": "Mcm10 and RecQL4 activate the eukaryotic replicative helicase CMG in metazoa",
@@ -139,6 +147,22 @@
       "source": "Nature (Biochemistry)",
       "title": "Cholesterol and ether phospholipid metabolism as axes of vulnerability in ALS and FTLD",
       "url": "https://www.nature.com/articles/s41514-026-00581-5",
+      "published": "2026-12-24T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Pushing higher sulfur utilization in thick electrodes",
+      "url": "https://www.nature.com/articles/s41563-026-02846-6",
+      "published": "2026-12-24T00:00:00Z",
+      "excerpt": ""
+    },
+    {
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
+      "title": "Local vehicular transport in sliding-lock polymer electrolytes enables high-energy lithium metal batteries",
+      "url": "https://www.nature.com/articles/s41565-026-02351-6",
       "published": "2026-12-24T00:00:00Z",
       "excerpt": ""
     },
@@ -319,16 +343,16 @@
       "excerpt": ""
     },
     {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
       "title": "Effect of raw-milk fat reduction on the lipid composition and volatile compounds of yak-milk Qula",
       "url": "https://www.nature.com/articles/s41538-026-01315-3",
       "published": "2026-12-23T00:00:00Z",
       "excerpt": ""
     },
     {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
+      "feed_id": "nature-chemistry",
+      "source": "Nature (Chemistry)",
       "title": "Aroma evolution and sensory validation identify key contributors to cooked off-flavor in thermally treated pomegranate juice",
       "url": "https://www.nature.com/articles/s41538-026-01340-2",
       "published": "2026-12-23T00:00:00Z",
@@ -355,30 +379,6 @@
       "source": "Nature (Chemistry)",
       "title": "Humic acids mediated hydrophobicity tailoring of aged microplastics for efficient froth flotation removal",
       "url": "https://www.nature.com/articles/s41545-026-00660-w",
-      "published": "2026-12-23T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate",
-      "url": "https://www.nature.com/articles/s41586-026-11420-8",
-      "published": "2026-12-23T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Structure of active methyl-CoM reductase, Earth’s main methane producer",
-      "url": "https://www.nature.com/articles/s41586-026-11442-2",
-      "published": "2026-12-23T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Stabilizing low work function by basic phenoxides for organic photovoltaics",
-      "url": "https://www.nature.com/articles/s41586-026-11569-2",
       "published": "2026-12-23T00:00:00Z",
       "excerpt": ""
     }
