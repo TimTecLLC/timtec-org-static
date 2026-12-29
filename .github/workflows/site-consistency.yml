@@ -1,0 +1,19 @@
+name: Site consistency checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Catalog statistics consistency
+        run: python3 scripts/check_catalog_stats.py
+      - name: Canonical tags
+        run: python3 scripts/check_canonicals.py
