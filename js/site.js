@@ -106,7 +106,7 @@
       '<span class="nav-toggle-label" aria-hidden="true">Menu</span>';
 
     /* Mark the action links so CSS can style them as buttons on phones. */
-    var portal = nav.querySelector('.nav-list > li > a[href*="timtec-customer-portal"]');
+    var portal = nav.querySelector('.nav-list > li > a[href*="portal.timtec.org"]');
     var bot = nav.querySelector('.nav-list > li > a[href*="bot.timtec.org"]');
     if (portal) {
       portal.parentNode.classList.add("nav-action", "nav-action-portal");
