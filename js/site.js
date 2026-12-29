@@ -522,31 +522,19 @@
           status.className = "form-status";
         }
 
-        var payload;
+        var payload = new FormData();
         var init = { method: "POST" };
+        payload.append("name", fields.name);
+        payload.append("institution", fields.institution);
+        payload.append("email", fields.email);
+        payload.append("phone", fields.phone);
+        payload.append("topic", fields.topic);
+        payload.append("message", fields.message);
+        payload.append("website", fields.website);
         if (file) {
-          payload = new FormData();
-          payload.append("name", fields.name);
-          payload.append("institution", fields.institution);
-          payload.append("email", fields.email);
-          payload.append("phone", fields.phone);
-          payload.append("topic", fields.topic);
-          payload.append("message", fields.message);
-          payload.append("website", fields.website);
           payload.append("file", file, file.name);
-          init.body = payload;
-        } else {
-          init.headers = { "Content-Type": "application/json" };
-          init.body = JSON.stringify({
-            name: fields.name,
-            institution: fields.institution,
-            email: fields.email,
-            phone: fields.phone,
-            topic: fields.topic,
-            message: fields.message,
-            website: fields.website,
-          });
         }
+        init.body = payload;
 
         fetch(INQUIRY_URL, init)
           .then(function (res) {
