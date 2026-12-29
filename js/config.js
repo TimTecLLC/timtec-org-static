@@ -18,7 +18,7 @@ window.SITE_CONFIG = {
   ADDRESS_POSTAL: "34744",
   FACEBOOK_URL: "https://www.facebook.com/TimTecActiMol",
   TWITTER_URL: "https://x.com/TimTecMolecules",
-  TT_BOT_URL: "https://timtec-catalog-bot.onrender.com/",
+  TT_BOT_URL: "https://bot.timtec.org/",
   CUSTOMER_PORTAL_URL: "https://timtec-customer-portal.onrender.com",
   STRUCTURE_URL: "https://structure.timtec.org/structure",
   ID_SMILES_URL: "https://structure.timtec.org/search",

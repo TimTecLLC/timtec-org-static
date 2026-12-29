@@ -83,7 +83,7 @@ CHROME_HOSTS = (
     "https://www.timtec.org/",
     "https://structure.timtec.org/",
     "https://timtec-customer-portal.onrender.com",
-    "https://timtec-catalog-bot.onrender.com/",
+    "https://bot.timtec.org/",
     "https://www.facebook.com/TimTecActiMol",
     "https://x.com/TimTecMolecules",
     "mailto:",

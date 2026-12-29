@@ -4,7 +4,7 @@
 @import url("themes/pharma-navy.css");
 @import url("themes/clean-air.css");
 
-.nav-list a[href*="timtec-catalog-bot"] {
+.nav-list a[href*="bot.timtec.org"] {
   font-weight: 700;
 }
 
@@ -12,8 +12,8 @@
   font-weight: 600;
 }
 
-[data-theme="lab-teal"] .nav-list a[href*="timtec-catalog-bot"],
-[data-theme="clean-air"] .nav-list a[href*="timtec-catalog-bot"] {
+[data-theme="lab-teal"] .nav-list a[href*="bot.timtec.org"],
+[data-theme="clean-air"] .nav-list a[href*="bot.timtec.org"] {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -23,13 +23,13 @@
   padding: 0.45rem 0.85rem;
 }
 
-[data-theme="lab-teal"] .nav-list a[href*="timtec-catalog-bot"]:hover,
-[data-theme="clean-air"] .nav-list a[href*="timtec-catalog-bot"]:hover {
+[data-theme="lab-teal"] .nav-list a[href*="bot.timtec.org"]:hover,
+[data-theme="clean-air"] .nav-list a[href*="bot.timtec.org"]:hover {
   color: #fff;
   filter: brightness(1.06);
 }
 
-[data-theme="pharma-navy"] .nav-list a[href*="timtec-catalog-bot"] {
+[data-theme="pharma-navy"] .nav-list a[href*="bot.timtec.org"] {
   color: #e4c36a;
 }
 
