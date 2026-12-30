@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T23:23:00Z",
+  "updated": "2026-12-30T23:28:27Z",
   "max_items": 40,
   "feeds": [
     {
@@ -62,6 +62,14 @@
     }
   ],
   "items": [
+    {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
+      "title": "How low should your blood pressure go? Researchers make the case for going lower",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222034139.htm",
+      "published": "2026-12-30T11:38:12Z",
+      "excerpt": "Targeting a systolic blood pressure below 120 mm Hg could prevent more heart attacks, strokes, and cases of heart failure, even when blood pressure measurements are imperfect. Researchers found that…"
+    },
     {
       "feed_id": "sciencedaily-pharmacology",
       "source": "ScienceDaily",
@@ -371,14 +379,6 @@
       "source": "Nature (Biochemistry)",
       "title": "Heat treatment alleviates chilling injury in cucumber by stabilizing membrane lipids, enhancing antioxidant capacity, and improving energy supply",
       "url": "https://www.nature.com/articles/s41538-026-01373-7",
-      "published": "2026-12-23T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-chemistry",
-      "source": "Nature (Chemistry)",
-      "title": "Humic acids mediated hydrophobicity tailoring of aged microplastics for efficient froth flotation removal",
-      "url": "https://www.nature.com/articles/s41545-026-00660-w",
       "published": "2026-12-23T00:00:00Z",
       "excerpt": ""
     }
