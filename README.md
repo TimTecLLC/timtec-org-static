@@ -65,7 +65,7 @@ Edit the same fields in `js/config.js` if they change. Header has **no** social 
 | SDS | https://structure.timtec.org/msds |
 | CoA | https://structure.timtec.org/coa |
 
-Homepage: Structure Search, Compound Management, ID/SMILES, CoA, TT-BOT, and SDS as one compact row of uniquely colored tool buttons on desktop (six-across from 1100px), wrapping two-across on smaller screens. Compound Management opens the homepage inquiry form with that topic preselected (`?topic=compound-management#inquiry`). Other catalog-tool pages keep Structure Search as the full-width primary button, then ID/SMILES, CoA, TT-BOT, and SDS (2×2 on small screens, 4-across from 800px; max-width 720px).
+Homepage: a compound lookup form above the catalog tools sends one TimTec ID or SMILES to `https://structure.timtec.org/search/single?q=` (Single ID lookup reads `q` and runs the search). List Search (`/` and `/search`) and Structure Search (`/structure`) do not read a query from the URL. CAS, draw, and file upload are not offered on the homepage form. Structure Search, Compound Management, ID/SMILES, CoA, TT-BOT, and SDS stay as one compact row of uniquely colored tool buttons on desktop (six-across from 1100px), wrapping two-across on smaller screens. Compound Management opens the homepage inquiry form with that topic preselected (`?topic=compound-management#inquiry`). Other catalog-tool pages keep Structure Search as the full-width primary button, then ID/SMILES, CoA, TT-BOT, and SDS (2×2 on small screens, 4-across from 800px; max-width 720px).
 
 ## Site map (public)
 
