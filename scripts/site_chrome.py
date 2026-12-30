@@ -162,6 +162,7 @@ def footer(depth: int, *, analytics: bool = True) -> str:
             <li><a href="{pre}our-customers/">Our Customers</a></li>
             <li><a href="{pre}faq/">FAQ</a></li>
             <li><a href="{pre}network/">Network</a></li>
+            <li><a href="{pre}software/">Software &amp; Technology</a></li>
           </ul>
         </div>
         <div>

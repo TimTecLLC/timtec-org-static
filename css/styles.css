@@ -513,8 +513,27 @@ a:hover {
 }
 
 /* Homepage: six uniquely colored buttons, 2-across on phones, one compact row on desktop. */
-.hero .tool-grid-wrap:has(.home-tools) {
+.hero .tool-grid-wrap:has(.home-tools),
+.page-hero .tool-grid-wrap:has(.home-tools) {
   width: min(100% - 0.5rem, 70rem);
+}
+
+.software-tools {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.software-tools .card h3 a {
+  color: inherit;
+}
+
+.software-tools .card p:last-child {
+  margin-bottom: 0;
+}
+
+.software-more {
+  margin: 1.2rem 0 0;
 }
 
 .tool-grid.home-tools .tool-btn.structure {
