@@ -372,7 +372,50 @@ a:hover {
 .hero-copy {
   text-align: center;
   max-width: 42rem;
-  margin: 0 auto 1.6rem;
+  margin: 0 auto 1.15rem;
+}
+
+.home-search {
+  width: min(100%, 42rem);
+  margin: 0 auto 1.35rem;
+  padding: 0.95rem 1rem 1rem;
+  background: color-mix(in srgb, var(--card) 88%, transparent);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.home-search-label {
+  margin: 0 0 0.4rem;
+  color: var(--navy);
+}
+
+.home-search-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  align-items: stretch;
+}
+
+.home-search-row input[type="search"] {
+  flex: 1 1 14rem;
+  min-width: 0;
+  width: auto;
+  min-height: 2.7rem;
+}
+
+.home-search-row .btn {
+  flex: 0 0 auto;
+  min-width: 9.5rem;
+}
+
+.home-search-help {
+  margin: 0.55rem 0 0;
+  color: var(--ink-muted);
+  font-size: 0.92rem;
+  line-height: 1.45;
 }
 
 .kicker {
@@ -632,6 +675,75 @@ a:hover {
 .stat span {
   color: var(--ink-muted);
   font-size: 0.95rem;
+}
+
+.stock-lead {
+  margin: 1rem 0 0;
+  padding: 1rem 1.05rem 1.1rem;
+  background: color-mix(in srgb, var(--card) 92%, transparent);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.section .stock-lead-title {
+  margin: 0 0 0.75rem;
+  font-family: var(--serif);
+  font-weight: var(--heading-weight);
+  font-size: 1.15rem;
+  color: var(--navy);
+}
+
+.stock-lead-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+.stock-lead-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 0.9rem 1rem;
+}
+
+.stock-lead-card strong {
+  display: block;
+  font-size: 1.45rem;
+  line-height: 1.15;
+  color: var(--navy);
+}
+
+.stock-lead-name,
+.stock-lead-time {
+  display: block;
+  color: var(--ink-muted);
+}
+
+.stock-lead-name {
+  margin-top: 0.2rem;
+  font-weight: 650;
+  color: var(--ink);
+}
+
+.stock-lead-time {
+  margin-top: 0.15rem;
+  font-size: 0.95rem;
+}
+
+.inventory-note {
+  max-width: 68rem;
+  line-height: 1.55;
+}
+
+.home-offer-grid .card {
+  display: flex;
+  flex-direction: column;
+}
+
+.home-offer-grid .card .btn {
+  margin-top: auto;
+  align-self: flex-start;
 }
 
 .card-grid {
@@ -1203,6 +1315,10 @@ th {
 
   .stats {
     grid-template-columns: repeat(4, 1fr);
+  }
+
+  .stock-lead-grid {
+    grid-template-columns: 1fr 1fr;
   }
 
   .card-grid {
@@ -2648,5 +2764,10 @@ body.has-compare-bar {
 @media (max-width: 799px) {
   .site-nav .nav-action-bot .ext-mark {
     display: none;
+  }
+
+  .home-search-row .btn {
+    width: 100%;
+    min-width: 0;
   }
 }
