@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:28:27Z",
+  "updated": "2026-12-31T23:23:27Z",
   "max_items": 40,
   "feeds": [
     {
@@ -62,6 +62,22 @@
     }
   ],
   "items": [
+    {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
+      "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261222011751.htm",
+      "published": "2026-12-31T10:27:35Z",
+      "excerpt": "Researchers have decoded how plants produce mitraphylline, a rare compound with promising anticancer and anti-inflammatory properties. The discovery could unlock sustainable production of valuable…"
+    },
+    {
+      "feed_id": "sciencedaily-pharmacology",
+      "source": "ScienceDaily",
+      "title": "Scientists solve a 40-year mystery behind the molecular machine that keeps deadly parasites alive",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261212075354.htm",
+      "published": "2026-12-31T06:33:56Z",
+      "excerpt": "Scientists have uncovered the inner workings of a gigantic molecular machine that dangerous parasites depend on to survive, solving a nearly 40-year-old mystery. Its unique features could allow…"
+    },
     {
       "feed_id": "sciencedaily-pharmacology",
       "source": "ScienceDaily",
@@ -363,22 +379,6 @@
       "source": "Nature (Chemistry)",
       "title": "Aroma evolution and sensory validation identify key contributors to cooked off-flavor in thermally treated pomegranate juice",
       "url": "https://www.nature.com/articles/s41538-026-01340-2",
-      "published": "2026-12-23T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Nutritional intervention with a structurally defined mannose-rich Cordyceps militaris polysaccharide promotes intestinal health through gut microbiota remodeling and IL-33/ST2 signaling",
-      "url": "https://www.nature.com/articles/s41538-026-01371-9",
-      "published": "2026-12-23T00:00:00Z",
-      "excerpt": ""
-    },
-    {
-      "feed_id": "nature-biochemistry",
-      "source": "Nature (Biochemistry)",
-      "title": "Heat treatment alleviates chilling injury in cucumber by stabilizing membrane lipids, enhancing antioxidant capacity, and improving energy supply",
-      "url": "https://www.nature.com/articles/s41538-026-01373-7",
       "published": "2026-12-23T00:00:00Z",
       "excerpt": ""
     }
