@@ -76,6 +76,8 @@ def header(depth: int, current: str | None) -> str:
             <button class="has-sub" type="button" aria-expanded="false" aria-haspopup="true">R&amp;D Chemicals</button>
             <ul class="submenu">
               <li><a href="{pre}r-and-d-chemicals/">R&amp;D Chemicals overview</a></li>
+              <li><a href="{pre}a01-a02-profile/">A01/A02/A03 profile</a></li>
+              <li><a href="{pre}helix-spectra/">Helix Spectra</a></li>
               <li><a href="https://structure.timtec.org/structure" target="_blank" rel="noopener noreferrer">Structure Search <span class="ext-mark" aria-hidden="true">↗</span></a></li>
               <li><a href="https://structure.timtec.org/search" target="_blank" rel="noopener noreferrer">ID / SMILES <span class="ext-mark" aria-hidden="true">↗</span></a></li>
               <li><a href="https://structure.timtec.org/msds" target="_blank" rel="noopener noreferrer">SDS <span class="ext-mark" aria-hidden="true">↗</span></a></li>
