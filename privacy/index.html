@@ -92,6 +92,8 @@
             <button class="has-sub" type="button" aria-expanded="false" aria-haspopup="true">R&amp;D Chemicals</button>
             <ul class="submenu">
               <li><a href="../r-and-d-chemicals/">R&amp;D Chemicals overview</a></li>
+              <li><a href="../a01-a02-profile/">A01/A02/A03 profile</a></li>
+              <li><a href="../helix-spectra/">Helix Spectra</a></li>
               <li><a href="https://structure.timtec.org/structure" target="_blank" rel="noopener noreferrer">Structure Search <span class="ext-mark" aria-hidden="true">↗</span></a></li>
               <li><a href="https://structure.timtec.org/search" target="_blank" rel="noopener noreferrer">ID / SMILES <span class="ext-mark" aria-hidden="true">↗</span></a></li>
               <li><a href="https://structure.timtec.org/msds" target="_blank" rel="noopener noreferrer">SDS <span class="ext-mark" aria-hidden="true">↗</span></a></li>
@@ -154,6 +156,7 @@
           <p class="kicker">Privacy</p>
           <h1>Privacy Notice</h1>
           <p class="lede">This notice describes how TimTec LLC handles information on www.timtec.org, in quote and order correspondence, and in the Customer Portal.</p>
+          <p>Last updated: <time datetime="2027-01-01">January 1, 2027</time></p>
         </div>
       </section>
       <section class="section">
@@ -164,7 +167,7 @@
           <h2>Information We Collect</h2>
           <p>TimTec receives the contact details, quote files, and order information that you choose to send. That correspondence arrives by email at <a href="mailto:timtec@timtec.org">timtec@timtec.org</a>, <a href="mailto:orders@timtec.org">orders@timtec.org</a>, and <a href="mailto:ledger@timtec.org">ledger@timtec.org</a>.</p>
           <p>The inquiry form on this website sends the message to TimTec. If that send fails, the form offers the same message as a mailto link to <a href="mailto:timtec@timtec.org">timtec@timtec.org</a>. A mailto link cannot carry the file selected on the form, so a file has to be attached to that email manually.</p>
-          <p>The inquiry form on the homepage and Contact page can include one attached file (.sdf, .mol, .smi, .csv, or .xlsx, up to 10&nbsp;MB). The form sends the submission to TimTec’s application server at structure.timtec.org, which stores the inquiry and the attached file so TimTec staff can review it, and emails TimTec a notice with the file name. No automatic deletion period is set for these stored inquiries.</p>
+          <p>The inquiry form on the homepage and Contact page can include one attached file (.sdf, .mol, .smi, .csv, or .xlsx, up to 10&nbsp;MB). The form sends the submission to TimTec’s application server at structure.timtec.org, which stores the inquiry and the attached file so TimTec staff can review it, and emails TimTec a notice with the file name. TimTec keeps website inquiry submissions and attached files as business records for as long as needed to respond to the inquiry and fulfill any resulting order, and to meet applicable accounting and legal obligations. Customers can ask TimTec to delete their inquiry submissions and attachments by emailing <a href="mailto:timtec@timtec.org">timtec@timtec.org</a>.</p>
           <p>The Customer Portal stores an organization account: contact name, legal organization name, business address, email, phone, password, and tax, VAT, or EIN if you provide one. Approved accounts can view that organization’s order history, which is stored on the portal.</p>
 
           <h2>How We Use Information</h2>
@@ -181,7 +184,7 @@
           <h2>Catalog and Search Applications</h2>
           <p>Structure Search, ID / SMILES list search, SDS, and CoA run on TimTec’s own server at structure.timtec.org.</p>
           <ul>
-            <li><strong>Uploaded files.</strong> In ID / SMILES list search, an uploaded CSV, TXT, SDF, XLSX, XLS, or JSON file is sent to the structure.timtec.org server and read in memory to extract the IDs and SMILES to search. The upload is not written to disk and is not added to the catalog. In Structure Search, an SDF or MOL file is read by your browser, and the structure is then sent to the server as part of the search request.</li>
+            <li><strong>Uploaded files.</strong> In ID / SMILES list search, an uploaded CSV, TXT, SDF, XLSX, or JSON file is sent to the structure.timtec.org server and read in memory to extract the IDs and SMILES to search. The upload is not written to disk and is not added to the catalog. In Structure Search, an SDF or MOL file is read by your browser, and the structure is then sent to the server as part of the search request.</li>
             <li><strong>Search logs.</strong> Searches are recorded in a technical log on the structure.timtec.org server together with the IP address, approximate country, browser type, and time. The log can include the TimTec IDs searched and the query structure as SMILES (shortened to 200 characters), for up to 80 compounds per search. Records in this search and usage log are kept for 90 days and are then deleted automatically, at least once a day. This 90-day period applies only to that log; it does not apply to inquiries sent through the website inquiry form or to files attached to them, which are kept as described above. Backups of the log, including the backup made before this deletion began, can still hold older records. The web server also keeps a separate access log of requests, with query strings removed from the requested address, although the address of the referring page recorded with a request can include a search query.</li>
             <li><strong>Structure matching.</strong> Exact structure searches are matched on the structure.timtec.org server. Substructure and similarity searches send the query structure (SMILES, and the molfile when one was provided) to TimTec’s chemistry search server.</li>
             <li><strong>SDS and CoA.</strong> Looking up an SDS sends the TimTec ID or SMILES you entered to structure.timtec.org, which queries NIH PubChem for published compound data. When a catalog record has no TimTec ID, its catalog SMILES may be sent to PubChem to find a PubChem identifier.</li>
